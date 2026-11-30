@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "14 May Shift 2",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Select the options in which either or both of the words are NOT spelt correctly:\nA. pronounciation, government\nB. eavesdrop, exacerbate\nC. fortuitous, accomodate\nD. tortuous, impecable",
+      "options": [
+        "A, B and D only",
+        "A, B and C only",
+        "B, C and D only",
+        "A, C and D only"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Complete the sentences given in List-I with the appropriate words given in List-II\nLIST-I (Sentences) | LIST-II (Words)\nA. The Government wanted to ______ the news but the media got hold of the original document and published it. | I. censure\nB. It was wrong on the part of the authorities to ______ the wrong-doings of students publicly. | II. alleviate\nC. She tried to ______ her friend's sorrow by telling her some jokes. | III. censor\nD. They tried to ______ the standard of their products through regular quality-check surveys. | IV. elevate",
+      "options": [
+        "A-III, B-I, C-II, D-IV",
+        "A-I, B-II, C-III, D-IV",
+        "A-IV, B-II, C-I, D-III",
+        "A-II, B-III, C-IV, D-I"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Identify the options in which the following sentence has been correctly transformed into Passive Voice:\nWho taught you English?\nA. By whom were you taught English?\nB. English was taught to you by who?\nC. Who were you taught English by?\nD. By whom was English taught to you?",
+      "options": [
+        "A, B and D only",
+        "B, C and D only",
+        "A, C, and D only",
+        "A, B and C only"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Choose the most appropriate option from the given ones that can replace the following set of words.\nA boastful fellow",
+      "options": [
+        "docile",
+        "meek",
+        "braggart",
+        "humane"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Choose the most appropriate option to complete the following:\nAccording to demographers, the population of India ______by the year 2030.",
+      "options": [
+        "peak",
+        "will have peaked",
+        "will peaked",
+        "peaked"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Complete the following sentence, choosing the most appropriate option from the ones given below:\nWho ______ that silly idea that has got us all into this trouble?",
+      "options": [
+        "came into",
+        "came up with",
+        "came down to",
+        "got over"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Complete the following sentence by selecting the most appropriate option:\nThe students who were absent ______ the class were called to the Principal's office the next day.",
+      "options": [
+        "at",
+        "from",
+        "after",
+        "in"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Complete the sentences given in List-I with appropriate idioms given in List-II\nLIST-I (Sentences) | LIST-II (Idioms)\nA. The idea of installing solar panels in all apartments was like ______ for the President of RWA of Green Housing Society. | I. a bee in one's bonnet\nB. Mary died of grief as she was ______ owing to the tragic loss of her family members in a road accident. | II. a storm in a teacup\nC. The house was ______ as there had been no one to take care of it for ten years. | III. cut to the quick\nD. There was ______ when it was decided to use white tiles instead of beige ones for the floor. | IV. in shambles",
+      "options": [
+        "A-I, B-III, C-IV, D-II",
+        "A-II, B-I, C-IV, D-III",
+        "A-III, B-IV, C-II, D-I",
+        "A-IV, B-II, C-I, D-III"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Complete the following sentence with the most appropriate option out of the ones given below:\nWith persistent persuasive sessions I managed to ______ a change in her views..",
+      "options": [
+        "bring in",
+        "bring about",
+        "bring up",
+        "bring forward"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Fill in the blanks given in List-I with the appropriate words given in List-II\nLIST-I (Sentences) | LIST-II (Words)\nA. On being praised for her diligence by the boss, she ______to do the extra work. | I. feigned\nB. The resort was famous for providing five star______to the international tourists. | II. fained\nC. One experiences unmatched ______ on achieving the set goal in one's life. | III. facility\nD. The moment she heard the warden's footsteps, she______to be asleep | IV. felicity",
+      "options": [
+        "A-I, B-II, C-III, D-IV",
+        "A-II, B-III, C-IV, D-I",
+        "A-I, B-IV, C-II, D-III",
+        "A-I, B-IV, C-III, D-II"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Read the following and identify the figures of speech used in the same:\nTime tiptoed past us as we slept like logs, oblivious of the approaching danger.\nChoose the correct option:",
+      "options": [
+        "metaphor, personification, irony",
+        "onamatopoeia, paradox, simile",
+        "alliteration, anaphora, simile",
+        "alliteration, simile, personification"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Rearrange the following parts of a sentence to form a meaningful sentence:\nA. then both will suffer serious consequences\nB. when a person lacking\nC. attempts to guide another like himself\nD. in understanding or expertise",
+      "options": [
+        "A, B, C, D",
+        "D, B, C, A",
+        "B, D, C, A",
+        "C, A, B, D"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Choose the correct option to complete the sentence given below:\nSeeing me stumble a few times he held my hand ______ I should fall.",
+      "options": [
+        "until",
+        "unless",
+        "lest",
+        "if"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Match the idioms given in List-I with their meanings given in List-II\nLIST-I (Idioms) | LIST-II (Meanings)\nA. bee's knees | I. an unwanted object of no great use or value\nB. a red herring | II. a thing of varying quality, part good and part bad\nC. a white elephant | III. something that diverts attention away from the main argument\nD. a curate's egg | IV. indisputably the best",
+      "options": [
+        "A-III, B-IV, C-I, D-II",
+        "A-IV, B-III, C-I, D-II",
+        "A-I, B-II, C-IV, D-III",
+        "A-II, B-I, C-III, D-IV"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Complete the following sentence by selecting the most appropriate option:\nA person who speaks several languages can be referred to as a/an ______ .",
+      "options": [
+        "Interpreter",
+        "Polyglot",
+        "Orator",
+        "Philosophist"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Choose the most appropriate antonym for the given word: Exonerate",
+      "options": [
+        "Acquit",
+        "Acquaint",
+        "Purgate",
+        "Convict"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\nA. people of the region and beyond\nB. soon leaked out and\nC. news of the discovery of gold\nD. rushed to seek the fortune",
+      "options": [
+        "A, B, D, C",
+        "B, A, C, D",
+        "C, B, A, D",
+        "C, D, B, A"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Select the appropriate option to complete the following sentence with a word that means the same as BELLIGERENT:\nHis ______ attitude especially when drunk, cost him many friends.",
+      "options": [
+        "benevolent",
+        "friendly",
+        "pugnacious",
+        "benign"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "The beginning of the sentence has been given below. Rearrange the following phrases into a meaningful sentence.\nIn circumstances, such as a storm at sea,\nA. it is impeative for sailors\nB. to ensure safety,\nC. await better weather\nD. find a sheltered anchorage, often in a port and",
+      "options": [
+        "A, B, D, C",
+        "B, A, D, C",
+        "D, A, B, C",
+        "C, D, B, A"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Rearrange the following phrases into a meaningful sentence. The beginning of the sentence has been given below.\nIn early boxing,\nA. the fight was not divided up\nB. one contestant was knocked off\nC. it is surprising to know that\nD. into rounds but went on until",
+      "options": [
+        "B, D, A, C",
+        "C, D, A, B",
+        "D, B, C, A",
+        "C, A, D, B"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Complete the following sentence using the correct option:\nThe students were indignant ______ the authorities for failing to act ______ the lodged complaints.",
+      "options": [
+        "by....on",
+        "upon ...over",
+        "with... upon",
+        "on ... at"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Complete the following sentence by choosing the most appropriate option:\nThe old woman was shocked and couldn't make any ______ comment.",
+      "options": [
+        "further",
+        "father",
+        "later",
+        "latter"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Choose the correctly spelled word to complete the following sentence.\nTimely action by an alert railway signal guard prevented what could have been a huge ______.",
+      "options": [
+        "catastraphe",
+        "catastrophe",
+        "catestrophe",
+        "catastrephe"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Fill in the blank by selecting the most appropriate option to complete the figure of speech, oxymoron:\nThe deafening ______ in the house after everybody was gone, made her cry.",
+      "options": [
+        "noise",
+        "silence",
+        "profundity",
+        "sounds"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Choose the most appropriate option that explains the meaning of the underlined phrase in the given sentence:\nHe finally got to me by his constant badgering about my shortcomings.",
+      "options": [
+        "upset by persistent action",
+        "reach a destination",
+        "make someone understand",
+        "have a good relationship with someone"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Choose the correct indirect transformation of the following sentence from the given options:\nAvik said to Sumit, \"Do not come here again or you will get a beating.\"",
+      "options": [
+        "Avik told Sumit to do not come there again or he will get a beating.",
+        "Avik threatened Sumit that do not come there again or he will be beaten.",
+        "Avik told Sumit to not come there again or he will be getting a beating.",
+        "Avik warned Sumit not to come there again or he would get a beating."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Choose the phrasal verbs given in List-I to fill in the blanks given in List-II\nLIST-I (Phrasal verbs) | LIST-II (Sentences)\nA. whittling away | I. The anesthetic effect is ______ and my mouth is beginning to feel sore.\nB. pelting down | II. I was about to leave work but something urgent has ______.\nC. wearing off | III. We would have gone out for a walk if it hadn't been______.\nD. cropped up | IV. Every year the management is ______ at jobs. Now there are less than 100 employees left.",
+      "options": [
+        "A-I, B-II, C-III, D-IV",
+        "A-IV, B-III, C-I, D-II",
+        "A-I, B-IV, C-III, D-II",
+        "A-II, B-I, C-IV, D-III"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Choose the most appropriate option to complete the following sentence:\nKnowing fully well that the extent of damage to the car would upset his father, Amit dealt with the topic ______.",
+      "options": [
+        "politely",
+        "willingly",
+        "cautiously",
+        "comprehensively"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Read the sentence given below. Select the word which means the opposite of the underlined word.\nThe politician's statement only served to obfuscate the real issue.",
+      "options": [
+        "obscure",
+        "exemplify",
+        "obliterate",
+        "elucidate"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Read the sentence given below. Select the word that means the same as the underlined word..\nThis organisation regularly disseminates information about providing care to the elderly.",
+      "options": [
+        "collects",
+        "endorses",
+        "finds",
+        "scatters"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Complete the following sentence by selecting the most appropriate option:\nPlease tell me what you ______when I ______ you yesterday evening.",
+      "options": [
+        "did; called",
+        "do; call",
+        "were doing: called",
+        "done; was calling"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Select the option which is opposite in meaning for the word- Expurgation",
+      "options": [
+        "Fabrication",
+        "Addendum",
+        "Annihilation",
+        "Animation"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Match the proverbs in List-I with their meanings in List-II\nLIST-I (Proverb) | LIST-II (Meaning)\nA. A watched pot never boils | I. Indulging in angry actions which result in difficulties for yourself ought to be avoided.\nB. As you make your bed, so you must lie in it. | II. Time drags when something is eagerly awaited\nC. There are none so blind as those who will not see. | III. Consequences of unwise actions and decisions have to be accepted.\nD. Don't cut off your nose to spite your face. | IV. Pointless to reason with a person who doesn't want to listen to sense",
+      "options": [
+        "A-III, B-II, C-I, D-IV",
+        "A-IV, B-III, C-I, D-II",
+        "A-I, B-II, C-IV, D-III",
+        "A-II, B-III, C-IV, D-I"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Match the descriptions given in List-I with the appropriate words given in List-II.\nLIST-I (Description) | LIST-II (word)\nA. One who physically travels in space | I. Astrologer\nB. A student of the stars and other heavenly phenomena | II. Astronaut\nC. One who studies position of celestial bodies to interpret its influence on humans and the world | III. Astrophysicist\nD. One who applies the laws and theories of physics to the interpretation of astronomical observatons. | IV. Astronomer",
+      "options": [
+        "A-II, B-I, C-IV, D-III",
+        "A-IV, B-III, C-II, D-I",
+        "A-IV, B-II, C-I, D-III",
+        "A-II, B-IV, C-I, D-III"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Complete the following sentence using the most appropriate option:\nAmit is a/an ______ friend of mine. I was very happy to see him again almost after a decade.",
+      "options": [
+        "old",
+        "elder",
+        "older",
+        "earlier"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Choose the most appropriate option to complete the following:\n______, but his mother did too.",
+      "options": [
+        "Not only does his father gave him money",
+        "Not only did his father give him money",
+        "Not only his father give him money",
+        "Not only does his father give him money"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Choose the most appropriate word to complete the following sentence:\nShe has been______absenting herself from the office.",
+      "options": [
+        "seldom",
+        "frequently",
+        "unfortunately",
+        "peacefully"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "The beginning of the sentence has been given below, rearrange the following phrases into a meaningful sentence.\nA renowned roadside chain of restaurants\nA. the usual burgers\nB. besides other fast food\nC. proposes to offer\nD. healthier meals as well as",
+      "options": [
+        "B, C, D, A",
+        "A, B, D, C",
+        "B, A, D, C",
+        "C, B, A, D"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Choose the most appropriate word from the given options to complete the following sentence:\nThe outdoor area is ______________ with bright lights and colourful paintings.",
+      "options": [
+        "defunct",
+        "vibrant",
+        "vindictive",
+        "forlorn"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Identify the sentences in which the word 'extravagant' has been appropriately used.\nA. She managed to build a good investment portfolio by leading a very extravagant life.\nB. His extravagant lifestyle led him to splurge on unnecessary things and never save for a rainy day.\nC. His extravagant claims to solve the crisis were indeed exaggerated and failed miserably.\nD. She was annoyed with him as he got her an extravagant gift even though they didn't have enough to eat.",
+      "options": [
+        "A, B and D only",
+        "B, C and D only",
+        "A, C and D only",
+        "A, D and B only"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "The old man remained dreaming in the sun. His kite shop was gone. He still made kites for his own amusement and for the benefit of his grandson, Ali. Not many people bought kites these days. Adults disdained them and children preferred to spend their time at the cinema. Moreover, there were not many open spaces left for flying of kites.\nBut the old man remembered a time when grown men flew kites and great battles were fought, the kites swerving and swooping in the sky, tangling with each other until the string of one was severed. Kite flying was then the sport of the kings, and the old man remembered how the Nawab himself would participate in this noble pastime. There was time, then, to spend an idle hour with a gay dancing strip of paper. Now everyone hurried in a heat of hope and delicate things like kites and daydreams were trampled underfoot.\nHe, Mehmood the kite-maker, had in the prime of his life been well-known throughout the city. Some of his kites sold for three or four rupees each! Everyone in the neighbourhood would ask after his health; but now, no one visited him. The children who had bought kites from him 10 years ago, had grown up in a swiftly changing and competitive world and they looked at the old kite-maker and the banyan tree with the same indifference. Both were taken for granted – permanent fixtures that were of no concern to the raucous, sweating mass of humanity that surrounded them.",
+      "question": "Based on the passage, identify the option which is NOT the correct reason for people's disinclination towards kite-flying in present times.",
+      "options": [
+        "Adults feel that kite-flying can lead to fights.",
+        "Children prefer other means of entertainment.",
+        "There is a lack of open spaces",
+        "People lack time for leisure in the fast-paced world."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "The old man remained dreaming in the sun. His kite shop was gone. He still made kites for his own amusement and for the benefit of his grandson, Ali. Not many people bought kites these days. Adults disdained them and children preferred to spend their time at the cinema. Moreover, there were not many open spaces left for flying of kites.\nBut the old man remembered a time when grown men flew kites and great battles were fought, the kites swerving and swooping in the sky, tangling with each other until the string of one was severed. Kite flying was then the sport of the kings, and the old man remembered how the Nawab himself would participate in this noble pastime. There was time, then, to spend an idle hour with a gay dancing strip of paper. Now everyone hurried in a heat of hope and delicate things like kites and daydreams were trampled underfoot.\nHe, Mehmood the kite-maker, had in the prime of his life been well-known throughout the city. Some of his kites sold for three or four rupees each! Everyone in the neighbourhood would ask after his health; but now, no one visited him. The children who had bought kites from him 10 years ago, had grown up in a swiftly changing and competitive world and they looked at the old kite-maker and the banyan tree with the same indifference. Both were taken for granted – permanent fixtures that were of no concern to the raucous, sweating mass of humanity that surrounded them.",
+      "question": "The old man's recollection of the kite flying festivals in the past, is indicative of kite flying as a/an ______________.",
+      "options": [
+        "profitable craft sustaining families.",
+        "activity of the elite",
+        "outdoor fun activity for children.",
+        "community fun activity"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "The old man remained dreaming in the sun. His kite shop was gone. He still made kites for his own amusement and for the benefit of his grandson, Ali. Not many people bought kites these days. Adults disdained them and children preferred to spend their time at the cinema. Moreover, there were not many open spaces left for flying of kites.\nBut the old man remembered a time when grown men flew kites and great battles were fought, the kites swerving and swooping in the sky, tangling with each other until the string of one was severed. Kite flying was then the sport of the kings, and the old man remembered how the Nawab himself would participate in this noble pastime. There was time, then, to spend an idle hour with a gay dancing strip of paper. Now everyone hurried in a heat of hope and delicate things like kites and daydreams were trampled underfoot.\nHe, Mehmood the kite-maker, had in the prime of his life been well-known throughout the city. Some of his kites sold for three or four rupees each! Everyone in the neighbourhood would ask after his health; but now, no one visited him. The children who had bought kites from him 10 years ago, had grown up in a swiftly changing and competitive world and they looked at the old kite-maker and the banyan tree with the same indifference. Both were taken for granted – permanent fixtures that were of no concern to the raucous, sweating mass of humanity that surrounded them.",
+      "question": "The comparison between the old man and the banyan tree reflects\n________________.",
+      "options": [
+        "fragility and temporariness",
+        "physical distortion and emotional inexperience",
+        "ignorance about past lives",
+        "complacency towards inexpungible presence"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "The old man remained dreaming in the sun. His kite shop was gone. He still made kites for his own amusement and for the benefit of his grandson, Ali. Not many people bought kites these days. Adults disdained them and children preferred to spend their time at the cinema. Moreover, there were not many open spaces left for flying of kites.\nBut the old man remembered a time when grown men flew kites and great battles were fought, the kites swerving and swooping in the sky, tangling with each other until the string of one was severed. Kite flying was then the sport of the kings, and the old man remembered how the Nawab himself would participate in this noble pastime. There was time, then, to spend an idle hour with a gay dancing strip of paper. Now everyone hurried in a heat of hope and delicate things like kites and daydreams were trampled underfoot.\nHe, Mehmood the kite-maker, had in the prime of his life been well-known throughout the city. Some of his kites sold for three or four rupees each! Everyone in the neighbourhood would ask after his health; but now, no one visited him. The children who had bought kites from him 10 years ago, had grown up in a swiftly changing and competitive world and they looked at the old kite-maker and the banyan tree with the same indifference. Both were taken for granted – permanent fixtures that were of no concern to the raucous, sweating mass of humanity that surrounded them.",
+      "question": "The tone of the narrator in the given passage is ____________________.",
+      "options": [
+        "impersonal and factual",
+        "bitter and impatient",
+        "nostalgic and sad",
+        "celebratory and personal"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "The old man remained dreaming in the sun. His kite shop was gone. He still made kites for his own amusement and for the benefit of his grandson, Ali. Not many people bought kites these days. Adults disdained them and children preferred to spend their time at the cinema. Moreover, there were not many open spaces left for flying of kites.\nBut the old man remembered a time when grown men flew kites and great battles were fought, the kites swerving and swooping in the sky, tangling with each other until the string of one was severed. Kite flying was then the sport of the kings, and the old man remembered how the Nawab himself would participate in this noble pastime. There was time, then, to spend an idle hour with a gay dancing strip of paper. Now everyone hurried in a heat of hope and delicate things like kites and daydreams were trampled underfoot.\nHe, Mehmood the kite-maker, had in the prime of his life been well-known throughout the city. Some of his kites sold for three or four rupees each! Everyone in the neighbourhood would ask after his health; but now, no one visited him. The children who had bought kites from him 10 years ago, had grown up in a swiftly changing and competitive world and they looked at the old kite-maker and the banyan tree with the same indifference. Both were taken for granted – permanent fixtures that were of no concern to the raucous, sweating mass of humanity that surrounded them.",
+      "question": "Based on your reading of the passage identify the statements that are true:\nA. The old man was a popular kite-maker of his time.\nB. Kite-flying was a preferred leisure time activity in the past.\nC. Mehmood gave up making kites as the cost of production was beyond his reach.\nD. In this fast changing world Mehmood feels lonely.",
+      "options": [
+        "A, B and C only",
+        "B, C and D only",
+        "A, C and D only",
+        "A, B and D only"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "There can be no greater example of a mankind's creative genius than for him to create new abodes of life throughout the solar system. Today, with an increasing population of more than six billion people and the fear of possible disaster, the need for an alternate home for mankind has become urgent. Mars is the only planet in our solar system, besides Earth – that has all the ingredients necessary to support life. Though the average surface temperature on Mars is frigid and it is a desolate lifeless planet, Mars once had an atmosphere thick and warm enough to allow for the flow of liquid on its surface.\nIf it is ever done, transforming a dry, desert-like Mars into a lush environment that can support the flora and fauna of the Earth, will be a mammoth task requiring decades or maybe centuries! Two methods have been proposed to make this a reality. One is placing large orbital mirrors that will reflect sunlight and heat onto the polar caps of Mars, which would melt the ice there. Gradually, the rise in temperature would release the greenhouse gases and heat the planet.\nAnother option would be to set-up solar-powered, greenhouse gas producing factories. Imitating the process of photosynthesis, the atmosphere of Mars would be oxygenated to the extent that people would survive on Mars with only a breathing apparatus.\nWhile we may reach Mars this century, it would take several millennia for transforming it into a planet wherein plants and animals can flourish.",
+      "question": "Choose the most appropriate option to complete the following:\nThe solar-powered greenhouse factories on Mars would replicate the process of photosynthesis to_______________ .",
+      "options": [
+        "absorb carbon dioxide and reduce pollution",
+        "make it lush green",
+        "oxygenate the atmosphere",
+        "create a breathing apparatus for humans"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "There can be no greater example of a mankind's creative genius than for him to create new abodes of life throughout the solar system. Today, with an increasing population of more than six billion people and the fear of possible disaster, the need for an alternate home for mankind has become urgent. Mars is the only planet in our solar system, besides Earth – that has all the ingredients necessary to support life. Though the average surface temperature on Mars is frigid and it is a desolate lifeless planet, Mars once had an atmosphere thick and warm enough to allow for the flow of liquid on its surface.\nIf it is ever done, transforming a dry, desert-like Mars into a lush environment that can support the flora and fauna of the Earth, will be a mammoth task requiring decades or maybe centuries! Two methods have been proposed to make this a reality. One is placing large orbital mirrors that will reflect sunlight and heat onto the polar caps of Mars, which would melt the ice there. Gradually, the rise in temperature would release the greenhouse gases and heat the planet.\nAnother option would be to set-up solar-powered, greenhouse gas producing factories. Imitating the process of photosynthesis, the atmosphere of Mars would be oxygenated to the extent that people would survive on Mars with only a breathing apparatus.\nWhile we may reach Mars this century, it would take several millennia for transforming it into a planet wherein plants and animals can flourish.",
+      "question": "Choose the most appropriate option to complete the following:\nA mammoth task means ________________.",
+      "options": [
+        "a huge task",
+        "a prolonged task",
+        "a task requiring great precision",
+        "an unpredictable task"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "There can be no greater example of a mankind's creative genius than for him to create new abodes of life throughout the solar system. Today, with an increasing population of more than six billion people and the fear of possible disaster, the need for an alternate home for mankind has become urgent. Mars is the only planet in our solar system, besides Earth – that has all the ingredients necessary to support life. Though the average surface temperature on Mars is frigid and it is a desolate lifeless planet, Mars once had an atmosphere thick and warm enough to allow for the flow of liquid on its surface.\nIf it is ever done, transforming a dry, desert-like Mars into a lush environment that can support the flora and fauna of the Earth, will be a mammoth task requiring decades or maybe centuries! Two methods have been proposed to make this a reality. One is placing large orbital mirrors that will reflect sunlight and heat onto the polar caps of Mars, which would melt the ice there. Gradually, the rise in temperature would release the greenhouse gases and heat the planet.\nAnother option would be to set-up solar-powered, greenhouse gas producing factories. Imitating the process of photosynthesis, the atmosphere of Mars would be oxygenated to the extent that people would survive on Mars with only a breathing apparatus.\nWhile we may reach Mars this century, it would take several millennia for transforming it into a planet wherein plants and animals can flourish.",
+      "question": "Choose the most appropriate option to complete the following:\nThe purpose of using orbital mirrors on Mars would be to -",
+      "options": [
+        "brighten up the planet by reflecting sunlight on it.",
+        "modify its temperature and release greenhouse gases to sustain life.",
+        "melt the polar ice caps to generate water.",
+        "decrease the temperature and maintain the cold atmosphere of the planet."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "There can be no greater example of a mankind's creative genius than for him to create new abodes of life throughout the solar system. Today, with an increasing population of more than six billion people and the fear of possible disaster, the need for an alternate home for mankind has become urgent. Mars is the only planet in our solar system, besides Earth – that has all the ingredients necessary to support life. Though the average surface temperature on Mars is frigid and it is a desolate lifeless planet, Mars once had an atmosphere thick and warm enough to allow for the flow of liquid on its surface.\nIf it is ever done, transforming a dry, desert-like Mars into a lush environment that can support the flora and fauna of the Earth, will be a mammoth task requiring decades or maybe centuries! Two methods have been proposed to make this a reality. One is placing large orbital mirrors that will reflect sunlight and heat onto the polar caps of Mars, which would melt the ice there. Gradually, the rise in temperature would release the greenhouse gases and heat the planet.\nAnother option would be to set-up solar-powered, greenhouse gas producing factories. Imitating the process of photosynthesis, the atmosphere of Mars would be oxygenated to the extent that people would survive on Mars with only a breathing apparatus.\nWhile we may reach Mars this century, it would take several millennia for transforming it into a planet wherein plants and animals can flourish.",
+      "question": "Select the most approproiate option to complete the following sentence:\nIn the light of ever increasing population, scientists view Mars planet as a challenge to ____________________________.",
+      "options": [
+        "demonstrate their creative ingenuity",
+        "make it habitable",
+        "facilitate research and experimentation",
+        "show the supremacy of humans over nature"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "There can be no greater example of a mankind's creative genius than for him to create new abodes of life throughout the solar system. Today, with an increasing population of more than six billion people and the fear of possible disaster, the need for an alternate home for mankind has become urgent. Mars is the only planet in our solar system, besides Earth – that has all the ingredients necessary to support life. Though the average surface temperature on Mars is frigid and it is a desolate lifeless planet, Mars once had an atmosphere thick and warm enough to allow for the flow of liquid on its surface.\nIf it is ever done, transforming a dry, desert-like Mars into a lush environment that can support the flora and fauna of the Earth, will be a mammoth task requiring decades or maybe centuries! Two methods have been proposed to make this a reality. One is placing large orbital mirrors that will reflect sunlight and heat onto the polar caps of Mars, which would melt the ice there. Gradually, the rise in temperature would release the greenhouse gases and heat the planet.\nAnother option would be to set-up solar-powered, greenhouse gas producing factories. Imitating the process of photosynthesis, the atmosphere of Mars would be oxygenated to the extent that people would survive on Mars with only a breathing apparatus.\nWhile we may reach Mars this century, it would take several millennia for transforming it into a planet wherein plants and animals can flourish.",
+      "question": "Choose the most appropriate option to complete the given sentence:\nBoth planets, Mars and Earth are similar as",
+      "options": [
+        "their orbits are parallel to each other.",
+        "both have an amosphere which allows liquid to flow on their respective surface.",
+        "both are not capable of sustaining human life.",
+        "both have the essential ingredients to support life."
+      ],
+      "answer": [
+        4
+      ]
+    }
+  ]
+}

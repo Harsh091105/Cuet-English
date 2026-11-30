@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "25 May Shift 2",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Fill in the blanks in List-I with the correct words given in List-II\nList-I | List-II\n(A) She came _____ than expected. | (I) profusely\n(B) _____ he was at home when the blizzard struck. | (II) directly\n(C) The moment I stepped into the office I was asked to report _____ to the boss' chamber. | (III) fortunately\n(D) He was bleeding _____ after the accident. | (IV) earlier",
+      "options": [
+        "(A) - (II), (B) - (I), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (IV), (C) - (III), (D) - (II)",
+        "(A) - (III), (B) - (II), (C) - (IV), (D) - (I)",
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Fill in the blank with an appropriate word from the options given below:\nThe interior of the concert hall is a _______ feast to the eye.",
+      "options": [
+        "delicious",
+        "visual",
+        "gastronomic",
+        "beautiful"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Identify the figure of speech in the following sentence from the given options:\n'The terror of the situation was a blessing in disguise.'",
+      "options": [
+        "Antithesis",
+        "Apostrophe",
+        "Epigram",
+        "Euphemism"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Choose the correct word to complete the following sentence:\nOne of the problems in our business today ___that of disposing of the surplus.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "was"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Choose the most appropriate reported construction of the following sentence :\nShe said to me, \"Can you answer this question?\" \"No\", I said.",
+      "options": [
+        "She asked me if I can answer that question,I said, I couldn't.",
+        "She asked me if I could answer that question,I said, I can't.",
+        "She asked me if I could answer that question.I replied that I couldn't.",
+        "She asked me if I could answer this question.I replied in affirmation."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Rearrange the phrases in the correct sequence to form a meaningful sentence:\n(A) obey the laws, then they will never fight\n(B) the common good of mankind and agree to\n(C) with each other and there will be no more war\n(D) if all the countries work together for",
+      "options": [
+        "(D), (B), (A), (C)",
+        "(D), (A), (B), (C)",
+        "(B), (A), (D), (C)",
+        "(B), (A), (C), (D)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Fill in the blanks in List-I with the appropriate Phrasal Verbs given in List-II\nList-I (Phrasal Verbs) | List-II (Sentence)\n(A) get across | (I) What do you _______his words?\n(B) get on | (II) The manager was able to _____the urgency to meet the deadline by leading from the front.\n(C) set back | (III) In spite of the many hurdles, he has managed to____with the work.\n(D) make of | (IV)The recession caused a _______ to many projects.",
+      "options": [
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (II), (B) - (IV), (C) - (III), (D) - (I)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (II), (B) - (III), (C) - (I), (D) - (IV)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Choose the most appropriate idiom out of the given options to complete the following sentence:\nThe popularity of yesteryears' heroes is _________",
+      "options": [
+        "in want",
+        "in black and white",
+        "in cold shelf",
+        "on the wane"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Choose the grammatically correct sentences from the options given below:\n(A) She and her sister has stopped coming to school due to financial constraints.\n(B) The rest of the students have left for their homes.\n(C) A lot of work is yet to be done.\n(D) Four miles are not a long distance.",
+      "options": [
+        "(B) and (C) only",
+        "(A) and (D) only",
+        "(C) and (D) only",
+        "(B) and (D) only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Choose the most appropriate word from List-I to fill in the blanks in List-II.\nList-I (Word) | List-II (Correct Usage)\n(A) conscious | (I) Government should be run by ________.\n(B) conscience | (II) Being a __________ worker, he never shirks work.\n(C) consensus | (III) I always act according to my _________.\n(D) conscientious | (IV) We should always be _______ of what is going on around the world.",
+      "options": [
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (IV), (B) - (II), (C) - (I), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Replace the underlined word in the sentences given in List-I with the most appropriate phrasal verbs given in List-II.\nList-I (Sentences) | List-II (Phrasal Verbs)\n(A) They cancelled the meeting for want of a quorum. | (I) keep back\n(B) I get the impression that you are withholding something from me. | (II) put out\n(C) They managed to extinguish the fire before it spread to the neighboring buildings. | (III) pick on\n(D) Why do you treat your kid sister so unkindly? | (IV) called off",
+      "options": [
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Select the word that is the opposite in meaning to the underlined word in the following sentence:\nWhether the rewards commensurate with the efforts or not, a society will always have workaholics and shirk work groups.",
+      "options": [
+        "disproportionate",
+        "equal to",
+        "commence",
+        "compatible"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Choose the most appropriate meaning of the given idiom:\nto put somebody through it",
+      "options": [
+        "to restrain another's extravagance",
+        "to prove to be a serious barrier",
+        "to be unpleasantly surprised",
+        "to inflict an unpleasant experience"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Choose the correct phrasal verb to complete the sentence from the options given below:\nHis research has ...................... some interesting facts about the emerging areas in AI.",
+      "options": [
+        "thrown up",
+        "thrown away",
+        "thrown out",
+        "thrown off"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Identify the correctly spelled word from the given options:",
+      "options": [
+        "Persuit",
+        "Persoot",
+        "Pursuit",
+        "Persuet"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Choose the correct form of the word to complete the sentence:\nNobody ____ out this kind of trick before in the history of this circus.",
+      "options": [
+        "carry",
+        "has carried",
+        "have carried",
+        "is carrying"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Rearrange the following phrases in the correct sequence to form a meaningful sentence.\n(A) primary health and education but also\n(B) the foundation of the prosperity of a state\n(C) involves the creation of job opportunities\n(D) does not merely rest on",
+      "options": [
+        "(B), (C), (D), (A)",
+        "(B), (A), (D), (C)",
+        "(B), (A), (C), (D)",
+        "(B), (D), (A), (C)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Choose the word which is similar in meaning to the given word:\nAsinine",
+      "options": [
+        "Ridiculous",
+        "Clever",
+        "Cautious",
+        "Sensible"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Choose the correct passive construction of the given sentence :\nShould we not obey our parents?\n(A) We should obey our parents.\n(B) Should our parents not be obeyed by us?\n(C) Our parents should be obeyed by us.\n(D) Parents ought to be obeyed to.",
+      "options": [
+        "(C) only",
+        "(B) only",
+        "(A) and (B) only",
+        "(C) and (D) only"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Choose the most appropriate word to fill in the blank from the options given below:\nHis popularity as a political leader is now on the ______.",
+      "options": [
+        "vane",
+        "vain",
+        "wane",
+        "vein"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Rearrange the phrases in the correct sequence to form a meaningful sentence:\n(A) even after an offense has been committed\n(B) provisions for women, are still dependent on the observations\n(C) of the rules of procedure and evidence by the implementing agencies\n(D) the criminal justice administration, with all its favourable",
+      "options": [
+        "(D), (A), (C), (B)",
+        "(D), (C), (B), (A)",
+        "(A), (D), (B), (C)",
+        "(B), (D), (A), (C)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Fill in the blank with the most appropriate option given below:\nDisruptive forces in the country are fatal _____ the integrity of the nation.",
+      "options": [
+        "for",
+        "to",
+        "in",
+        "upon"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Choose the word which can best be substituted for the given sentence.\nA professional soldier hired to serve in a foreign army.",
+      "options": [
+        "Liquidator",
+        "Mercenary",
+        "Vendor",
+        "Hireling"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Choose a word nearest in meaning to the given word :\nJAUNTILY",
+      "options": [
+        "Lively",
+        "Lazily",
+        "Heavily",
+        "Savagely"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Choose the most appropriate word from the options to complete the following sentence :\nBelying his mother's worries, Rohit's behaviour throughout the function was_______.",
+      "options": [
+        "immodest",
+        "impeccable",
+        "imperceptible",
+        "imperial"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Complete the following sentence by rearranging the phrases in the correct sequence to form a meaningful sentence:\nAfter our school boys had won a well-contested hockey match_______\n(A) so that they might communicate the\n(B) news of their victory to the headmaster, who is a keen sportsman\n(C) they came to the school in high spirits\n(D) and takes a very lively interest in school games",
+      "options": [
+        "(B), (A), (D), (C)",
+        "(D), (B), (A), (C)",
+        "(C), (A), (B), (D)",
+        "(A), (C), (B), (D)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Rearrange the phrases in the correct sequence to form a meaningful sentence:\n(A) he told the journalists\n(B) that the government must take firm action\n(C) that the committee had unanimously decided\n(D) after coming out of the conference hall",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(D), (A), (C), (B)",
+        "(A), (C), (B), (D)",
+        "(D), (C), (B), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Choose the correct word which best conveys the meaning of the given phrase:\nPractice of borrowing ideas and words from others and using them as one's own-",
+      "options": [
+        "Adaptation",
+        "Imitation",
+        "Pantomime",
+        "Plagiarism"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Fill in the blanks in the sentences given in List-I with the correct options given in List-II\nList-I (Sentences) | List-II (Options)\n(A) He was indignant ___his friends, for they had played a practical joke on him. | (I) in\n(B) He was indignant___being cheated by the smooth operator of a salesman. | (II) to\n(C) She was generous___ friends and foes alike. | (III) with\n(D) She was very precise and quick ___her movements. | (IV) at",
+      "options": [
+        "(A) - (III), (B) - (IV), (C) - (II), (D) - (I)",
+        "(A) - (III), (B) - (II), (C) - (I), (D) - (IV)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Select the correct meaning of the idiom from the choices mentioned below:\nYellow journalism",
+      "options": [
+        "Paid storytelling",
+        "Government reports published on yellow-colored papers",
+        "Writings in newspapers that try to influence people's opinion by exaggerated and false information",
+        "Journalism which agrees completely with the policies of the government and capitalists"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Choose the most appropriate word out of the given options to complete the following sentence:\n________enough, even those who called themselves rationalists were not above believing in superstitions.",
+      "options": [
+        "Luckily",
+        "Presumably",
+        "Strangely",
+        "Fortunately"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Choose the most appropriate word which is the opposite of the given word:\nSupernumerary",
+      "options": [
+        "Surplus",
+        "Sparse",
+        "Replica",
+        "Sparky"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Choose the correct word to complete the sentence:\nThe manager could not muster the ________required to hold the board meeting in order to overthrow the CEO of the company.",
+      "options": [
+        "quorum",
+        "kuorum",
+        "quorom",
+        "quorrum"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Identify the correct use of the underlined words in the following sentences:\n(A) Defamation is the act of injuring another's reputation by any slanderous communication.\n(B) One who is not concerned with the welfare of others is an ascetic.\n(C) Avarice is an insatiable desire for wealth.\n(D) A bibliophile is one who is a great lover of books.",
+      "options": [
+        "(B), (C) and (D) only",
+        "(A), (B) and (D) only",
+        "(A), (B), (C) and (D)",
+        "(A), (C) and (D) only"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Match the words given in List-I with their synonyms given in List-II.\nList-I (Word) | List-II (Synonym)\n(A) Emulate | (I) Motley\n(B) Agglomerate | (II) Imitate\n(C) Fervid | (III) Repeat\n(D) Reiterate | (IV) Ardent",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (II), (B) - (III), (C) - (I), (D) - (IV)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Fill in the blank using the suitable word from the options given below:\nHe could not take the house as the rent was very high;______it was very far from his office.",
+      "options": [
+        "because",
+        "still",
+        "but",
+        "moreover"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Fill in the blank using the most suitable connector from the options given below:\nI knew giving advice to him was futile_____ it was bound to be rejected.",
+      "options": [
+        "yet",
+        "still",
+        "as",
+        "but"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "The sentence given below consists of an underlined word and is followed by four options. Select the word that is the antonym to the underlined word.\nThe bill received vehement resistance from the opposition party in the Parliament.",
+      "options": [
+        "animated",
+        "apathetic",
+        "fervent",
+        "vigorous"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Fill in the blanks with the most appropriate option out of the given ones to complete the sentence given below:\nThat big circular____ brown ________ table is not for sale.",
+      "options": [
+        "antique, wooden",
+        "wooden, antique",
+        "Indian, plastic",
+        "plastic, Indian"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Match the phrases given in List-I with the correct figure of speech given in List-II\nList-I (Phrase) | List-II (Figures of Speech)\n(A) 'His honor rooted in dishonor stood' | (I) Apostrophe\n(B) 'O Death, where is thy sting?' | (II) Synecdoche\n(C) 'The fair breeze blew. The white foam flew' | (III) Oxymoron\n(D) 'All hands on deck!' | (IV) Alliteration",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)",
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (III), (B) - (II), (C) - (I), (D) - (IV)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "Nutritional poverty is the quietest inequality of all - it does not manifest in statistics alone, but in how long people live and how well they live. Addressing it requires more than subsidies or fortified foods; it demands a health system that teaches as much as it treats.\nIndia's success story in poverty reduction often begins with economic metrics. Over the past three decades, while millions have moved above the income poverty line, the cost of disease has pushed millions into poverty. Beneath this economic narrative lies a quieter, more pervasive deprivation: nutritional poverty. Unlike income poverty, which is visible in statistics, nutritional poverty is hidden in blood reports, fatigue, and the gradual erosion of health across generations.\nIt is a paradox of modern India that people in both rural hamlets and urban high-rises suffer from poor nutrition. The poor are deprived of nutrient-rich food because they cannot afford it; the rich, because they do not know what to eat. The first is a poverty of access, the second a poverty of awareness. Together, they form a national crisis that no income index captures.",
+      "question": "When the passage describes the nutritional poverty as \"the quietest inequality of all\", it suggests that\n_________________.",
+      "options": [
+        "It is a problem that solely affects marginalised rural hamlets, thereby keeping its impact out of the public discourse.",
+        "Its impact, statistically, is negligible compared to the widespread issue of income poverty visible in economic reports.",
+        "The deprivation is subtle, eroding human health and quality of life gradually, making it difficult to detect through standard visible metrics.",
+        "The solutions required involve passive government subsidization rather than aggressive public awareness campaigns."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "Nutritional poverty is the quietest inequality of all - it does not manifest in statistics alone, but in how long people live and how well they live. Addressing it requires more than subsidies or fortified foods; it demands a health system that teaches as much as it treats.\nIndia's success story in poverty reduction often begins with economic metrics. Over the past three decades, while millions have moved above the income poverty line, the cost of disease has pushed millions into poverty. Beneath this economic narrative lies a quieter, more pervasive deprivation: nutritional poverty. Unlike income poverty, which is visible in statistics, nutritional poverty is hidden in blood reports, fatigue, and the gradual erosion of health across generations.\nIt is a paradox of modern India that people in both rural hamlets and urban high-rises suffer from poor nutrition. The poor are deprived of nutrient-rich food because they cannot afford it; the rich, because they do not know what to eat. The first is a poverty of access, the second a poverty of awareness. Together, they form a national crisis that no income index captures.",
+      "question": "Choose the suggestive meaning of the word \"pervasive\" as has been used in the passage.",
+      "options": [
+        "Limited to a small, isolated area.",
+        "Hidden from public statistics.",
+        "Related only to economic metrics.",
+        "Found among specific ethnic groups."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "Nutritional poverty is the quietest inequality of all - it does not manifest in statistics alone, but in how long people live and how well they live. Addressing it requires more than subsidies or fortified foods; it demands a health system that teaches as much as it treats.\nIndia's success story in poverty reduction often begins with economic metrics. Over the past three decades, while millions have moved above the income poverty line, the cost of disease has pushed millions into poverty. Beneath this economic narrative lies a quieter, more pervasive deprivation: nutritional poverty. Unlike income poverty, which is visible in statistics, nutritional poverty is hidden in blood reports, fatigue, and the gradual erosion of health across generations.\nIt is a paradox of modern India that people in both rural hamlets and urban high-rises suffer from poor nutrition. The poor are deprived of nutrient-rich food because they cannot afford it; the rich, because they do not know what to eat. The first is a poverty of access, the second a poverty of awareness. Together, they form a national crisis that no income index captures.",
+      "question": "Choose a statement which is not true with respect to the passage.",
+      "options": [
+        "Nutritional poverty is described as the quietest inequality and is hidden in blood reports, fatigue and the erosion of health.",
+        "Over the past three decades, India's success in moving millions above the income poverty line has not been counteracted by rising disease costs.",
+        "Addressing nutritional poverty requires a health system that emphasises teaching alongside treatment, rather than relying on subsidies.",
+        "The poor suffer from nutritional poverty due to a poverty of access, meaning they cannot afford nutrient-rich food."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "Nutritional poverty is the quietest inequality of all - it does not manifest in statistics alone, but in how long people live and how well they live. Addressing it requires more than subsidies or fortified foods; it demands a health system that teaches as much as it treats.\nIndia's success story in poverty reduction often begins with economic metrics. Over the past three decades, while millions have moved above the income poverty line, the cost of disease has pushed millions into poverty. Beneath this economic narrative lies a quieter, more pervasive deprivation: nutritional poverty. Unlike income poverty, which is visible in statistics, nutritional poverty is hidden in blood reports, fatigue, and the gradual erosion of health across generations.\nIt is a paradox of modern India that people in both rural hamlets and urban high-rises suffer from poor nutrition. The poor are deprived of nutrient-rich food because they cannot afford it; the rich, because they do not know what to eat. The first is a poverty of access, the second a poverty of awareness. Together, they form a national crisis that no income index captures.",
+      "question": "The pervasive issue of nutritional poverty, which affects individuals across both rural hamlets and urban high-rises, presents a ______________ of modern India.\nFill in the blank with the most appropriate option to form a meaningful sentence.",
+      "options": [
+        "disparity",
+        "paradox",
+        "generalisation",
+        "metric"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "Nutritional poverty is the quietest inequality of all - it does not manifest in statistics alone, but in how long people live and how well they live. Addressing it requires more than subsidies or fortified foods; it demands a health system that teaches as much as it treats.\nIndia's success story in poverty reduction often begins with economic metrics. Over the past three decades, while millions have moved above the income poverty line, the cost of disease has pushed millions into poverty. Beneath this economic narrative lies a quieter, more pervasive deprivation: nutritional poverty. Unlike income poverty, which is visible in statistics, nutritional poverty is hidden in blood reports, fatigue, and the gradual erosion of health across generations.\nIt is a paradox of modern India that people in both rural hamlets and urban high-rises suffer from poor nutrition. The poor are deprived of nutrient-rich food because they cannot afford it; the rich, because they do not know what to eat. The first is a poverty of access, the second a poverty of awareness. Together, they form a national crisis that no income index captures.",
+      "question": "Which statement from the passage hints at the truism- 'prevention is better than cure'?",
+      "options": [
+        "Nutritional poverty is the quietest inequality.",
+        "The debate is not between length of life and quality of life.",
+        "Subsidies and fortified foods- both are important.",
+        "A health system is required that teaches as much as it treats."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "Deepti Sharma crowned 'Player of the Tournament', achieves historic first-time double across men's and women's World Cups. She produced a sensational all-round performance to guide India to their first-ever Women's World Cup title, defeating South Africa in the final in Navi Mumbai on Sunday. The all-rounder was named Player of the Tournament after scoring a vital 215 runs and taking 22 wickets, playing a decisive role with both bat and ball.\nDeepti's innings in the final came at a crucial stage when India needed stability in the middle overs. Her composed 58 anchored the innings and helped the team post a competitive total before she turned the match on its head with the ball, dismantling South Africa's batting lineup in the chase, as she finished with 5/39 in 9.3 overs.\nWith her incredible consistency throughout the tournament, Deepti became the first player in Women's World Cup history to achieve the double of 200 runs and 20 wickets in a single edition across the men's and women's World Cups. Across nine matches and seven innings, she scored 215 runs at an average of 30.71 and a strike rate of 90.71, including three half-centuries, with the highest score of 58. She was equally brilliant with the ball, finishing as the tournament's highest wicket-taker with 22 wickets at an average of 24.11 and her best bowling figures of 5/39.She also became the first Indian to claim a five-wicket haul in a Women's World Cup final.\nUnion Agriculture Minister Shivraj Singh Chouhan on Monday congratulated the Indian women's cricket team on their historic victory in the World Cup final against South Africa.\"Our daughters are champions! They have not only won the match, but also won the hearts of the entire nation.This victory shows that the aspirations of India's daughters soar higher than the sky,\" Chouhan said in a post on X.",
+      "question": "Which one of the following did Deepti Sharma not achieve:",
+      "options": [
+        "Player of the Tournament award",
+        "First Women's World Cup title",
+        "Scored three half-centuries",
+        "Scored 200 runs and took 40 wickets"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "Deepti Sharma crowned 'Player of the Tournament', achieves historic first-time double across men's and women's World Cups. She produced a sensational all-round performance to guide India to their first-ever Women's World Cup title, defeating South Africa in the final in Navi Mumbai on Sunday. The all-rounder was named Player of the Tournament after scoring a vital 215 runs and taking 22 wickets, playing a decisive role with both bat and ball.\nDeepti's innings in the final came at a crucial stage when India needed stability in the middle overs. Her composed 58 anchored the innings and helped the team post a competitive total before she turned the match on its head with the ball, dismantling South Africa's batting lineup in the chase, as she finished with 5/39 in 9.3 overs.\nWith her incredible consistency throughout the tournament, Deepti became the first player in Women's World Cup history to achieve the double of 200 runs and 20 wickets in a single edition across the men's and women's World Cups. Across nine matches and seven innings, she scored 215 runs at an average of 30.71 and a strike rate of 90.71, including three half-centuries, with the highest score of 58. She was equally brilliant with the ball, finishing as the tournament's highest wicket-taker with 22 wickets at an average of 24.11 and her best bowling figures of 5/39.She also became the first Indian to claim a five-wicket haul in a Women's World Cup final.\nUnion Agriculture Minister Shivraj Singh Chouhan on Monday congratulated the Indian women's cricket team on their historic victory in the World Cup final against South Africa.\"Our daughters are champions! They have not only won the match, but also won the hearts of the entire nation.This victory shows that the aspirations of India's daughters soar higher than the sky,\" Chouhan said in a post on X.",
+      "question": "Identify the word that has been used metaphorically in the passage :",
+      "options": [
+        "won",
+        "haul",
+        "anchored",
+        "crucial"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "Deepti Sharma crowned 'Player of the Tournament', achieves historic first-time double across men's and women's World Cups. She produced a sensational all-round performance to guide India to their first-ever Women's World Cup title, defeating South Africa in the final in Navi Mumbai on Sunday. The all-rounder was named Player of the Tournament after scoring a vital 215 runs and taking 22 wickets, playing a decisive role with both bat and ball.\nDeepti's innings in the final came at a crucial stage when India needed stability in the middle overs. Her composed 58 anchored the innings and helped the team post a competitive total before she turned the match on its head with the ball, dismantling South Africa's batting lineup in the chase, as she finished with 5/39 in 9.3 overs.\nWith her incredible consistency throughout the tournament, Deepti became the first player in Women's World Cup history to achieve the double of 200 runs and 20 wickets in a single edition across the men's and women's World Cups. Across nine matches and seven innings, she scored 215 runs at an average of 30.71 and a strike rate of 90.71, including three half-centuries, with the highest score of 58. She was equally brilliant with the ball, finishing as the tournament's highest wicket-taker with 22 wickets at an average of 24.11 and her best bowling figures of 5/39.She also became the first Indian to claim a five-wicket haul in a Women's World Cup final.\nUnion Agriculture Minister Shivraj Singh Chouhan on Monday congratulated the Indian women's cricket team on their historic victory in the World Cup final against South Africa.\"Our daughters are champions! They have not only won the match, but also won the hearts of the entire nation.This victory shows that the aspirations of India's daughters soar higher than the sky,\" Chouhan said in a post on X.",
+      "question": "Choose the most appropriate option to complete the given sentence:\nDeepti was named 'Player of the tournament' because she managed to_____________.",
+      "options": [
+        "take 5 wickets in the matches",
+        "take 22 wickets in the matches",
+        "score 58 runs and take 5 wickets off 39 balls in the seven matches.",
+        "score the highest among all the men and women players in both batting and bowling."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "Deepti Sharma crowned 'Player of the Tournament', achieves historic first-time double across men's and women's World Cups. She produced a sensational all-round performance to guide India to their first-ever Women's World Cup title, defeating South Africa in the final in Navi Mumbai on Sunday. The all-rounder was named Player of the Tournament after scoring a vital 215 runs and taking 22 wickets, playing a decisive role with both bat and ball.\nDeepti's innings in the final came at a crucial stage when India needed stability in the middle overs. Her composed 58 anchored the innings and helped the team post a competitive total before she turned the match on its head with the ball, dismantling South Africa's batting lineup in the chase, as she finished with 5/39 in 9.3 overs.\nWith her incredible consistency throughout the tournament, Deepti became the first player in Women's World Cup history to achieve the double of 200 runs and 20 wickets in a single edition across the men's and women's World Cups. Across nine matches and seven innings, she scored 215 runs at an average of 30.71 and a strike rate of 90.71, including three half-centuries, with the highest score of 58. She was equally brilliant with the ball, finishing as the tournament's highest wicket-taker with 22 wickets at an average of 24.11 and her best bowling figures of 5/39.She also became the first Indian to claim a five-wicket haul in a Women's World Cup final.\nUnion Agriculture Minister Shivraj Singh Chouhan on Monday congratulated the Indian women's cricket team on their historic victory in the World Cup final against South Africa.\"Our daughters are champions! They have not only won the match, but also won the hearts of the entire nation.This victory shows that the aspirations of India's daughters soar higher than the sky,\" Chouhan said in a post on X.",
+      "question": "Choose the most appropriate meaning of the word \"anchored\" as it appears in the passage describing Deepti's innings:",
+      "options": [
+        "Physically secured the team to the field.",
+        "Provided essential stability and support to the team's total.",
+        "Caused the final wickets to fall quickly.",
+        "Allowed her to achieve a five-wicket haul later in the game."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "Deepti Sharma crowned 'Player of the Tournament', achieves historic first-time double across men's and women's World Cups. She produced a sensational all-round performance to guide India to their first-ever Women's World Cup title, defeating South Africa in the final in Navi Mumbai on Sunday. The all-rounder was named Player of the Tournament after scoring a vital 215 runs and taking 22 wickets, playing a decisive role with both bat and ball.\nDeepti's innings in the final came at a crucial stage when India needed stability in the middle overs. Her composed 58 anchored the innings and helped the team post a competitive total before she turned the match on its head with the ball, dismantling South Africa's batting lineup in the chase, as she finished with 5/39 in 9.3 overs.\nWith her incredible consistency throughout the tournament, Deepti became the first player in Women's World Cup history to achieve the double of 200 runs and 20 wickets in a single edition across the men's and women's World Cups. Across nine matches and seven innings, she scored 215 runs at an average of 30.71 and a strike rate of 90.71, including three half-centuries, with the highest score of 58. She was equally brilliant with the ball, finishing as the tournament's highest wicket-taker with 22 wickets at an average of 24.11 and her best bowling figures of 5/39.She also became the first Indian to claim a five-wicket haul in a Women's World Cup final.\nUnion Agriculture Minister Shivraj Singh Chouhan on Monday congratulated the Indian women's cricket team on their historic victory in the World Cup final against South Africa.\"Our daughters are champions! They have not only won the match, but also won the hearts of the entire nation.This victory shows that the aspirations of India's daughters soar higher than the sky,\" Chouhan said in a post on X.",
+      "question": "Fill in the blank with the most appropriate option to form a meaningful sentence derived from the statistical description of her performance:\nDeepti Sharma's all-round performance was characterised by an unparalleled level of _______________ , securing her place as the highest wicket-taker and consistently delivering runs throughout the tournament.",
+      "options": [
+        "divergence",
+        "serendipity",
+        "steadiness",
+        "variability"
+      ],
+      "answer": [
+        3
+      ]
+    }
+  ]
+}

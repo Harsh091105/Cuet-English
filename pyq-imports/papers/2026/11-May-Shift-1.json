@@ -1,0 +1,668 @@
+{
+  "year": 2026,
+  "dateAndShift": "11 May Shift 1",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\nA. Rama and Lakshmana accompanying sage Vishwamitra\nB. distress the hermits by disturbing their meditative practices\nC. to the forests to defeat the demons who would\nD. another painting from the same set depicts",
+      "options": [
+        "A, D, B, C",
+        "D, A, C, B",
+        "D, C, B, A",
+        "C, D, B, A"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Select the appropriate word to replace the given group of words:\nThe study of the structure, historical development and a relationship of a language.",
+      "options": [
+        "Philology",
+        "Philately",
+        "Petrology",
+        "Phonetics"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Fill in the blank with the most appropriate word from the options given below:\nAlthough Sudhir did not get much time to prepare, yet he could present the topic ----------- before the board of directors.",
+      "options": [
+        "Effective",
+        "Effectively",
+        "Effectfully",
+        "Affective"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Fill in the blanks in the sentences given in List I with the appropriate idioms given in List II :-\nLIST-I (Sentences) | LIST-II (Idioms)\nA. Harassed by the repeated rebukes by the manager, the salesman decided to __________. | I. tall order\nB. It is a __________ to control pollution in the cities. | II. my cup of tea\nC. Swimming is not __________ as I have no courage. | III. bone of contention\nD. The new flat is a __________ between the two brothers. | IV. put his foot down",
+      "options": [
+        "A - I, B - III, C - II, D - IV",
+        "A - I, B - II, C - IV, D - III",
+        "A - II, B - III, C - I, D - IV",
+        "A - IV, B - I, C - II, D - III"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Select the correct word from the given options to fill in the blank in the given sentence:\nI am ________ to solve this problem today.",
+      "options": [
+        "determination",
+        "determined",
+        "determine",
+        "determining"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Select the option that best expresses the synonym of the given word:\nMortify",
+      "options": [
+        "embarrass",
+        "puzzle",
+        "praise",
+        "coax"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Select the correct words given in List-I to complete the sentences given in List-II :-\nLIST-I | LIST-II\nA. laid off | I. The wise people always___ money for old age.\nB. lay up | II. The workers were___ due to financial problems.\nC. laid out | III. He always violated the rules ___ by the office.\nD. laid down | IV. The gardens were _______ with lawns and flower beds.",
+      "options": [
+        "A - II, B - III, C - I, D - IV",
+        "A - IV, B - II, C - I, D - III",
+        "A - II, B - I, C - IV, D - III",
+        "A - I, B - III, C - II, D - IV"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Select the options that can substitute the given group of words:\nOne who cares about and helps others selflessly.\nA. Altruist\nB. Philanthropist\nC. Benevolent\nD. Philistine",
+      "options": [
+        "A and B only",
+        "A and D only",
+        "A, B and D only",
+        "A, B and C only"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Select the appropriate word to fill in the blank:\nRahul thought he had a good chance to get the job ____________ his uncle was on the company's board of directors.",
+      "options": [
+        "but",
+        "yet",
+        "since",
+        "unless"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Match the phrasal verbs given in List-I with the meanings given in List-II\nLIST-I | LIST-II\nA. Call off | I. visit a place to meet someone\nB. Call at | II. Demand\nC. Call out | III. Suspend or abandon\nD. Call for | IV. Ask to come for help",
+      "options": [
+        "A - I, B - III, C - II, D - IV",
+        "A - III, B - I, C - IV, D - II",
+        "A - III, B - II, C - I, D - IV",
+        "A - II, B - IV, C - I, D - III"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Rearrange the following phrases to complete the beginning of the given sentence:\nScientists and Naturals believe,\nA. that early humans were fruit and vegetable eaters\nB. our anatomy has not changed\nC. including the great Charles Darwin who gave the theory of evolution,\nD. and throughout history",
+      "options": [
+        "A, C, B, D",
+        "C, A, B, D",
+        "C, A, D, B",
+        "A, B, D, C"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Match the Figures of speech given in List-I with their examples in List-II\nLIST-I (Figures of speech) | LIST-II (Examples)\nA. Hyperbole | I. Dearth dwells in every nook and cranny of the slums.\nB. Simile | II. The fair, funny, fragile looking waif.\nC. Personification | III. Malicious words are like bullets that tear through you.\nD. Alliteration | IV. The husband's cruel desertion broke her heart into smithereens.",
+      "options": [
+        "A - II, B - I, C - III, D - IV",
+        "A - III, B - I, C - IV, D - II",
+        "A - IV, B - III, C - I, D - II",
+        "A - II, B - IV, C - I, D - III"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Select the antonym of the given word: Ostentatious",
+      "options": [
+        "grand",
+        "magnificent",
+        "unobtrusive",
+        "lofty"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Choose the appropriate word from the options to fill in the blank:\nAs the structure was illegal, the authorities decided to____________ it.",
+      "options": [
+        "rise",
+        "rays",
+        "raise",
+        "raze"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Select the option which expresses the given sentence in Indirect speech:\nThe visitor said to Sameer,\" Why did your father drag you into this situation?\"",
+      "options": [
+        "The visitor said to Sameer that why his father dragged him into this situation.",
+        "The visitor asked Sameer why his father dragged him into that situation?",
+        "The visitor asked Sameer why his father had dragged him into that situation.",
+        "The visitor told Sameer why his father had dragged him into that situation?"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Choose the option which is grammatically correct:",
+      "options": [
+        "She is enough wise to decide on the right course of action.",
+        "She is wise enough to decide on the right course of action.",
+        "She is too wise to decide on the right course of action.",
+        "She is wise rather to decide on the right course of action."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Select the options that can correctly substitute the given phrase:\nOne who likes to fight-\nA. cheeky\nB. belligerent\nC. bellicose\nD. flippant",
+      "options": [
+        "A, B and C only",
+        "A and D only",
+        "A, B and D",
+        "B and C only"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Identify the most appropriate word which is similar to the underlined word in the following sentence:\nThe first day at the new school is always a MOMENTOUS day for the students.",
+      "options": [
+        "Emotional",
+        "Melancholic",
+        "Sentimental",
+        "Important"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Choose the correctly spelled word from the given options :",
+      "options": [
+        "ingrediants",
+        "ingredients",
+        "ingradients",
+        "engredients"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Fill in the blank with the correctly spelled word from the options given below:\nAfter signing the agreement with the authorities, the mood of the company's director became ___________.",
+      "options": [
+        "ebulient",
+        "ebullient",
+        "ebbulient",
+        "ebuleint"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Match the idioms in List-I with their appropriate meanings in List-II\nLIST-I (IDIOMS) | LIST-II (MEANINGS)\nA. Black and blue | I. Sudden or unexpected shock\nB. Bolt from the blue | II. To be the first to do something\nC. Blaze a trial | III. To beat mercilessly\nD. Blue blood | IV. Belong to the royal family",
+      "options": [
+        "A - I, B - II, C - III, D - IV",
+        "A - III, B - I, C - II, D - IV",
+        "A - I, B - III, C - II, D - IV",
+        "A - II, B - IV, C - III, D - I"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Choose the option which best expresses the same sentence in Passive voice:\nEvery Monday, she paid him rent without fail.",
+      "options": [
+        "She had paid him rent every Monday without fail.",
+        "Every Monday, he was paid rent by her without fail.",
+        "Every Monday, he has been paid rent by her.",
+        "He is paid rent by her, every Monday without fail."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Fill in the blanks with the most suitable word from the options given below:\nThe desire for revenge is very dangerous____________ it does not diminish with time.",
+      "options": [
+        "whereas",
+        "while",
+        "because",
+        "so"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Fill in the blank in the given sentence with the most suitable word from the options given below:\nShe'll have a birthday present of one thousand rupees for five ________ years.",
+      "options": [
+        "Success",
+        "Successive",
+        "Successful",
+        "Succeed"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Choose the most appropriate word from the given options to fill in the blank:\nAll the ministers paid homage and placed the ------------ on the platform.",
+      "options": [
+        "Wrath",
+        "wreath",
+        "rattle",
+        "rattan"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Fill in the blank with the correct word:\nThe ___________________ lady followed the sacrosanct rituals with full devotion.",
+      "options": [
+        "pious",
+        "devious",
+        "sacrilegious",
+        "careless"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Rearrange the following phrases to form a meaningful sentence:-\nA. species continue to live through\nB. by natural or anthropogenic extinction\nC. while individual organisms die without fail,\nD. millions of years unless threatened",
+      "options": [
+        "C, A, D, B",
+        "C, B, D, A",
+        "A, C, D, B",
+        "A, B, C, D"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\nA. to understand the cause of difficulties\nB. in which the counsellor helps the clients\nC. and guide them to sort out issues\nD. counselling is an interactive process",
+      "options": [
+        "D, C, A, B",
+        "A, B, C, D",
+        "D, B, A, C",
+        "C, D, B, A"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Fill in the blank with the appropriate word:\nHis folly will surely ____________ his ruin.",
+      "options": [
+        "bring out",
+        "bring up",
+        "bring about",
+        "bring in"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Fill in the blanks with the most suitable option :\nThe two brothers quarreled __________ the share of their ancestral property.",
+      "options": [
+        "for",
+        "at",
+        "over",
+        "off"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Select the appropriate option to fill in the blank:\nThe mob was ______________ to indulge in a series of acts of arson.",
+      "options": [
+        "inspired",
+        "instigated",
+        "motivated",
+        "animated"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Fill in the blank with the most suitable word from the options given below :-\nThe Principal gave some ______________ suggestions to the students and asked them to call off the strike.",
+      "options": [
+        "Alternate",
+        "Alternating",
+        "Alternately",
+        "Altering"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Select the most appropriate antonym to the underlined word in the sentence given below:\nThe judge appreciated the young speaker for his IMMACULATE style of speaking.",
+      "options": [
+        "Tidy",
+        "Perilous",
+        "Flawed",
+        "Flawless"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Match the expressions given in List I with the appropriate figures of speech given in List II :\nLIST-I (Phrases) | LIST-II (Figures of speech)\nA. Her voice crowds up and down the lawn | I. Alliteration\nB. He makes no friend, who never made a foe. | II. Personification\nC. Singing in summer in full-throated ease | III. Hyperbole\nD. Winter laid its icy hands over the city. | IV. Epigram",
+      "options": [
+        "A - II, B - III, C - I, D - IV",
+        "A - IV, B - I, C - II, D - III",
+        "A - III, B - II, C - I, D - IV",
+        "A - III, B - IV, C - I, D - II"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Select the correct pairs of antonyms from the given options:\nA. feisty, frisky\nB. feasting, starving\nC. feline, cunning\nD. fecund, barren",
+      "options": [
+        "A and D only",
+        "B and D only",
+        "A, B and D only",
+        "B and C only"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\nA. within the country and internationally, for many reasons\nB. with globalization\nC. where people travel from one place to another,\nD. the world has become a small place",
+      "options": [
+        "A, C, D, B",
+        "C, D, B, A",
+        "D, B, A, C",
+        "B, D, C, A"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Fill in the blanks with the most appropriate option :\nKindness is a quality that is alien _________ Harish.",
+      "options": [
+        "for",
+        "to",
+        "about",
+        "of"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Match the idioms given in List-I with the appropriate meanings in List-II\nLIST-I (IDIOMS) | LIST-II (MEANINGS)\nA. Get into hot waters | I. Inexperienced\nB. Green horn | II. To bribe\nC. Give a wide berth | III. Get into trouble\nD. Grease the palm | IV. To avoid",
+      "options": [
+        "A - II, B - IV, C - I, D - III",
+        "A - I, B - II, C - III, D - IV",
+        "A - III, B - I, C - IV, D - II",
+        "A - I, B - III, C - IV, D - II"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Select the most appropriate word from the given options that has a similar meaning to the word: BRITTLE.",
+      "options": [
+        "Fragile",
+        "Tangy",
+        "Flexible",
+        "Radiant"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Fill in the blank with the most suitable word from the options given below:-\nThe nurse asked the patient to ______ down and take some rest for speedy recovery.",
+      "options": [
+        "lain",
+        "lie",
+        "lay",
+        "laid"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "There's a certain magic in the first chill of season... that moment when India's forests stir back to life. The sanctuary gates creak open, migratory birds return, and air carries that unmistakable scent of damp leaves and wild earth. In western Odisha, Dibrugarh Wildlife Sanctuary, near Sambalpur, is at the heart of this quiet awakening. Now on the cusp of being declared India's newest tiger reserve, it's drawing attention not just for its Wildlife, but for the people who have helped it thrive. Spread across forested slopes along the shimmering Hirakud reservoir, Dibrugarh is a revelation—serene, scenic, and full of small surprises. Mornings here are a melody of birdsongs echoing over still water. Spotted deer and langurs, dart through sal forests while eagles trace lazy circles in the sky. On Bot Island, thousands of bats hang like dark fruits from ancient trees. What was once an overlooked stretch of woodland is today one of eastern India's most inspiring stories of eco-tourism and community-led conservation.\nAt the edge of this wilderness lies Sambalpur, a city that rests gracefully along Mahanadi River. Its past stretches from the Chauhan dynasty to colonial days, and its present hums with trade, textiles, and temple bells. The river runs through it all, shaping lives, livelihoods, and legends.\nA short drive away, Hirakud Dam stands as both an engineering marvel and landscape poetry, a structure that tames Mahanadi yet adds to its splendour. Built in 1950, it remains one of world's longest earthen dams. From Gandhi Minar viewpoint, the reservoir stretches like molten silver, dotted with fishing boats and green islets— same waters that cradle Dibrugarh's forests. Back in the narrow lanes of Sambalpur, looms click, and threads gleam. This is where the famed Sambalpuri ikat is born, each fabric a labor of precision and patience. During festivals, the city turns into a living gallery, women draped in ikat saris, men in handwoven kurtas—each garment carrying stories of skill, soil, and heritage.",
+      "question": "Identify the figure of speech used in the line 'Thousands of bats hang like dark fruits'.",
+      "options": [
+        "Alliteration",
+        "Metaphor",
+        "Personification",
+        "Simile"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "There's a certain magic in the first chill of season... that moment when India's forests stir back to life. The sanctuary gates creak open, migratory birds return, and air carries that unmistakable scent of damp leaves and wild earth. In western Odisha, Dibrugarh Wildlife Sanctuary, near Sambalpur, is at the heart of this quiet awakening. Now on the cusp of being declared India's newest tiger reserve, it's drawing attention not just for its Wildlife, but for the people who have helped it thrive. Spread across forested slopes along the shimmering Hirakud reservoir, Dibrugarh is a revelation—serene, scenic, and full of small surprises. Mornings here are a melody of birdsongs echoing over still water. Spotted deer and langurs, dart through sal forests while eagles trace lazy circles in the sky. On Bot Island, thousands of bats hang like dark fruits from ancient trees. What was once an overlooked stretch of woodland is today one of eastern India's most inspiring stories of eco-tourism and community-led conservation.\nAt the edge of this wilderness lies Sambalpur, a city that rests gracefully along Mahanadi River. Its past stretches from the Chauhan dynasty to colonial days, and its present hums with trade, textiles, and temple bells. The river runs through it all, shaping lives, livelihoods, and legends.\nA short drive away, Hirakud Dam stands as both an engineering marvel and landscape poetry, a structure that tames Mahanadi yet adds to its splendour. Built in 1950, it remains one of world's longest earthen dams. From Gandhi Minar viewpoint, the reservoir stretches like molten silver, dotted with fishing boats and green islets— same waters that cradle Dibrugarh's forests. Back in the narrow lanes of Sambalpur, looms click, and threads gleam. This is where the famed Sambalpuri ikat is born, each fabric a labor of precision and patience. During festivals, the city turns into a living gallery, women draped in ikat saris, men in handwoven kurtas—each garment carrying stories of skill, soil, and heritage.",
+      "question": "Identify the meaning of the underlined word in the line, 'this is where the famed sambalpuri ikat is born'.",
+      "options": [
+        "Gallery",
+        "Handwoven fabric",
+        "mass produced fabric",
+        "Heritage"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "There's a certain magic in the first chill of season... that moment when India's forests stir back to life. The sanctuary gates creak open, migratory birds return, and air carries that unmistakable scent of damp leaves and wild earth. In western Odisha, Dibrugarh Wildlife Sanctuary, near Sambalpur, is at the heart of this quiet awakening. Now on the cusp of being declared India's newest tiger reserve, it's drawing attention not just for its Wildlife, but for the people who have helped it thrive. Spread across forested slopes along the shimmering Hirakud reservoir, Dibrugarh is a revelation—serene, scenic, and full of small surprises. Mornings here are a melody of birdsongs echoing over still water. Spotted deer and langurs, dart through sal forests while eagles trace lazy circles in the sky. On Bot Island, thousands of bats hang like dark fruits from ancient trees. What was once an overlooked stretch of woodland is today one of eastern India's most inspiring stories of eco-tourism and community-led conservation.\nAt the edge of this wilderness lies Sambalpur, a city that rests gracefully along Mahanadi River. Its past stretches from the Chauhan dynasty to colonial days, and its present hums with trade, textiles, and temple bells. The river runs through it all, shaping lives, livelihoods, and legends.\nA short drive away, Hirakud Dam stands as both an engineering marvel and landscape poetry, a structure that tames Mahanadi yet adds to its splendour. Built in 1950, it remains one of world's longest earthen dams. From Gandhi Minar viewpoint, the reservoir stretches like molten silver, dotted with fishing boats and green islets— same waters that cradle Dibrugarh's forests. Back in the narrow lanes of Sambalpur, looms click, and threads gleam. This is where the famed Sambalpuri ikat is born, each fabric a labor of precision and patience. During festivals, the city turns into a living gallery, women draped in ikat saris, men in handwoven kurtas—each garment carrying stories of skill, soil, and heritage.",
+      "question": "Which of the following river runs through the city of Sambalpur?",
+      "options": [
+        "Western river",
+        "Hirakund river",
+        "Woodland river",
+        "Mahanadi river"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "There's a certain magic in the first chill of season... that moment when India's forests stir back to life. The sanctuary gates creak open, migratory birds return, and air carries that unmistakable scent of damp leaves and wild earth. In western Odisha, Dibrugarh Wildlife Sanctuary, near Sambalpur, is at the heart of this quiet awakening. Now on the cusp of being declared India's newest tiger reserve, it's drawing attention not just for its Wildlife, but for the people who have helped it thrive. Spread across forested slopes along the shimmering Hirakud reservoir, Dibrugarh is a revelation—serene, scenic, and full of small surprises. Mornings here are a melody of birdsongs echoing over still water. Spotted deer and langurs, dart through sal forests while eagles trace lazy circles in the sky. On Bot Island, thousands of bats hang like dark fruits from ancient trees. What was once an overlooked stretch of woodland is today one of eastern India's most inspiring stories of eco-tourism and community-led conservation.\nAt the edge of this wilderness lies Sambalpur, a city that rests gracefully along Mahanadi River. Its past stretches from the Chauhan dynasty to colonial days, and its present hums with trade, textiles, and temple bells. The river runs through it all, shaping lives, livelihoods, and legends.\nA short drive away, Hirakud Dam stands as both an engineering marvel and landscape poetry, a structure that tames Mahanadi yet adds to its splendour. Built in 1950, it remains one of world's longest earthen dams. From Gandhi Minar viewpoint, the reservoir stretches like molten silver, dotted with fishing boats and green islets— same waters that cradle Dibrugarh's forests. Back in the narrow lanes of Sambalpur, looms click, and threads gleam. This is where the famed Sambalpuri ikat is born, each fabric a labor of precision and patience. During festivals, the city turns into a living gallery, women draped in ikat saris, men in handwoven kurtas—each garment carrying stories of skill, soil, and heritage.",
+      "question": "The main profession of the people in sambalpur is-",
+      "options": [
+        "Animal Training",
+        "Wild life awakening",
+        "Textile and weaving",
+        "Engineering the dam"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "There's a certain magic in the first chill of season... that moment when India's forests stir back to life. The sanctuary gates creak open, migratory birds return, and air carries that unmistakable scent of damp leaves and wild earth. In western Odisha, Dibrugarh Wildlife Sanctuary, near Sambalpur, is at the heart of this quiet awakening. Now on the cusp of being declared India's newest tiger reserve, it's drawing attention not just for its Wildlife, but for the people who have helped it thrive. Spread across forested slopes along the shimmering Hirakud reservoir, Dibrugarh is a revelation—serene, scenic, and full of small surprises. Mornings here are a melody of birdsongs echoing over still water. Spotted deer and langurs, dart through sal forests while eagles trace lazy circles in the sky. On Bot Island, thousands of bats hang like dark fruits from ancient trees. What was once an overlooked stretch of woodland is today one of eastern India's most inspiring stories of eco-tourism and community-led conservation.\nAt the edge of this wilderness lies Sambalpur, a city that rests gracefully along Mahanadi River. Its past stretches from the Chauhan dynasty to colonial days, and its present hums with trade, textiles, and temple bells. The river runs through it all, shaping lives, livelihoods, and legends.\nA short drive away, Hirakud Dam stands as both an engineering marvel and landscape poetry, a structure that tames Mahanadi yet adds to its splendour. Built in 1950, it remains one of world's longest earthen dams. From Gandhi Minar viewpoint, the reservoir stretches like molten silver, dotted with fishing boats and green islets— same waters that cradle Dibrugarh's forests. Back in the narrow lanes of Sambalpur, looms click, and threads gleam. This is where the famed Sambalpuri ikat is born, each fabric a labor of precision and patience. During festivals, the city turns into a living gallery, women draped in ikat saris, men in handwoven kurtas—each garment carrying stories of skill, soil, and heritage.",
+      "question": "Dibrugarh Wildlife Sanctuary is attracting tourists because of its-",
+      "options": [
+        "Wildlife",
+        "Mahanadi River",
+        "Community-led Conservation",
+        "Engineering Marvel"
+      ],
+      "answer": [
+        1,
+        3
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "One day several months ago, my elder brother, who was ninety-five years old then, called me on phone from Rameswaram. He started the conversation by narrating an incident about my friend's visit to him. During the discussion, my friend asked my brother, \"How old is your house?\" He said, \"The house was built by our father, more than a century ago. My younger brother, and my earning grandchildren have now come out with a proposal to build a new house in the same place after demolishing this one.\" My friend said he would not want to see such a historical place demolished. He was willing to make an arrangement through a trust to transform the house into a museum and library, while alternative accommodation was worked out for my brother and his family. My brother, was calling me, to say he was against the friend's proposal. \"I would like to live in the house where I have grown and lived for ninety-five years. I would like to build a new house in the same place through the earnings of my kith and kin. I would not like to have any other arrangements. You thank your friend in a nice way\". It struck me,—here is a man who would like to lead his life on his own terms and does not want any help, well-meant though it might be. It was a great learning for me, and I saw in my brother, a reflection of my father, who lived to 103 years and inculcated such a tradition in us.",
+      "question": "Choose the best option to complete the sentence:\nFrom the offer made by the narrator's friend, it's evident that the friend is-",
+      "options": [
+        "greedy",
+        "an opportunist",
+        "a Romanist",
+        "an Antiquarian"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "One day several months ago, my elder brother, who was ninety-five years old then, called me on phone from Rameswaram. He started the conversation by narrating an incident about my friend's visit to him. During the discussion, my friend asked my brother, \"How old is your house?\" He said, \"The house was built by our father, more than a century ago. My younger brother, and my earning grandchildren have now come out with a proposal to build a new house in the same place after demolishing this one.\" My friend said he would not want to see such a historical place demolished. He was willing to make an arrangement through a trust to transform the house into a museum and library, while alternative accommodation was worked out for my brother and his family. My brother, was calling me, to say he was against the friend's proposal. \"I would like to live in the house where I have grown and lived for ninety-five years. I would like to build a new house in the same place through the earnings of my kith and kin. I would not like to have any other arrangements. You thank your friend in a nice way\". It struck me,—here is a man who would like to lead his life on his own terms and does not want any help, well-meant though it might be. It was a great learning for me, and I saw in my brother, a reflection of my father, who lived to 103 years and inculcated such a tradition in us.",
+      "question": "Choose the correct option to complete the sentence-\nThe narrator's friend did not want the house to be demolished because it was ___________.",
+      "options": [
+        "a magnificent building",
+        "a historical building",
+        "an architectural marvel",
+        "a newly constructed building"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "One day several months ago, my elder brother, who was ninety-five years old then, called me on phone from Rameswaram. He started the conversation by narrating an incident about my friend's visit to him. During the discussion, my friend asked my brother, \"How old is your house?\" He said, \"The house was built by our father, more than a century ago. My younger brother, and my earning grandchildren have now come out with a proposal to build a new house in the same place after demolishing this one.\" My friend said he would not want to see such a historical place demolished. He was willing to make an arrangement through a trust to transform the house into a museum and library, while alternative accommodation was worked out for my brother and his family. My brother, was calling me, to say he was against the friend's proposal. \"I would like to live in the house where I have grown and lived for ninety-five years. I would like to build a new house in the same place through the earnings of my kith and kin. I would not like to have any other arrangements. You thank your friend in a nice way\". It struck me,—here is a man who would like to lead his life on his own terms and does not want any help, well-meant though it might be. It was a great learning for me, and I saw in my brother, a reflection of my father, who lived to 103 years and inculcated such a tradition in us.",
+      "question": "Choose the best option-\nIdentify the meaning of the phrase 'kith and kin'",
+      "options": [
+        "Friends",
+        "Relatives",
+        "Parents",
+        "Students"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "One day several months ago, my elder brother, who was ninety-five years old then, called me on phone from Rameswaram. He started the conversation by narrating an incident about my friend's visit to him. During the discussion, my friend asked my brother, \"How old is your house?\" He said, \"The house was built by our father, more than a century ago. My younger brother, and my earning grandchildren have now come out with a proposal to build a new house in the same place after demolishing this one.\" My friend said he would not want to see such a historical place demolished. He was willing to make an arrangement through a trust to transform the house into a museum and library, while alternative accommodation was worked out for my brother and his family. My brother, was calling me, to say he was against the friend's proposal. \"I would like to live in the house where I have grown and lived for ninety-five years. I would like to build a new house in the same place through the earnings of my kith and kin. I would not like to have any other arrangements. You thank your friend in a nice way\". It struck me,—here is a man who would like to lead his life on his own terms and does not want any help, well-meant though it might be. It was a great learning for me, and I saw in my brother, a reflection of my father, who lived to 103 years and inculcated such a tradition in us.",
+      "question": "Choose the best option to explain the given phrase.\nIt struck me",
+      "options": [
+        "To hit as a kick",
+        "To attack suddenly",
+        "To come to mind suddenly",
+        "To take down or dismantle"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "One day several months ago, my elder brother, who was ninety-five years old then, called me on phone from Rameswaram. He started the conversation by narrating an incident about my friend's visit to him. During the discussion, my friend asked my brother, \"How old is your house?\" He said, \"The house was built by our father, more than a century ago. My younger brother, and my earning grandchildren have now come out with a proposal to build a new house in the same place after demolishing this one.\" My friend said he would not want to see such a historical place demolished. He was willing to make an arrangement through a trust to transform the house into a museum and library, while alternative accommodation was worked out for my brother and his family. My brother, was calling me, to say he was against the friend's proposal. \"I would like to live in the house where I have grown and lived for ninety-five years. I would like to build a new house in the same place through the earnings of my kith and kin. I would not like to have any other arrangements. You thank your friend in a nice way\". It struck me,—here is a man who would like to lead his life on his own terms and does not want any help, well-meant though it might be. It was a great learning for me, and I saw in my brother, a reflection of my father, who lived to 103 years and inculcated such a tradition in us.",
+      "question": "Which among the following was not a topic of conversation between the narrator and his elder brother?",
+      "options": [
+        "Buying a new house for the narrator",
+        "Transforming the house into a museum",
+        "Transforming the house into a library",
+        "Making arrangements through a trust"
+      ],
+      "answer": [
+        1
+      ]
+    }
+  ]
+}

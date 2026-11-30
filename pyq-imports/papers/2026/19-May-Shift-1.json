@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "19 May Shift 1",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Which of the following sentences show the correct use of idioms:\n(A) Don't try and cut corners. Your product will be rejected.\n(B) Ram and Mohan fought over something but now they have decided to burn the candle at both ends.\n(C) The teacher's presence at the end-of-term party was like a wild goose chase.\n(D) The young man was too green not to be cheated by his shrewd employer.",
+      "options": [
+        "(A) and (D) only",
+        "(B) and (D) only",
+        "(A) and (C) only",
+        "(B) and (C) only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Choose the correct indirect transformation of the given sentence.\nThe guest said, \"I am enjoying the company of my friends after a long time.\"",
+      "options": [
+        "The guest said that he is enjoying the company of his friends after a long time.",
+        "The guest said that he was enjoying the company of his friends after a long time.",
+        "The guest said that he had enjoyed the company of his friends after a long time.",
+        "The guest said that I enjoyed the company of my friends after a long time."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Choose the most appropriate option to fill in the blank.\n____ the government takes stringent measures, the problem will not be solved.",
+      "options": [
+        "Although",
+        "Unless",
+        "As",
+        "When"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Match the idioms given in List-I with the meanings given in List-II.\nList-I (Idioms) | List-II (Meanings)\n(A) Blow your own trumpet | (I) Very early in the morning\n(B) Labour of Hercules | (II) Talk boastfully about yourself\n(C) Beggar belief | (III) Task requiring enormous strength\n(D) Up with the lark | (IV) Be too extraordinary to be believed",
+      "options": [
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (II), (B) - (IV), (C) - (III), (D) - (I)",
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Choose the correctly spelled word to fill in the blank:\nOne should believe in the ___ of life to lead a stress-free life.",
+      "options": [
+        "evanescence",
+        "ivanescense",
+        "evaniscense",
+        "evanascence"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Choose the most appropriate word to fill in the blank:\nThe foul smell from the ___ of a dog lying in the central park was making it impossible to go for the morning walk.",
+      "options": [
+        "carcass",
+        "corpus",
+        "corps",
+        "coarse"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Choose the most appropriate option to fill in the blank:\n___ our flight from Delhi to Mumbai was delayed because of bad weather, we missed our connection to Dubai and had to spend six hours at the airport. ___ being delayed, we still had a good trip.",
+      "options": [
+        "After, Despite",
+        "If, Although",
+        "Although, Unless",
+        "After, Unless"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Fill in the blanks in the sentences given in List-I with the appropriate phrasal verbs given in List-II.\nList-I (Sentences) | List-II (Phrasal Verbs)\n(A) My mother will always ___ me in all my difficult times. | (I) stand out\n(B) Four points ___ as being more important than the rest. | (II) stand up\n(C) You must ___ for your rights. | (III) stands for\n(D) I.I.M. ___ Indian Institute of Management. | (IV) stand by",
+      "options": [
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Match the Idioms given in List-I with the meanings given in List-II.\nList-I (Idioms) | List-II (Meanings)\n(A) Man of letters | (I) Be victorious or successful\n(B) Carry the day | (II) Partial success\n(C) Flash in the pan | (III) Happier times\n(D) Halcyon Days | (IV) Learned",
+      "options": [
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (III), (B) - (IV) (C) - (I), (D) - (II)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Rearrange the following phrases in the proper sequence to complete the following sentence:\nA good citizen will--\n(A). to the rights and well-being of others\n(B). obey the laws and take care\n(C). is done with due regard\n(D). that everything he does",
+      "options": [
+        "(C), (B), (A), (D)",
+        "(B), (D), (C), (A)",
+        "(D), (B), (A), (C)",
+        "(D), (B), (C), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Identify the figure of speech used in the given sentence:\nThere was a deafening silence before the crest of the huge wave broke onto the deck.",
+      "options": [
+        "Irony",
+        "Oxymoron",
+        "Hyperbole",
+        "Pun"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Choose the correct passive construction of the given sentence.\nWhy did your friend write such a letter?",
+      "options": [
+        "Why does your friend write such a letter?",
+        "Why is such a letter written by your friend?",
+        "Why will your friend write such a letter?",
+        "Why was such a letter written by your friend?"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Which one of the following sentences explains the meaning of the word 'Polyglot'?",
+      "options": [
+        "Mr. Kapoor's family owns many properties in Bhopal.",
+        "Miss. Jyoti offers coaching in all subjects.",
+        "Miss. Veena can speak more than five languages fluently.",
+        "Mr. Naveen works in multiple organisations to earn more money."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Match the figures of speech given in List-I with the sentences given in List-II.\nList-I (Figures of Speech) | List-II (Sentences)\n(A) Simile | (I) He runs faster than the wind.\n(B) Personification | (II) He fought like a lion in the battle.\n(C) Metaphor | (III) The moon smiled down on the earth.\n(D) Hyperbole | (IV) She is the nightingale of our class.",
+      "options": [
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (II), (B) - (IV), (C) - (III), (D) - (I)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Choose the correct antonym of the following word: ADVERSITY",
+      "options": [
+        "Fatality",
+        "Serendipity",
+        "Catastrophe",
+        "Contretemps"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Choose the most appropriate option to fill in the blank:\nMohan's parents ______him up in a such a disciplined manner that you can not find a fault in his behaviour.",
+      "options": [
+        "have brought",
+        "has brought",
+        "will brought",
+        "are brought"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Rearrange the following phrases in the proper sequence to complete the following sentence:\nFor generations man has--\n(A). survive or wiped out\n(B). struggled against the wilds to\n(C). decides whether animals and plants\n(D). create a world where only he",
+      "options": [
+        "(A), (B), (D), (C)",
+        "(A), (C), (D), (B)",
+        "(C), (A), (B), (D)",
+        "(B), (D), (C), (A)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Fill in the blanks in the sentences given in List-I with the appropriate phrasal verbs given in List-II.\nList-I (Sentences) | List-II (Phrasal verbs)\n(A) Rita was advised to ___the business proposal if she had the slightest doubt. | (I) turn up\n(B) After the divorce, he tried to ___ the children ___ their mother. | (II) turn down\n(C) I was told that if I don't ___ on time I would be antagonising my boss. | (III) turn off\n(D) Before you go to bed ___ the lights. | (IV) turn against",
+      "options": [
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Which one of the following best explains the word 'Petrology'?",
+      "options": [
+        "Mr. James spent his entire life in the study of birds.",
+        "Meena has vast experience of doing choreography for many events.",
+        "Shyam is doing scientific study of rocks.",
+        "Sita is studying communication between minds by some means other than sensory perception."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Choose the correct option to fill in the blank:\nDo you have any plans of _____ Shimla during this weekend?",
+      "options": [
+        "to visit",
+        "visit",
+        "will visit",
+        "visiting"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Which of the following sentences are grammatically correct?\n(A) Macbeth is the better drama in English.\n(B) Othello is the best than any other drama in English.\n(C) No other drama in English is as good as Hamlet.\n(D) Macbeth is as wise as Othello.\nChoose the correct option from the following.",
+      "options": [
+        "(A) and (B) only",
+        "(B) and (C) only",
+        "(C) and (D) only",
+        "(B) and (D) only"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Choose the most appropriate option to fill in the blank:\nThe vehicle is well maintained by the owner as it is very ____ used.",
+      "options": [
+        "alarmingly",
+        "sparingly",
+        "roughly",
+        "carelessly"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Rearrange the following phrases to form a meaningful sentence.\n(A). their inability to evolve a judicious mixture\n(B). of the developing countries on economic front is\n(C). of import substitution and export promotion\n(D). one of the major causes of failure",
+      "options": [
+        "(D), (B), (A), (C)",
+        "(A), (C), (D), (B)",
+        "(D), (A), (B), (C)",
+        "(A), (C), (D), (B)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Choose the correct synonym of the following word: OSTRACISE",
+      "options": [
+        "Subsume",
+        "Outcast",
+        "Output",
+        "Outsmart"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Choose the correct synonym of the following word:\nWRETCHED",
+      "options": [
+        "Miserable",
+        "Fortunate",
+        "Isolated",
+        "Unimaginable"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Choose the correct synonym of the following word: CONUNDRUM",
+      "options": [
+        "Idea",
+        "Confession",
+        "Riddle",
+        "Conference"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Rearrange the following phrases to form a meaningful sentence.\n(A). you want in life is to identify\n(B). an action plan to move forward\n(C). one of the first steps to achieving everything\n(D). and develop your strengths and set in place",
+      "options": [
+        "(B), (A), (C), (D)",
+        "(B), (C), (A), (D)",
+        "(C), (A), (D), (B)",
+        "(D), (C), (A), (B)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Choose the correct option to fill in the blank.\nNikita was annoyed ___ her friends on account of their rude behaviour.",
+      "options": [
+        "at",
+        "with",
+        "against",
+        "to"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Choose the correct option to fill in the blank:\nMy neighbour, Mr. Johar is a dealer who deals ___ ready-made garments.",
+      "options": [
+        "with",
+        "for",
+        "in",
+        "on"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Choose the correct antonym of the following underlined word:\nMr. Naren relinquished his luxurious life to indulge in humanitarian service.",
+      "options": [
+        "forsake",
+        "revelled",
+        "retained",
+        "inherited"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Choose the correctly spelled word to fill in the blank:\nThe students of the institution gave a _____ welcome to their victorious cricket team.",
+      "options": [
+        "timaltius",
+        "tumaltous",
+        "tumultuous",
+        "tomeltuous"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Rearrange the following phrases to form a meaningful sentence.\n(A). it's wise to sign up\n(B). get all the basics under your belt\n(C). if you want to go diving\n(D). for an open water course to",
+      "options": [
+        "(A), (B), (D), (C)",
+        "(C), (A), (D), (B)",
+        "(B), (A), (C), (D)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Choose the most appropriate option to fill in the blank:\nMy father ____ me to join the debate club during my school days and it helped me a lot.",
+      "options": [
+        "forbade",
+        "frustrated",
+        "persuaded",
+        "ignored"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Choose the correct antonym of the following underlined word:\nThe chairman's little joke provided a rare moment of levity in an otherwise dreary meeting.",
+      "options": [
+        "volatility",
+        "buoyancy",
+        "lightness",
+        "gravity"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Choose the grammatically correct sentences from the following:\n(A) His latest play was panned by the critics, which is strange, since all his previous works were universally lauded.\n(B) Of all the movies I have seen, that was the more entertaining.\n(C) With advancing age my father has become more forgetful.\n(D) Pari is such a most humble person, she never talks about herself.",
+      "options": [
+        "(A) and (B) only",
+        "(B) and (C) only",
+        "(C) and (D) only",
+        "(A) and (C) only"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Fill in the blanks given in List-I with the most appropriate options given in List-II\nList-I (Sentences) | List-II (Options)\n(A) He is so_____. I wish he would restraint himself when required. | (I) effable\n(B) It's a pleasure to meet Rani, she gives you such an __welcome. | (II) taciturn\n(C) I thought he was rather_____ when I first met him. He hardly spoke. | (III) diffidence\n(D) She overcame her natural____and spoke with great frankness. | (IV) impetuous",
+      "options": [
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (II), (B) - (III), (C) - (I), (D) - (IV)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Fill in the blanks in the sentences given in List-I with the appropriate phrasal verbs given in List-II.\nList-I (Sentences) | List-II (Phrasal Verbs)\n(A) The doctor advised him to ___ smoking. | (I) give away\n(B) I had to ___all my toys to the orphanage when we moved houses due to lack of space. | (II) give back\n(C) The rebels were forced to ___. | (III) give up\n(D) Manish doesn't have the responsibility to ___ the money he has borrowed. | (IV) give in",
+      "options": [
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)",
+        "(A) - (IV), (B) - (II), (C) - (I), (D) - (III)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Which one of the following sentences best explains the meaning of the word 'Incorrigible'?",
+      "options": [
+        "Mira can independently handle her responsibilities.",
+        "Despite many warnings, Nitin never reached school on time.",
+        "Avinash was found to be irresponsible towards his team members.",
+        "Mr. Gosh is the most admired musician in the academy."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Choose the most appropriate option to fill in the blank:\n_____ she was very lonely, but now she has made a few friends.",
+      "options": [
+        "Initially",
+        "Fortunately",
+        "Rarely",
+        "Virtually"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Choose the most appropriate word to fill in the blank:\nVijay's grandmother is a strong lady who is ready to ____ herself to the city life.",
+      "options": [
+        "adept",
+        "adrift",
+        "adopt",
+        "adapt"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "Immersing oneself in nature can profoundly impact physical health. Outdoor activities such as hiking, biking or walking in natural settings improve cardiovascular health, increase fitness levels and reduce stress. Breathing fresh air and soaking up sunlight also enhances vitamin D production, supporting bone health and boosting the immune system.\nNature is a powerful antidote to stress and anxiety, promoting mental and emotional well-being. Nature's sights, sounds, and smells calm the mind, reducing tension and enhancing mood. Studies have shown that spending time in natural environments decreases symptoms of depression and anxiety while increasing feelings of happiness and well-being. The beauty and tranquility of nature provide a much-needed escape from the pressures of daily life, allowing for reflection, mindfulness and relaxation.\nImmersion in natural settings fosters a sense of awe, wonder and spirituality, encouraging contemplation and introspection. The rhythmic sounds of waves crashing on the shore, the rustling of leaves or the sight of a breathtaking sunset can evoke a sense of peace and serenity.\nEngaging in gardening or spending time in green spaces has been recognised as \"eco-therapy\" or \"green therapy.\" Working with plants, digging in the soil and tending to a garden have been shown to reduce symptoms of stress, anxiety and depression. Caring for living things and witnessing the growth and transformation of plants brings a sense of purpose and fulfillment. Furthermore, participation in nature conservation efforts allows individuals to contribute to the planet's well-being and fostering a sense of environmental stewardship.",
+      "question": "According to the passage benefits of outdoor activities does not include:",
+      "options": [
+        "Production of Vitamin D",
+        "Improvement in bone health",
+        "Reduction in skin diseases",
+        "Strengthening the immune system"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "Immersing oneself in nature can profoundly impact physical health. Outdoor activities such as hiking, biking or walking in natural settings improve cardiovascular health, increase fitness levels and reduce stress. Breathing fresh air and soaking up sunlight also enhances vitamin D production, supporting bone health and boosting the immune system.\nNature is a powerful antidote to stress and anxiety, promoting mental and emotional well-being. Nature's sights, sounds, and smells calm the mind, reducing tension and enhancing mood. Studies have shown that spending time in natural environments decreases symptoms of depression and anxiety while increasing feelings of happiness and well-being. The beauty and tranquility of nature provide a much-needed escape from the pressures of daily life, allowing for reflection, mindfulness and relaxation.\nImmersion in natural settings fosters a sense of awe, wonder and spirituality, encouraging contemplation and introspection. The rhythmic sounds of waves crashing on the shore, the rustling of leaves or the sight of a breathtaking sunset can evoke a sense of peace and serenity.\nEngaging in gardening or spending time in green spaces has been recognised as \"eco-therapy\" or \"green therapy.\" Working with plants, digging in the soil and tending to a garden have been shown to reduce symptoms of stress, anxiety and depression. Caring for living things and witnessing the growth and transformation of plants brings a sense of purpose and fulfillment. Furthermore, participation in nature conservation efforts allows individuals to contribute to the planet's well-being and fostering a sense of environmental stewardship.",
+      "question": "How does 'Eco-therapy' or 'Green therapy' contribute to the well-being of the planet?",
+      "options": [
+        "The outdoor activities such as hiking, biking and walking are good for nature.",
+        "More engagement of human beings will lead to the exploitation of nature.",
+        "The individual's engagement with nature contributes to conservation of the environment.",
+        "People will start making their houses in the forest, which will lead to the conservation of nature."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "Immersing oneself in nature can profoundly impact physical health. Outdoor activities such as hiking, biking or walking in natural settings improve cardiovascular health, increase fitness levels and reduce stress. Breathing fresh air and soaking up sunlight also enhances vitamin D production, supporting bone health and boosting the immune system.\nNature is a powerful antidote to stress and anxiety, promoting mental and emotional well-being. Nature's sights, sounds, and smells calm the mind, reducing tension and enhancing mood. Studies have shown that spending time in natural environments decreases symptoms of depression and anxiety while increasing feelings of happiness and well-being. The beauty and tranquility of nature provide a much-needed escape from the pressures of daily life, allowing for reflection, mindfulness and relaxation.\nImmersion in natural settings fosters a sense of awe, wonder and spirituality, encouraging contemplation and introspection. The rhythmic sounds of waves crashing on the shore, the rustling of leaves or the sight of a breathtaking sunset can evoke a sense of peace and serenity.\nEngaging in gardening or spending time in green spaces has been recognised as \"eco-therapy\" or \"green therapy.\" Working with plants, digging in the soil and tending to a garden have been shown to reduce symptoms of stress, anxiety and depression. Caring for living things and witnessing the growth and transformation of plants brings a sense of purpose and fulfillment. Furthermore, participation in nature conservation efforts allows individuals to contribute to the planet's well-being and fostering a sense of environmental stewardship.",
+      "question": "One can bring a sense of purpose and fulfillment to one's life by:",
+      "options": [
+        "engaging in outdoor activities.",
+        "nurturing and observing the growth of plants.",
+        "setting large and small goals in life.",
+        "breathing fresh air and soaking up sunlight."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "Immersing oneself in nature can profoundly impact physical health. Outdoor activities such as hiking, biking or walking in natural settings improve cardiovascular health, increase fitness levels and reduce stress. Breathing fresh air and soaking up sunlight also enhances vitamin D production, supporting bone health and boosting the immune system.\nNature is a powerful antidote to stress and anxiety, promoting mental and emotional well-being. Nature's sights, sounds, and smells calm the mind, reducing tension and enhancing mood. Studies have shown that spending time in natural environments decreases symptoms of depression and anxiety while increasing feelings of happiness and well-being. The beauty and tranquility of nature provide a much-needed escape from the pressures of daily life, allowing for reflection, mindfulness and relaxation.\nImmersion in natural settings fosters a sense of awe, wonder and spirituality, encouraging contemplation and introspection. The rhythmic sounds of waves crashing on the shore, the rustling of leaves or the sight of a breathtaking sunset can evoke a sense of peace and serenity.\nEngaging in gardening or spending time in green spaces has been recognised as \"eco-therapy\" or \"green therapy.\" Working with plants, digging in the soil and tending to a garden have been shown to reduce symptoms of stress, anxiety and depression. Caring for living things and witnessing the growth and transformation of plants brings a sense of purpose and fulfillment. Furthermore, participation in nature conservation efforts allows individuals to contribute to the planet's well-being and fostering a sense of environmental stewardship.",
+      "question": "According to the author, humans can play a significant role in protecting nature by taking:",
+      "options": [
+        "a lead to live a peaceful life.",
+        "a call to appreciate the beauties of nature regularly.",
+        "outdoor activities seriously.",
+        "the onus to conserve nature through endeavours."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "Immersing oneself in nature can profoundly impact physical health. Outdoor activities such as hiking, biking or walking in natural settings improve cardiovascular health, increase fitness levels and reduce stress. Breathing fresh air and soaking up sunlight also enhances vitamin D production, supporting bone health and boosting the immune system.\nNature is a powerful antidote to stress and anxiety, promoting mental and emotional well-being. Nature's sights, sounds, and smells calm the mind, reducing tension and enhancing mood. Studies have shown that spending time in natural environments decreases symptoms of depression and anxiety while increasing feelings of happiness and well-being. The beauty and tranquility of nature provide a much-needed escape from the pressures of daily life, allowing for reflection, mindfulness and relaxation.\nImmersion in natural settings fosters a sense of awe, wonder and spirituality, encouraging contemplation and introspection. The rhythmic sounds of waves crashing on the shore, the rustling of leaves or the sight of a breathtaking sunset can evoke a sense of peace and serenity.\nEngaging in gardening or spending time in green spaces has been recognised as \"eco-therapy\" or \"green therapy.\" Working with plants, digging in the soil and tending to a garden have been shown to reduce symptoms of stress, anxiety and depression. Caring for living things and witnessing the growth and transformation of plants brings a sense of purpose and fulfillment. Furthermore, participation in nature conservation efforts allows individuals to contribute to the planet's well-being and fostering a sense of environmental stewardship.",
+      "question": "Nature acts as an antidote to human sufferings as it-",
+      "options": [
+        "provides an escape from the pressures of life.",
+        "has various happiness games to entertain.",
+        "helps us to create more pressure in daily life.",
+        "deals with the burning issue of global warming."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "As I crossed the stream and began climbing the hill, the grunting and chattering increased, as though the langurs were trying to warn me of some hidden danger. A shower of pebbles came rattling down the steep hillside, and I looked up to see a sinewy orange-gold leopard poised on a rock about 20 feet above me.\nIt was not looking towards me, but had its head thrust attentively forward in the direction of the ravine. It must have sensed my presence though, because slowly it turned its head to look down at me. It seemed a little puzzled at my presence there; when, to give myself courage, I clapped my hands sharply, the leopard sprang away into the thickets, making no sound as it melted into the shadows.\nI had disturbed the animal in its quest for food. But a little later I heard the cry of a barking deer as it fled through the forest; the hunt was still on.\nThe leopard, like other members of the cat family, is nearing extinction in India, and I was surprised to find one so close to Mussoorie. Probably deforestation had driven the deer into this green valley; the leopard, naturally, had followed.\nIt was some weeks before I saw the leopard again, although I was often made aware of its presence. A dry, rasping cough sometimes gave it away. At times, I felt almost certain I was being followed.",
+      "question": "As the author begins to climb the hill, he is being warned of:",
+      "options": [
+        "the presence of langurs",
+        "imminent landslide",
+        "the presence of a predator",
+        "the presence of deers"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "As I crossed the stream and began climbing the hill, the grunting and chattering increased, as though the langurs were trying to warn me of some hidden danger. A shower of pebbles came rattling down the steep hillside, and I looked up to see a sinewy orange-gold leopard poised on a rock about 20 feet above me.\nIt was not looking towards me, but had its head thrust attentively forward in the direction of the ravine. It must have sensed my presence though, because slowly it turned its head to look down at me. It seemed a little puzzled at my presence there; when, to give myself courage, I clapped my hands sharply, the leopard sprang away into the thickets, making no sound as it melted into the shadows.\nI had disturbed the animal in its quest for food. But a little later I heard the cry of a barking deer as it fled through the forest; the hunt was still on.\nThe leopard, like other members of the cat family, is nearing extinction in India, and I was surprised to find one so close to Mussoorie. Probably deforestation had driven the deer into this green valley; the leopard, naturally, had followed.\nIt was some weeks before I saw the leopard again, although I was often made aware of its presence. A dry, rasping cough sometimes gave it away. At times, I felt almost certain I was being followed.",
+      "question": "The leapord made its presence felt to the author sometimes through:",
+      "options": [
+        "a harsh grating noise",
+        "a loud growl",
+        "shifting the pebbles",
+        "moving in an overtly manner"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "As I crossed the stream and began climbing the hill, the grunting and chattering increased, as though the langurs were trying to warn me of some hidden danger. A shower of pebbles came rattling down the steep hillside, and I looked up to see a sinewy orange-gold leopard poised on a rock about 20 feet above me.\nIt was not looking towards me, but had its head thrust attentively forward in the direction of the ravine. It must have sensed my presence though, because slowly it turned its head to look down at me. It seemed a little puzzled at my presence there; when, to give myself courage, I clapped my hands sharply, the leopard sprang away into the thickets, making no sound as it melted into the shadows.\nI had disturbed the animal in its quest for food. But a little later I heard the cry of a barking deer as it fled through the forest; the hunt was still on.\nThe leopard, like other members of the cat family, is nearing extinction in India, and I was surprised to find one so close to Mussoorie. Probably deforestation had driven the deer into this green valley; the leopard, naturally, had followed.\nIt was some weeks before I saw the leopard again, although I was often made aware of its presence. A dry, rasping cough sometimes gave it away. At times, I felt almost certain I was being followed.",
+      "question": "According to the author, what threat does the leopard face?",
+      "options": [
+        "Presence of deer",
+        "Shower of pebbles",
+        "Imminent extermination",
+        "Deforestation"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "As I crossed the stream and began climbing the hill, the grunting and chattering increased, as though the langurs were trying to warn me of some hidden danger. A shower of pebbles came rattling down the steep hillside, and I looked up to see a sinewy orange-gold leopard poised on a rock about 20 feet above me.\nIt was not looking towards me, but had its head thrust attentively forward in the direction of the ravine. It must have sensed my presence though, because slowly it turned its head to look down at me. It seemed a little puzzled at my presence there; when, to give myself courage, I clapped my hands sharply, the leopard sprang away into the thickets, making no sound as it melted into the shadows.\nI had disturbed the animal in its quest for food. But a little later I heard the cry of a barking deer as it fled through the forest; the hunt was still on.\nThe leopard, like other members of the cat family, is nearing extinction in India, and I was surprised to find one so close to Mussoorie. Probably deforestation had driven the deer into this green valley; the leopard, naturally, had followed.\nIt was some weeks before I saw the leopard again, although I was often made aware of its presence. A dry, rasping cough sometimes gave it away. At times, I felt almost certain I was being followed.",
+      "question": "The reason that the leopard could be sighted so close to human settlements points to:",
+      "options": [
+        "The impact of global warming",
+        "A near extinction of leopards",
+        "A fall out of deforestation",
+        "The unwarranted presence of the author"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "As I crossed the stream and began climbing the hill, the grunting and chattering increased, as though the langurs were trying to warn me of some hidden danger. A shower of pebbles came rattling down the steep hillside, and I looked up to see a sinewy orange-gold leopard poised on a rock about 20 feet above me.\nIt was not looking towards me, but had its head thrust attentively forward in the direction of the ravine. It must have sensed my presence though, because slowly it turned its head to look down at me. It seemed a little puzzled at my presence there; when, to give myself courage, I clapped my hands sharply, the leopard sprang away into the thickets, making no sound as it melted into the shadows.\nI had disturbed the animal in its quest for food. But a little later I heard the cry of a barking deer as it fled through the forest; the hunt was still on.\nThe leopard, like other members of the cat family, is nearing extinction in India, and I was surprised to find one so close to Mussoorie. Probably deforestation had driven the deer into this green valley; the leopard, naturally, had followed.\nIt was some weeks before I saw the leopard again, although I was often made aware of its presence. A dry, rasping cough sometimes gave it away. At times, I felt almost certain I was being followed.",
+      "question": "The word 'sinewy' in the given sentence means:\nI looked up to see a sinewy orange-gold leopard poised on a rock about 20 feet above me.",
+      "options": [
+        "small",
+        "brawny",
+        "young",
+        "skinny"
+      ],
+      "answer": [
+        2
+      ]
+    }
+  ]
+}

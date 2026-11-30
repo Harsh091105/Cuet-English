@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "18 May Shift 2",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Which word from the following options, best replaces the underlined word in the given sentence:\nYour constant misbehaviour in the public domain will endanger the prospects of our party's political win!",
+      "options": [
+        "jaunt",
+        "jink",
+        "jeopardise",
+        "juxtapose"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Match the words in LIST-I with their definitions given in LIST-II:\nLIST-I | LIST-II\nA. Ellipsis | I. A word ,phrase or name formed by rearranging the letters of another.\nB. Ambigram | II. A grammatically incorrect arrangement of words in a sentence.\nC. Anagram | III. A word, phrase or sentence written in such a way that it reads the same way upside down as right.\nD. Solecism | IV. The omission of words without affecting meaning, a set of dots indicating such an omission.",
+      "options": [
+        "A-III, B-IV, C-II, D-I",
+        "A-III, B-II, C-IV, D-I",
+        "A-I, B-II, C-IV, D-III",
+        "A-IV, B-III, C-I, D-II"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "For the underlined part of the sentences given in List-I, choose the correct options given in List-II\nLIST-I | LIST-II\nA. She looks as if she needs a good meal; she is so excessively thin and bony. | I. portly\nB. A rather round and overweight middle-aged man offered to show us the way. | II. corpulent\nC. A very tall, thin, awkward-looking boy carried our bags for us. | III. scrawny\nD. A rather overweight gentleman ascended the stairs, red-faced and breathless. | IV. gangly",
+      "options": [
+        "A-I, B-II, C-III, D-IV",
+        "A-III, B-IV, C-II, D-I",
+        "A-IV, B-II, C-I, D-III",
+        "A-III, B-I, C-IV, D-II"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Choose the word that is used for-:\nA place where a collection of wild animals are kept in captivity for exhibition.",
+      "options": [
+        "Infirmary",
+        "Menagerie",
+        "Sanatorium",
+        "Sanctuary"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Rearrange the following options in correct sequence to make a meaningful sentence:\nA. which had long been considered impractical due to high costs\nB. researchers have finally developed a sustainable method\nC. for converting ocean waves into usable energy\nD. after decades of experimentation and setbacks",
+      "options": [
+        "A, B, C, D",
+        "D, B, C, A",
+        "A, D, B, C",
+        "C, D, A, B"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Choose the correctly spelt word given in the options:",
+      "options": [
+        "Soleloquy",
+        "Soliloquy",
+        "Soliloquey",
+        "Soliloquee"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Choose the correct option of the figures of speech used in the given sentence:\nMoon faced, wane and pale, she was telling a thousand stories.\nA. Metaphor\nB. Personification\nC. Oxymoron\nD. Hyperbole",
+      "options": [
+        "A, B and D only",
+        "B and D only",
+        "A, B, and C",
+        "A and D only"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Choose the grammatically correct sentences:\nA. Neither the teacher nor the monitor was in the class.\nB. She was late after it was raining continuously.\nC. He was busy, nevertheless, he attended to me.\nD. He cannot either read nor write English.",
+      "options": [
+        "A and B only",
+        "C and D only",
+        "A and C only",
+        "B and D only"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Choose the correct word to complete the sentence:\nHe decided to postpone the meeting______ several team members had informed him that they would not be able to attend on time.",
+      "options": [
+        "though",
+        "since",
+        "yet",
+        "unless"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Rearrange the following parts of a sentence to form a meaningful sentence:\nA. thunderstorms for the entire weekend\nB. we decided to postpone the trip\nC. to some other time in the next month\nD. as the weather forecast predicted",
+      "options": [
+        "D, B, A, C",
+        "A, C, B, D",
+        "D, A, B, C",
+        "C, B, D, A"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Choose the correct synonym for the word Burlesque from the given options:",
+      "options": [
+        "Demean",
+        "Sport",
+        "Parody",
+        "Baffle"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Choose the most appropriate antonym for the word Dystopian from the options given below:",
+      "options": [
+        "Imperfect",
+        "Idealistic",
+        "Materialistic",
+        "Satisfactory"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Choose the most appropriate idiom to complete the sentence:\nThe demand of inquiry into his conduct is just a ____ as there is no truth in it.",
+      "options": [
+        "red-herring",
+        "red-tapism",
+        "pell-mell",
+        "mare's nest"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Choose the word that is opposite in meaning to the word Trumpery:",
+      "options": [
+        "Simple",
+        "Coarse",
+        "Top-notch",
+        "Casual"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Choose the most appropriate option to fill in the blank in the given sentence:\nWhen my brother, who is an army officer, got his promotion to the highest post, he felt he had reached the________",
+      "options": [
+        "doorway",
+        "climax",
+        "pinnacle",
+        "entrance"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Fill in the blanks in LIST-I with the correct words given in LIST-II\nLIST-I Sentences | LIST-II Phrasal verbs\nA. I live close to the airport and can surely ______the parcel for you. | I. drop out\nB. Technology is changing so fast that one has to keep reskilling all the time lest one gets ____. | II. drop off\nC. In case you are free, please _______ our house for dinner. | III. drop by\nD. He had to _______ of his school to help his parents. | IV. dropped back",
+      "options": [
+        "A-II, B-IV, C-III, D-I",
+        "A-I, B-III, C-IV, D-II",
+        "A-II, B-IV, C-I, D-III",
+        "A-III, B-I, C-II, D-IV"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Choose the sentences which are grammatically correct:\nA. The function was held around the school auditorium.\nB. Her office is located in the building complex.\nC. You don't need to get up as the book is lying at hand.\nD. They do not approve by your style of living.",
+      "options": [
+        "A and D only",
+        "B and C only",
+        "C and D",
+        "B and D only"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Choose the most appropriate option to fill in the blank:\nI______ combination of fruits and ice-creams since childhood.",
+      "options": [
+        "will be loving",
+        "have loved",
+        "was loving",
+        "has been loving"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Choose the most appropriate option to fill in the blank in the given sentence:\nShe performs ____________unaware of the audience, lost in the moment.",
+      "options": [
+        "sadly",
+        "blissfully",
+        "quickly",
+        "hurriedly"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Fill in the blanks given in List-I with the most appropriate word given in List-II\nLIST-I | LIST-II\nA. Jupiter is ______ from Earth than it is from Mars. | I. furthermost\nB. The Cantonment Railway Station is the ____ point of this town. | II. far\nC. My office is quite______ from my home. | III. farther\nD. His______looks indicated that he had something to conceal. | IV. furtive",
+      "options": [
+        "A-III, B-I, C-II, D-IV",
+        "A-I, B-II, C-III, D-IV",
+        "A-I, B-II, C-IV, D-III",
+        "A-III, B-IV, C-I, D-II"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Choose the most appropriate word to fill in the blank:\nAlthough the plan sounded impressive, the board remained_______ until they received more concrete data.",
+      "options": [
+        "convinced",
+        "wary",
+        "elated",
+        "unanimous"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Choose the correct pair of words to fill in the blanks respectively:\nThe team performed _______ in the final match earning the trophy; even the old players played _______ after many years",
+      "options": [
+        "brilliantly- efficiently",
+        "brilliantly - slowly",
+        "doggedly - hastily",
+        "flawlessly - hardly"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Choose the most appropriate word to fill in the blank:\nThe lawyer tried to _____ the witness to provide a clearer explanation of the events to the jury.",
+      "options": [
+        "preside",
+        "prolong",
+        "propose",
+        "prompt"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Choose the most appropriate opposite of the underlined word in the given sentence:\nThe doctor's ambiguous diagnosis made us think that he had no idea what Mrs. Prabha was suffering from.",
+      "options": [
+        "unequivocal",
+        "conventional",
+        "transient",
+        "dubious"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Select the option which gives the most accurate meaning of the given Idiom:\nHobson's choice",
+      "options": [
+        "To give up hope",
+        "To bend under pressure",
+        "To have no alternative",
+        "To do the right thing"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Match the words in LIST-I with the most appropriate examples given in LIST-II\nLIST-I Figure of speech | LIST-II Sentence\nA. Metonymy | I. Turns out, they are taking turns and toiling away!\nB. Alliteration | II. You are as wise as an owl.\nC. Simile | III. You can now address the chair.\nD. Personification | IV. Unfortunately, death has laid his hands on the king.",
+      "options": [
+        "A-I, B-II, C-III, D-IV",
+        "A-III, B-I, C-II, D-IV",
+        "A-I, B-III, C-IV, D-II",
+        "A-III, B-II, C-IV, D-I"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Choose the correctly spelt word from the given options:",
+      "options": [
+        "Inocuous",
+        "Innocuous",
+        "Innocous",
+        "Innacuous"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Choose the meaning which best suits the proverb:\nNothing ventured nothing gained",
+      "options": [
+        "taking a daring journey without knowing consequences",
+        "to do something dangerous and enterprising",
+        "to venture on an untrodden path",
+        "to take a risk and be benefitted"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Rearrange the following options to form a meaningful sentence:\nA. and imposes injustice\nB. the capitalist system of society\nC. relations among human beings\nD. does not foster healthy",
+      "options": [
+        "D, C, A, B",
+        "B, A, C, D",
+        "A, B, D, C",
+        "B, D, C, A"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Choose the synonym of the word Coalition:",
+      "options": [
+        "Alliance",
+        "Meeting",
+        "Coercion",
+        "Tenement"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Choose the correct indirect transformation of the given sentence from the options below:\nThe teacher said to the students, \"Complete the assignment before tomorrow\".",
+      "options": [
+        "The teacher told the students to complete the assignment before tomorrow.",
+        "The teacher ordered the students that they should complete the assignment before tomorrow.",
+        "The teacher instructed the students to complete the assignment before the next day.",
+        "The teacher said the students must complete the assignment before the next day."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Choose the appropriate option to complete the following sentence:\n\"Did you notice how the students _________ at the last moment ? That really riled me up.\"",
+      "options": [
+        "worked up",
+        "backed out",
+        "laid off",
+        "kept up"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Choose the most appropriate option to fill in the blank:\nWe helped an injured ranger while passing _____ the restricted area of the mountains.",
+      "options": [
+        "from",
+        "through",
+        "between",
+        "among"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Rearrange the following options to form a meaningful sentence:\nA. and the cup of joy had run over\nB. to face the bright lights of the world\nC. when victory was sealed\nD. she extracted herself from the embrace of her teammates",
+      "options": [
+        "A, B, C, D",
+        "A, C, B, D",
+        "B, A, D, C",
+        "C, A, D, B"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Choose the correct word from the options and fill in the blank:\nDue to the scorching heat, the plants in this area____________ quickly.",
+      "options": [
+        "weather",
+        "whether",
+        "wither",
+        "whither"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Select the option which best expresses the same sentence in passive voice:\nWe must endure what we cannot cure.",
+      "options": [
+        "What we cure must be endured.",
+        "What could be cure must be endured.",
+        "What cannot cured must edured.",
+        "What cannot be cured must be endured."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Fill in the blanks in LIST-I with the most appropriate option given in LIST-II:\nLIST-I | LIST-II\nA. The mud-filled ________ of my shoes didn't give up as I tried very hard. | I. soar\nB. The birds on the __________ flew overhead to save their chicks. | II. islet\nC. I am feeling______ after hours of rigorous practice. | III. eyelet\nD. The birds ______ in the air. | IV. sore",
+      "options": [
+        "A-I, B-II, C-III, D-IV",
+        "A-III, B-II, C-IV, D-I",
+        "A-II, B-I, C-III, D-IV",
+        "A-IV, B-II, C-I, D-III"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Rearrange the parts to form a meaningful sentence:\nA. spontaneous gift for the narrative and\nB. among the best sellers\nC. Gerald Durrell's adventurous spirit and\nD. anecdote ensure his books a place",
+      "options": [
+        "C, A, D, B",
+        "A, B, C, D",
+        "B, A, D, C",
+        "C, D, B, C"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Select the appropriate phrasal verb to fill in the blank:\nYou need to be eloquent and logical in order to _______ the opposing team.",
+      "options": [
+        "bear down",
+        "bear with",
+        "back down",
+        "bend to"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Fill in the blanks in LIST-I with the correct words given in LIST-II\nLIST-I Sentences | LIST-II Words\nA. The police ______ into action on receiving the call yesterday. | I. struck\nB. When adversity______ the family, they displayed perseverance. | II. levitated\nC. After returning from our practice, we___ our sweatshirts. | III. swung\nD. A sudden gust of wind _____the dust particles making the room hazy. | IV. hung",
+      "options": [
+        "A-I, B-II, C-III, D-IV",
+        "A-III, B-I, C-IV, D-II",
+        "A-I, B-II, C-IV, D-III",
+        "A-III, B-IV, C-I, D-II"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "He walked into my clinic and placed a bottle on my table. A bottle of insecticide.\nThis disease has long been called the 'suicide disease'. In recent times, it briefly returned to public conversation when actor Salman Khan spoke about his experience with facial pain. But two decades ago one man gave me a lesson in its brutality I will never forget.\nUntil 2004, I performed Microvascular Decompression [MVD] surgery for Trigeminal Neuralgia but not with the urgency and singular focus that now defines my practice. Then came an afternoon that changed the course of my life and shape of the work that we do at our neurosurgical centre in Pune today.\nMy clinic hours were over and I was ready to leave when my secretary hesitated at the door. \"There's a gentleman who has come from very far\", she whispered. \"He looks quiet distressed. I think you should see him. I asked her to send him in. Years of treating this disease had prepared me for patients in pain, yet this man's appearance was startling. He was unshaven for days, his eyes were heavy. His right hand clutched a bag- his last hope.\n\"Are you Dr. Jayadev?\" he asked with teeth clenched. Then he reached his bag and placed a bottle on my table labelled 'insecticide'. \"Please tell me you can cure me or I will drink this and end the pain.\"\nHe had been suffering for six long years, surviving on high dose of anti-seizure medications. This man- a living proof that the disease could drive a person to the edge. Like the other patients he had been to various dentists in vain. The day he came to me, he was convinced that he needed surgery and so was I. Operation done, culprit found, a small artery.",
+      "question": "Which condition was the patient suffering from?",
+      "options": [
+        "Epilepsy",
+        "Trigeminal Neuralgia",
+        "Brain Tumor",
+        "Migraine"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "He walked into my clinic and placed a bottle on my table. A bottle of insecticide.\nThis disease has long been called the 'suicide disease'. In recent times, it briefly returned to public conversation when actor Salman Khan spoke about his experience with facial pain. But two decades ago one man gave me a lesson in its brutality I will never forget.\nUntil 2004, I performed Microvascular Decompression [MVD] surgery for Trigeminal Neuralgia but not with the urgency and singular focus that now defines my practice. Then came an afternoon that changed the course of my life and shape of the work that we do at our neurosurgical centre in Pune today.\nMy clinic hours were over and I was ready to leave when my secretary hesitated at the door. \"There's a gentleman who has come from very far\", she whispered. \"He looks quiet distressed. I think you should see him. I asked her to send him in. Years of treating this disease had prepared me for patients in pain, yet this man's appearance was startling. He was unshaven for days, his eyes were heavy. His right hand clutched a bag- his last hope.\n\"Are you Dr. Jayadev?\" he asked with teeth clenched. Then he reached his bag and placed a bottle on my table labelled 'insecticide'. \"Please tell me you can cure me or I will drink this and end the pain.\"\nHe had been suffering for six long years, surviving on high dose of anti-seizure medications. This man- a living proof that the disease could drive a person to the edge. Like the other patients he had been to various dentists in vain. The day he came to me, he was convinced that he needed surgery and so was I. Operation done, culprit found, a small artery.",
+      "question": "Choose the statement that is factually incorrect out of the options given below:",
+      "options": [
+        "The patient had been suffering from suicide disease.",
+        "Doctor and patient were in accord for surgery.",
+        "The patient arrived at the clinic challenging the doctor.",
+        "Collaboration of dentists and M.V.D. surgeons was needed for cure."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "He walked into my clinic and placed a bottle on my table. A bottle of insecticide.\nThis disease has long been called the 'suicide disease'. In recent times, it briefly returned to public conversation when actor Salman Khan spoke about his experience with facial pain. But two decades ago one man gave me a lesson in its brutality I will never forget.\nUntil 2004, I performed Microvascular Decompression [MVD] surgery for Trigeminal Neuralgia but not with the urgency and singular focus that now defines my practice. Then came an afternoon that changed the course of my life and shape of the work that we do at our neurosurgical centre in Pune today.\nMy clinic hours were over and I was ready to leave when my secretary hesitated at the door. \"There's a gentleman who has come from very far\", she whispered. \"He looks quiet distressed. I think you should see him. I asked her to send him in. Years of treating this disease had prepared me for patients in pain, yet this man's appearance was startling. He was unshaven for days, his eyes were heavy. His right hand clutched a bag- his last hope.\n\"Are you Dr. Jayadev?\" he asked with teeth clenched. Then he reached his bag and placed a bottle on my table labelled 'insecticide'. \"Please tell me you can cure me or I will drink this and end the pain.\"\nHe had been suffering for six long years, surviving on high dose of anti-seizure medications. This man- a living proof that the disease could drive a person to the edge. Like the other patients he had been to various dentists in vain. The day he came to me, he was convinced that he needed surgery and so was I. Operation done, culprit found, a small artery.",
+      "question": "Which of the following is the opposite of the word 'Distressed' used in the passage?",
+      "options": [
+        "Troubled",
+        "Alleviative",
+        "Anxious",
+        "Perturbed"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "He walked into my clinic and placed a bottle on my table. A bottle of insecticide.\nThis disease has long been called the 'suicide disease'. In recent times, it briefly returned to public conversation when actor Salman Khan spoke about his experience with facial pain. But two decades ago one man gave me a lesson in its brutality I will never forget.\nUntil 2004, I performed Microvascular Decompression [MVD] surgery for Trigeminal Neuralgia but not with the urgency and singular focus that now defines my practice. Then came an afternoon that changed the course of my life and shape of the work that we do at our neurosurgical centre in Pune today.\nMy clinic hours were over and I was ready to leave when my secretary hesitated at the door. \"There's a gentleman who has come from very far\", she whispered. \"He looks quiet distressed. I think you should see him. I asked her to send him in. Years of treating this disease had prepared me for patients in pain, yet this man's appearance was startling. He was unshaven for days, his eyes were heavy. His right hand clutched a bag- his last hope.\n\"Are you Dr. Jayadev?\" he asked with teeth clenched. Then he reached his bag and placed a bottle on my table labelled 'insecticide'. \"Please tell me you can cure me or I will drink this and end the pain.\"\nHe had been suffering for six long years, surviving on high dose of anti-seizure medications. This man- a living proof that the disease could drive a person to the edge. Like the other patients he had been to various dentists in vain. The day he came to me, he was convinced that he needed surgery and so was I. Operation done, culprit found, a small artery.",
+      "question": "Which of the following is not mentioned in the passage?",
+      "options": [
+        "It can drive people to edge",
+        "Causes extreme facial pain",
+        "Permanently damages the facial nerve",
+        "Salman Khan suffers from it"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "He walked into my clinic and placed a bottle on my table. A bottle of insecticide.\nThis disease has long been called the 'suicide disease'. In recent times, it briefly returned to public conversation when actor Salman Khan spoke about his experience with facial pain. But two decades ago one man gave me a lesson in its brutality I will never forget.\nUntil 2004, I performed Microvascular Decompression [MVD] surgery for Trigeminal Neuralgia but not with the urgency and singular focus that now defines my practice. Then came an afternoon that changed the course of my life and shape of the work that we do at our neurosurgical centre in Pune today.\nMy clinic hours were over and I was ready to leave when my secretary hesitated at the door. \"There's a gentleman who has come from very far\", she whispered. \"He looks quiet distressed. I think you should see him. I asked her to send him in. Years of treating this disease had prepared me for patients in pain, yet this man's appearance was startling. He was unshaven for days, his eyes were heavy. His right hand clutched a bag- his last hope.\n\"Are you Dr. Jayadev?\" he asked with teeth clenched. Then he reached his bag and placed a bottle on my table labelled 'insecticide'. \"Please tell me you can cure me or I will drink this and end the pain.\"\nHe had been suffering for six long years, surviving on high dose of anti-seizure medications. This man- a living proof that the disease could drive a person to the edge. Like the other patients he had been to various dentists in vain. The day he came to me, he was convinced that he needed surgery and so was I. Operation done, culprit found, a small artery.",
+      "question": "Which phrase is commonly associated with the disease that is referred to in the passage?",
+      "options": [
+        "Pain of lifetime",
+        "Suicide disease",
+        "Invisible suffering disorder",
+        "Killer pain"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "There was only one small chink in the armour of austerity that had sat so heavily on my grandmother ever since I could remember: she had a secret fondness for jewellery.\nShe had stopped wearing jewellery, after she was widowed. But there was one piece of jewellery that she had never parted with. It was a long, thin chain with a tiny ruby pendant. She had never taken it off, at least not in my recollection. I wear it because He gave it to me, she explained to me once. You know your grandfather. It was the first thing He ever gave me in Rangoon, soon after we were married.\nOne afternoon I came home from school to find the radio blaring at the top volume in my grandmother's room, upstairs. I ran in and found my mother lying prostrate on her bed, with her fingers jabbed against her temples and a wet cloth draped over her eyes.\nWhat's going on? I asked her.\nWho's to know but God? She said, Your Tha'mma went out of the house at ten this morning and came back a couple of hours later. She wouldn't have anything to eat, instead she went upstairs and turned on her radio and it's been going on like that ever since.\nI ran upstairs and pushed my grandmother's door open. I could only see her back. She was crouching over the radio.\nTha'mma! I shouted. What happened to your chain? What have you done with it?\nShe turned to look at me then. Her hair were hanging in wet ropes over her face; her eyes glazed and her spectacles had fallen off. I was frightened by the sight of her.\nI gave it away, she said, her eyes glazed, unfocused eyes alighting, not on me but on a point on the wall above my head. Why Tha'mma? I said, why did you do that?\nI gave it away, she screamed. I gave it to the fund for the war. I had to, don't you see? For your sake; for your freedom. We have to kill them before they kill us; we have to wipe them out.",
+      "question": "What does Tha'mma's decision reflect about her?",
+      "options": [
+        "She was eccentric.",
+        "She cared deeply about the future of the narrator.",
+        "She was self centred and wanted to save her reputation.",
+        "She wanted to prove her patriotism."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "There was only one small chink in the armour of austerity that had sat so heavily on my grandmother ever since I could remember: she had a secret fondness for jewellery.\nShe had stopped wearing jewellery, after she was widowed. But there was one piece of jewellery that she had never parted with. It was a long, thin chain with a tiny ruby pendant. She had never taken it off, at least not in my recollection. I wear it because He gave it to me, she explained to me once. You know your grandfather. It was the first thing He ever gave me in Rangoon, soon after we were married.\nOne afternoon I came home from school to find the radio blaring at the top volume in my grandmother's room, upstairs. I ran in and found my mother lying prostrate on her bed, with her fingers jabbed against her temples and a wet cloth draped over her eyes.\nWhat's going on? I asked her.\nWho's to know but God? She said, Your Tha'mma went out of the house at ten this morning and came back a couple of hours later. She wouldn't have anything to eat, instead she went upstairs and turned on her radio and it's been going on like that ever since.\nI ran upstairs and pushed my grandmother's door open. I could only see her back. She was crouching over the radio.\nTha'mma! I shouted. What happened to your chain? What have you done with it?\nShe turned to look at me then. Her hair were hanging in wet ropes over her face; her eyes glazed and her spectacles had fallen off. I was frightened by the sight of her.\nI gave it away, she said, her eyes glazed, unfocused eyes alighting, not on me but on a point on the wall above my head. Why Tha'mma? I said, why did you do that?\nI gave it away, she screamed. I gave it to the fund for the war. I had to, don't you see? For your sake; for your freedom. We have to kill them before they kill us; we have to wipe them out.",
+      "question": "The grandmother did not part with the ruby pendant-",
+      "options": [
+        "as she was fond of rubies and topaz.",
+        "as rubies in exchange could ger her lot of money.",
+        "as it was her husband's first gift.",
+        "it reminded her of Rangoon."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "There was only one small chink in the armour of austerity that had sat so heavily on my grandmother ever since I could remember: she had a secret fondness for jewellery.\nShe had stopped wearing jewellery, after she was widowed. But there was one piece of jewellery that she had never parted with. It was a long, thin chain with a tiny ruby pendant. She had never taken it off, at least not in my recollection. I wear it because He gave it to me, she explained to me once. You know your grandfather. It was the first thing He ever gave me in Rangoon, soon after we were married.\nOne afternoon I came home from school to find the radio blaring at the top volume in my grandmother's room, upstairs. I ran in and found my mother lying prostrate on her bed, with her fingers jabbed against her temples and a wet cloth draped over her eyes.\nWhat's going on? I asked her.\nWho's to know but God? She said, Your Tha'mma went out of the house at ten this morning and came back a couple of hours later. She wouldn't have anything to eat, instead she went upstairs and turned on her radio and it's been going on like that ever since.\nI ran upstairs and pushed my grandmother's door open. I could only see her back. She was crouching over the radio.\nTha'mma! I shouted. What happened to your chain? What have you done with it?\nShe turned to look at me then. Her hair were hanging in wet ropes over her face; her eyes glazed and her spectacles had fallen off. I was frightened by the sight of her.\nI gave it away, she said, her eyes glazed, unfocused eyes alighting, not on me but on a point on the wall above my head. Why Tha'mma? I said, why did you do that?\nI gave it away, she screamed. I gave it to the fund for the war. I had to, don't you see? For your sake; for your freedom. We have to kill them before they kill us; we have to wipe them out.",
+      "question": "What do you think has made the narrator's mother unwell?",
+      "options": [
+        "She had an argument with Tha'mma.",
+        "Her trip outside the house had made her unwell.",
+        "The radio blaring at top volume and strange behaviour of the grandmother.",
+        "Listening to the News three times had made her sick."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "There was only one small chink in the armour of austerity that had sat so heavily on my grandmother ever since I could remember: she had a secret fondness for jewellery.\nShe had stopped wearing jewellery, after she was widowed. But there was one piece of jewellery that she had never parted with. It was a long, thin chain with a tiny ruby pendant. She had never taken it off, at least not in my recollection. I wear it because He gave it to me, she explained to me once. You know your grandfather. It was the first thing He ever gave me in Rangoon, soon after we were married.\nOne afternoon I came home from school to find the radio blaring at the top volume in my grandmother's room, upstairs. I ran in and found my mother lying prostrate on her bed, with her fingers jabbed against her temples and a wet cloth draped over her eyes.\nWhat's going on? I asked her.\nWho's to know but God? She said, Your Tha'mma went out of the house at ten this morning and came back a couple of hours later. She wouldn't have anything to eat, instead she went upstairs and turned on her radio and it's been going on like that ever since.\nI ran upstairs and pushed my grandmother's door open. I could only see her back. She was crouching over the radio.\nTha'mma! I shouted. What happened to your chain? What have you done with it?\nShe turned to look at me then. Her hair were hanging in wet ropes over her face; her eyes glazed and her spectacles had fallen off. I was frightened by the sight of her.\nI gave it away, she said, her eyes glazed, unfocused eyes alighting, not on me but on a point on the wall above my head. Why Tha'mma? I said, why did you do that?\nI gave it away, she screamed. I gave it to the fund for the war. I had to, don't you see? For your sake; for your freedom. We have to kill them before they kill us; we have to wipe them out.",
+      "question": "\"Tha'mma! I shouted.\" The narrator shouted---",
+      "options": [
+        "to be heard above the noise of the radio.",
+        "as Tha'mma was hard of hearing.",
+        "as Tha'mma seemed to be in a trance.",
+        "the narrator was angry with her."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "There was only one small chink in the armour of austerity that had sat so heavily on my grandmother ever since I could remember: she had a secret fondness for jewellery.\nShe had stopped wearing jewellery, after she was widowed. But there was one piece of jewellery that she had never parted with. It was a long, thin chain with a tiny ruby pendant. She had never taken it off, at least not in my recollection. I wear it because He gave it to me, she explained to me once. You know your grandfather. It was the first thing He ever gave me in Rangoon, soon after we were married.\nOne afternoon I came home from school to find the radio blaring at the top volume in my grandmother's room, upstairs. I ran in and found my mother lying prostrate on her bed, with her fingers jabbed against her temples and a wet cloth draped over her eyes.\nWhat's going on? I asked her.\nWho's to know but God? She said, Your Tha'mma went out of the house at ten this morning and came back a couple of hours later. She wouldn't have anything to eat, instead she went upstairs and turned on her radio and it's been going on like that ever since.\nI ran upstairs and pushed my grandmother's door open. I could only see her back. She was crouching over the radio.\nTha'mma! I shouted. What happened to your chain? What have you done with it?\nShe turned to look at me then. Her hair were hanging in wet ropes over her face; her eyes glazed and her spectacles had fallen off. I was frightened by the sight of her.\nI gave it away, she said, her eyes glazed, unfocused eyes alighting, not on me but on a point on the wall above my head. Why Tha'mma? I said, why did you do that?\nI gave it away, she screamed. I gave it to the fund for the war. I had to, don't you see? For your sake; for your freedom. We have to kill them before they kill us; we have to wipe them out.",
+      "question": "The expression, 'armour of austerity' indicates that the grandmother",
+      "options": [
+        "was not only poor but also sad",
+        "lived a life of luxury",
+        "surrounded herself with jewellery",
+        "had self-deprivation of luxuries of life."
+      ],
+      "answer": [
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "cuet-ug-english-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CUET UG English Preparation Platform — Strict Official PYQ Bank & CBT Simulator",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c blue,indigo \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "build:render": "npm install --include=dev && npm --prefix server install --include=dev && npm --prefix client install --include=dev && npm --prefix server run db:generate:pg && npm run build",
+    "test": "npm --prefix server test",
+    "db:push": "npm --prefix server run db:push",
+    "db:seed": "npm --prefix server run db:seed",
+    "db:push:pg": "npm --prefix server run db:generate:pg && npm --prefix server run db:push:pg",
+    "start:render": "npm --prefix server run db:push:pg && npm --prefix server run db:seed && npm --prefix server run start",
+    "import:papers": "npx --prefix server tsx server/scripts/importAllPapers.ts",
+    "start": "npm --prefix server run start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

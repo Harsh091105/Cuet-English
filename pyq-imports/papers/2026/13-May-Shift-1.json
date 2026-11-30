@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "13 May Shift 1",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Fill in the blank in the following sentence with the most appropriate word from the given options:-\nI always act according to my ______ as it provides me with immense peace of mind.",
+      "options": [
+        "conscious",
+        "conscience",
+        "consensus",
+        "conscientious"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Fill in the blank with the most appropriate word form from the given options:-\nMy pet dog died five years ago. I look at our old pictures whenever I ______ (miss) him.",
+      "options": [
+        "am missing",
+        "missed",
+        "miss",
+        "had missed"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Rearrange the following phrases to form a meaningful sentence:-\n(A) employers will actually ever become considerate\n(B) and humane towards labour and will themselves abstain from\n(C) it is rather unrealistic to believe that in today's world\n(D) exploitation of the poor, which in most of the cases ultimately results in unrest",
+      "options": [
+        "(B), (A), (C), (D)",
+        "(C), (A), (B), (D)",
+        "(D), (B), (A), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Match the words given in List-I with their synonyms in List-II:-\nList-I (Words) | List-II (Synonyms)\n(A) Somber | (I) Concise\n(B) Clandestine | (II) Destroyed\n(C) Laconic | (III) Gloomy\n(D) Decimated | (IV) Secret",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (I), (C) - (II), (D) - (IV)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Match the words given in List-I with their antonyms in List-II:-\nList-I (Words) | List-II (Antonyms)\n(A) Blemished | (I) Submissive\n(B) Laudable | (II) Spotless\n(C) Mutinous | (III) Swell\n(D) Wane | (IV) Blameworthy",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Read the given stanza carefully and choose the option that correctly identifies the figures of speech used:-\n\"Hope\" is the thing with feathers\nThat perches in the soul\nAnd sings the tune without the words\nAnd never stops-at all",
+      "options": [
+        "simile and personification",
+        "metaphor and personification",
+        "metonymy and pun",
+        "assonance and simile"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Choose the most appropriate option to replace the underlined phrase in the given sentence:-\nI decided to pay a short visit to my grandparents before leaving for the USA.",
+      "options": [
+        "drop out",
+        "drop in",
+        "drop down",
+        "drop off"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Fill in the blank with the most appropriate word from the options given below:-:\nShe worked ______ while her colleagues were busy gossiping in the cafeteria.",
+      "options": [
+        "diligently",
+        "lately",
+        "early",
+        "rarely"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Match the words given in List-I with their meanings given in List-II:-\nList-I (Phrasal Verbs) | List-II (Meanings)\n(A) Look back on | (I) investigate a matter\n(B) Look up to | (II) to ignore by pretending not to see\n(C) Look through | (III) to admire or respect someone\n(D) Look into | (IV) to reflect",
+      "options": [
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Match the words given in List-I with the antonyms given in List-II :-\nList-I (Words) | List-II (Antonyms)\n(A) Insipid | (I) Penury\n(B) Retaliation | (II) Tasty\n(C) Opulence | (III) Lengthen\n(D) Abridge | (IV) Reconciliation",
+      "options": [
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (IV), (B) - (I), (C) - (III), (D) - (II)",
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Fill in the blank with the most appropriate word from the options given below:-\nThe wild ______ came very close to our cottage, which made us shiver.",
+      "options": [
+        "boor",
+        "boer",
+        "bore",
+        "boar"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Choose the correctly spelled word to complete the following sentence.\nThe ______ crowd gave a standing ovation to the brilliant performer.",
+      "options": [
+        "jubilant",
+        "ebulient",
+        "eccstatic",
+        "boistarous"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Match the idioms given in List-I with their meanings in List-II:-\nList-I (Idioms) | List-II (Meaning)\n(A) bandy words | (I) to wrangle or to argue\n(B) fish in troubled waters | (II) to support or defend\n(C) meet one's Waterloo | (III) to take advantage of the troubles of others\n(D) take up the cudgels | (IV) to face final defeat",
+      "options": [
+        "(A) - (IV), (B) - (II), (C) - (I), (D) - (II)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (III), (C) - (IV), (D) - (II)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Fill in the blank with the most appropriate word from the given options:-\nEven though my brother passed away ten years ago, every year, my mind is bombarded ______ memories of him on his birthday.",
+      "options": [
+        "of",
+        "with",
+        "off",
+        "on"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Select the most appropriate word, which is an antonym for the underlined word from the given options:-\nUnsympathetic",
+      "options": [
+        "Compassionate",
+        "Callous",
+        "Malevolent",
+        "Ruthless"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Fill in the blank with the most appropriate word from the given options:-\nSocial legislature, ______ laws for societal welfare, represent the legislative expression of the will of the people to translate ideas of social and economical justice into enforceable laws.",
+      "options": [
+        "but",
+        "or",
+        "yet",
+        "also"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Fill in the blank with the most appropriate word from the given options:-\nLife ______ turns out the way we expect it to, and we must learn to adapt to all the twists and turns it throws at us.",
+      "options": [
+        "seldom",
+        "certainly",
+        "fully",
+        "always"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Choose the option that correctly transforms this sentence from direct speech to indirect speech:-\nThe economist said, \"Social media platforms are responsible for the rise in conspicuous consumption and household debt this year.\"",
+      "options": [
+        "The economist said that this year social media platforms are responsible for the rise in conspicuous consumption and consequently household debt.",
+        "The economist said social media platforms are responsible for the rise in conspicuous consumption and consequently household debt in that year.",
+        "The economist declared that social media is responsible for the rise in conscious consumption and rise in household debt in recent years.",
+        "The economist said that social media platforms were responsible for the rise in conspicuous consumption and household debt that year."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Rearrange the following phrases to form a meaningful sentence:-\nAmong popular sculptural traditions, Dhokra or metal sculptures,\n(A) by craftspeople called Ghadwa,\n(B) made by casting bronze through the lost wax method\n(C) parts of Madhya Pradesh, Odisha and Midnapore in West Bengal\n(D) is one of the most prominent metal crafts of Bastar, Chattishgarh,",
+      "options": [
+        "(A), (D), (B), (C)",
+        "(B), (C), (D), (A)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Choose the most appropriate explanation of the given word:-\nDIPSOMANIA",
+      "options": [
+        "A morbid compulsion to dip chips into sauces",
+        "A morbid compulsion to drink",
+        "A morbid fear of thirst",
+        "A morbid compulsion to lie"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Rearrange the following phrases to form a meaningful sentence:-\nThough Indian ports have been gateways to______\n(A) centres of commerce due to their strategic geographical locations,\n(B) international trade since ancient times,\n(C) which provide ideal conditions for transportation of raw materials and finished goods\n(D) some ports have emerged as and remain major",
+      "options": [
+        "(D), (C), (A), (B)",
+        "(D), (A), (B), (C)",
+        "(B), (A), (D), (C)",
+        "(B), (D), (A), (C)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Choose the most appropriate option to replace the underlined phrase in the given sentences:-\nThe sprawling palaces of Indian royal families have become useless and expensive to maintain, so they have been converted to five-star hotels to generate revenue.",
+      "options": [
+        "broken reeds",
+        "white elephants",
+        "sword of Damocles",
+        "shrinking violets"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Read the given sentences carefully. Choose the options that show correct spellings:\n(A) He feigned ignorance of the situation to escape the police inquiry.\n(B) Many bails of freshly spun cotton yarn were destroyed in the recent fire in the godown.\n(C) His inability to accept complements infuriated his friends.\n(D) The eminent scholar gave an illuminating lecture on the rise of a convenience economy in today's age.",
+      "options": [
+        "(A) and (D) only",
+        "(A), (B) and (D) only",
+        "(A) and (C) only",
+        "(A), (C) and (D) only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Choose the option that correctly transforms the given sentence into passive voice:\nHer meteoric success in the literary world surprised everyone.",
+      "options": [
+        "Everyone was left surprised by her meteoric success.",
+        "Everyone was surprised by the meteoric success in the literary world.",
+        "Everyone was surprised by her meteoric success in the literary world.",
+        "Everyone is surprised by her success in the literary world."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Rearrange the following phrases to form a meaningful sentence:-\n(A) with a sharp calligraphic device, much before paper was introduced\n(B) in the early fourteenth century\n(C) early Jain paintings were traditionally done on palm leaves,\n(D) adequately treated before painting and the writing etched upon the leaves",
+      "options": [
+        "(B), (A), (D), (C)",
+        "(A), (B), (C), (D)",
+        "(B), (A), (C), (D)",
+        "(C), (D), (A), (B)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Fill in the blank with the most appropriate word from the options given below:\nThe ______ inventions in Machine Learning have brought about a revolution in the field of technology.",
+      "options": [
+        "late",
+        "latest",
+        "later",
+        "latter"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Choose the most appropriate synonym to replace the underlined word in the given sentence:-\nThe precariousness of spotting the Northern Lights augments the thrill of the experience.",
+      "options": [
+        "transience",
+        "disruption",
+        "danger",
+        "zest"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Choose the most appropriate option for expansion of the given word:-\nPlutocracy",
+      "options": [
+        "Government by the nobility",
+        "Government run by old men",
+        "Government by the people",
+        "Government by the rich"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Read the given sentences carefully and choose the grammatically correct sentence.",
+      "options": [
+        "She is the most prettiest girl I have ever seen.",
+        "She is certainly the pretty girl I have ever seen.",
+        "She is the prettiest girl I have ever seen.",
+        "She is the more prettier girl than another girl I have ever seen."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Match the words given in List-I with their synonyms given in List-II:-\nList-I (Words) | List-II (Synonyms)\n(A) Hazardous | (I) Greed\n(B) Quaint | (II) Perilous\n(C) Avarice | (III) Scarcity\n(D) Dearth | (IV) Odd",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (III), (B) - (II), (C) - (I), (D) - (IV)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)",
+        "(A) - (II), (B) - (IV), (C) - (III), (D) - (I)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Fill in the blank with the most appropriate word from the given options:-\nI found a ______ number of books in the library than what I found last time.",
+      "options": [
+        "less",
+        "lesser",
+        "few",
+        "least"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Fill in the blank with the most appropriate option from the given ones:-\nI ______ (swim) ever since I was a child.",
+      "options": [
+        "swam",
+        "am swimming",
+        "have been swimming",
+        "was swimming"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Fill in the blank with the most appropriate word from the given options:-\nYou must reconcile yourself ______ the circumstances and endure them.",
+      "options": [
+        "over",
+        "off",
+        "at",
+        "to"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Fill in the blank with the most appropriate word from the given options:-\nThere is no greater solace than sitting with your loved ones to ______ a cup of tea at the end of a long day.",
+      "options": [
+        "gulp",
+        "nibble",
+        "sip",
+        "glug"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Read the given sentences carefully and choose the grammatically correct options which make perfect sense :-\n(A) I have not met them nor do I wish to meet them.\n(B) She was fabulously rich but she was happy.\n(C) Either of the two applicants are fit for the job but neither wants to accept it.\n(D) Your lack of punctuality demonstrates disrespect for your friends' time as well as yours.",
+      "options": [
+        "(B) and (C) only",
+        "(A) and (D) only",
+        "(C) and (D) only",
+        "(B) and (D) only"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Read the given sentences carefully. Choose the options that demonstrate correct usage of the underlined idioms:-\n(A) The global economy has been in the doldrums ever since armed conflicts began on multiple fronts.\n(B) Being up with the lark always leaves me in a foul mood as I am a morning person.\n(C) Accessibility to artificial intelligence and large language models has led to the unfortunate practice of students copying lock, stock and barrel from them, rather than doing their own research.\n(D) Bureaucrats and politicians who indulge in unethical practices such as corruption do justice to their positions.",
+      "options": [
+        "(A) and (C) only",
+        "(A), (B) and (D) only",
+        "(B) and (C) only",
+        "(B), (C) and (D) only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Rearrange the following phrases to form a meaningful sentence:-\n(A) there is a Muslim in him, a Hindu in him, and a Western in him\n(B) Agha Shahid Ali states that\n(C) and his poetry is a product of this plurality, synthesis and eclecticism\n(D) because he grew up in three distinct cultures and various permutations of those cultures.",
+      "options": [
+        "(B), (D), (A), (C)",
+        "(A), (B), (C), (D)",
+        "(B), (D), (C), (A)",
+        "(B), (C), (D), (A)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Read the given lines carefully and choose the option that correctly identifies the figure of speech used:-\nDeath, be not proud, though some have called thee\nMighty and dreadful, for thou are not so",
+      "options": [
+        "Metaphor",
+        "Apostrophe",
+        "Onomatopoeia",
+        "Metonymy"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Choose the most appropriate option to replace the underlined phrase in the given sentence:-\nMy father's penchant for excessive concern for minor details drives my mother up the wall and leads to fruitless arguments.",
+      "options": [
+        "pecuniary",
+        "pedagogy",
+        "prosody",
+        "pedantry"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Match the words given in List-I with their meanings in List-II:-\nList-I (Phrasal verbs) | List-II (Meanings)\n(A) call upon | (I) exhort\n(B) call up | (II) to need/demand\n(C) call off | (III) to make a phone call\n(D) call for | (IV) suspend",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (IV), (C) - (II), (D) - (III)",
+        "(A) - (I), (B) - (III), (C) - (IV), (D) - (II)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "The accomplished tradition of painting at Bundi gave rise to one of the most outstanding Rajasthani Schools of miniature painting, Kota, which excels in the depiction of hunting scenes and reflects an exceptional excitement and obsession for animal chases. Bundi and Kota were parts of the same kingdom till 1625, when Jahangir divided the Bundi empire and awarded one part to Madhu Singh, the younger son of Rao Ratan Singh, for his bravery in defending him against his son Prince Khurram's (Shah Jahan) rebellion in Deccan.\nAfter its separation from Bundi, Kota had its own School, commencing in the reign of Jagat Singh (1658-1683). In the early period, the paintings of Bundi and Kota couldn't be distinguished for several decades as Kota painters borrowed from the Bundi repertoire. Some compositions were taken verbatim from Bundi pictures. However, there is an attitude of non-conformity apparent in figural and architectural exaggerations. With a flair for drawing superseding in the following decades, the Kota style of painting became strikingly individual. By the reign of Ram Singh (1686-1708), artists had passionately enlarged their inventory to a large variety of subjects. Kota artists seem to have been the first to render landscapes as the real subject of compositions. Umed Singh (1770-1819) acceded to the throne at the age of ten years, but his regent arranged for the young king to be amused with hunting and gaming from an early age. Paintings served as flattering records of his exploits and the obsession with the chase, which became a social ritual in which even women of the court participated. Kota artists excelled in rendering animals and combat, and paintings thus reflect a characteristically spontaneous and calligraphic execution.",
+      "question": "\"In the initial years of the Kota school's development, the paintings of the Kota school were indistinguishable from the Bundi school.\" The passage argues, however, that there is an element of non-conformity apparent in the figural and architectural exaggerations of the Kota school.\nIn light of the given statement, choose the option that analyses the progression of the Kota school's distinct style.",
+      "options": [
+        "The lack of differentiation between Kota and Bundi schools of painting depicts an absence of an individual identity in the Kota school that leads to its slow dissolution.",
+        "The figural and architectural exaggerations indicate a flair for theatrics that gives rise to a lack of realism in the more mature periods of the Kota school.",
+        "The figural and architectural exaggerations indicate the emergence of an imitated style that was slowly consolidated in the later years through a specialisation in landscapes.",
+        "The figural and architectural exaggerations indicate the presence of a distinct artistic identity that is later crystallised in the distinctive style of the Kota school, which lies in the depiction of animals and hunting."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "The accomplished tradition of painting at Bundi gave rise to one of the most outstanding Rajasthani Schools of miniature painting, Kota, which excels in the depiction of hunting scenes and reflects an exceptional excitement and obsession for animal chases. Bundi and Kota were parts of the same kingdom till 1625, when Jahangir divided the Bundi empire and awarded one part to Madhu Singh, the younger son of Rao Ratan Singh, for his bravery in defending him against his son Prince Khurram's (Shah Jahan) rebellion in Deccan.\nAfter its separation from Bundi, Kota had its own School, commencing in the reign of Jagat Singh (1658-1683). In the early period, the paintings of Bundi and Kota couldn't be distinguished for several decades as Kota painters borrowed from the Bundi repertoire. Some compositions were taken verbatim from Bundi pictures. However, there is an attitude of non-conformity apparent in figural and architectural exaggerations. With a flair for drawing superseding in the following decades, the Kota style of painting became strikingly individual. By the reign of Ram Singh (1686-1708), artists had passionately enlarged their inventory to a large variety of subjects. Kota artists seem to have been the first to render landscapes as the real subject of compositions. Umed Singh (1770-1819) acceded to the throne at the age of ten years, but his regent arranged for the young king to be amused with hunting and gaming from an early age. Paintings served as flattering records of his exploits and the obsession with the chase, which became a social ritual in which even women of the court participated. Kota artists excelled in rendering animals and combat, and paintings thus reflect a characteristically spontaneous and calligraphic execution.",
+      "question": "Choose the option that indicates a word used in the paragraph that is also a close antonym for the underlined word :-\nImprecise",
+      "options": [
+        "Repertoire",
+        "Exceptional",
+        "Verbatim",
+        "Spontaneous"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "The accomplished tradition of painting at Bundi gave rise to one of the most outstanding Rajasthani Schools of miniature painting, Kota, which excels in the depiction of hunting scenes and reflects an exceptional excitement and obsession for animal chases. Bundi and Kota were parts of the same kingdom till 1625, when Jahangir divided the Bundi empire and awarded one part to Madhu Singh, the younger son of Rao Ratan Singh, for his bravery in defending him against his son Prince Khurram's (Shah Jahan) rebellion in Deccan.\nAfter its separation from Bundi, Kota had its own School, commencing in the reign of Jagat Singh (1658-1683). In the early period, the paintings of Bundi and Kota couldn't be distinguished for several decades as Kota painters borrowed from the Bundi repertoire. Some compositions were taken verbatim from Bundi pictures. However, there is an attitude of non-conformity apparent in figural and architectural exaggerations. With a flair for drawing superseding in the following decades, the Kota style of painting became strikingly individual. By the reign of Ram Singh (1686-1708), artists had passionately enlarged their inventory to a large variety of subjects. Kota artists seem to have been the first to render landscapes as the real subject of compositions. Umed Singh (1770-1819) acceded to the throne at the age of ten years, but his regent arranged for the young king to be amused with hunting and gaming from an early age. Paintings served as flattering records of his exploits and the obsession with the chase, which became a social ritual in which even women of the court participated. Kota artists excelled in rendering animals and combat, and paintings thus reflect a characteristically spontaneous and calligraphic execution.",
+      "question": "The passage states that the miniature paintings during the reign of Umed Singh served as flattering records of the hunting games and the king's exploits.\nChoose the option that accurately explains this characteristic of painting:-",
+      "options": [
+        "Reality imitates art rather than vice versa.",
+        "Indian art is intrinsically realistic and leaves little room for deviation from depictions of life as we see it.",
+        "The patron of commissioned art plays a critical role in the direction the art takes.",
+        "Art always follows the dictates of the prevalent time's trends."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "The accomplished tradition of painting at Bundi gave rise to one of the most outstanding Rajasthani Schools of miniature painting, Kota, which excels in the depiction of hunting scenes and reflects an exceptional excitement and obsession for animal chases. Bundi and Kota were parts of the same kingdom till 1625, when Jahangir divided the Bundi empire and awarded one part to Madhu Singh, the younger son of Rao Ratan Singh, for his bravery in defending him against his son Prince Khurram's (Shah Jahan) rebellion in Deccan.\nAfter its separation from Bundi, Kota had its own School, commencing in the reign of Jagat Singh (1658-1683). In the early period, the paintings of Bundi and Kota couldn't be distinguished for several decades as Kota painters borrowed from the Bundi repertoire. Some compositions were taken verbatim from Bundi pictures. However, there is an attitude of non-conformity apparent in figural and architectural exaggerations. With a flair for drawing superseding in the following decades, the Kota style of painting became strikingly individual. By the reign of Ram Singh (1686-1708), artists had passionately enlarged their inventory to a large variety of subjects. Kota artists seem to have been the first to render landscapes as the real subject of compositions. Umed Singh (1770-1819) acceded to the throne at the age of ten years, but his regent arranged for the young king to be amused with hunting and gaming from an early age. Paintings served as flattering records of his exploits and the obsession with the chase, which became a social ritual in which even women of the court participated. Kota artists excelled in rendering animals and combat, and paintings thus reflect a characteristically spontaneous and calligraphic execution.",
+      "question": "Read the given passage carefully and organise the following options in the chronological order of their occurrence.\n(A) The rendering of landscapes as the real subjects of compositions.\n(B) The inauguration of the Kota school of miniature painting.\n(C) Prince Khurram's rebellion in the Deccan plateau.\n(D) Emergence of a distinct style of Kota paintings through the depiction of animals and an obsession with the chase.",
+      "options": [
+        "(C), (B), (D), (A)",
+        "(C), (B), (A), (D)",
+        "(B), (C), (D), (A)",
+        "(B), (C), (A), (D)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "The accomplished tradition of painting at Bundi gave rise to one of the most outstanding Rajasthani Schools of miniature painting, Kota, which excels in the depiction of hunting scenes and reflects an exceptional excitement and obsession for animal chases. Bundi and Kota were parts of the same kingdom till 1625, when Jahangir divided the Bundi empire and awarded one part to Madhu Singh, the younger son of Rao Ratan Singh, for his bravery in defending him against his son Prince Khurram's (Shah Jahan) rebellion in Deccan.\nAfter its separation from Bundi, Kota had its own School, commencing in the reign of Jagat Singh (1658-1683). In the early period, the paintings of Bundi and Kota couldn't be distinguished for several decades as Kota painters borrowed from the Bundi repertoire. Some compositions were taken verbatim from Bundi pictures. However, there is an attitude of non-conformity apparent in figural and architectural exaggerations. With a flair for drawing superseding in the following decades, the Kota style of painting became strikingly individual. By the reign of Ram Singh (1686-1708), artists had passionately enlarged their inventory to a large variety of subjects. Kota artists seem to have been the first to render landscapes as the real subject of compositions. Umed Singh (1770-1819) acceded to the throne at the age of ten years, but his regent arranged for the young king to be amused with hunting and gaming from an early age. Paintings served as flattering records of his exploits and the obsession with the chase, which became a social ritual in which even women of the court participated. Kota artists excelled in rendering animals and combat, and paintings thus reflect a characteristically spontaneous and calligraphic execution.",
+      "question": "As per the passage, the 18th/19th century India exhibited shades of equality in society. Which of the given statements proves this?",
+      "options": [
+        "Umed Singh was crowned king at a tender age of ten.",
+        "The Kota paintings focused on both landscapes as well as animals.",
+        "The regent arranged for the entertainment of the young king.",
+        "Even the women of the court participated in the chase."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "If the system hadn't stalled, Antar would never have guessed that the scrap of paper on his screen was the remnant of an ID card. It looked as though it had been rescued from a fire: the plastic laminate was warped and melted along the edge. The lettering was mostly illegible, and the photograph had vanished under a smudge of soot. But a four-inch metal chain had somehow stayed attached to the card: it hung down in a rusty loop from a perforation in the top left-hand corner, like a drooping tail. It was the chain that triggered the system, not the card.\nThe card turned up in one of those routine inventories that went flashing around the globe with metronome regularity, for no reason that Antar could understand, except that it was what the system did best. Once it got started, it would keep them coming, hour after hour, an endless succession of documents and objects, stopping only when it stumbled on something it couldn't file: the most trivial things usually. Once it was a glass paperweight, of the kind that rain snowflakes if you turn them upside down; another time it was a bottle of correcting fluid, from an irrigation overseer's office just south of the Arab Sea. Both times the machine went into a controlled frenzy, firing off questions, one after another.\nAntar had met children who were like that: What? Why? When? Where? How? But the children asked because they were curious. With these AVA/Ile systems it was something else - something he could only think of as a simulated urge for self-improvement. He'd been using Ava for a couple of years now, and he was still awed by her eagerness to become herself. Anything she did not recognise, she'd take apart on screen, producing ever greater refinements of details.",
+      "question": "Read the passage carefully and choose the option that explains the context of the passage:-",
+      "options": [
+        "The passage talks about the story of Ava and Antar and their desire to have kids.",
+        "The passage follows the life of Ava who is on a quest for self-improvement and needs help from Antar to identify an ID card.",
+        "The passage hints at the beginning of a story about Antar and a search engine database called Ava that can identify an endless succession of objects and documents.",
+        "The passage is about a sentient artificial intelligent software called Ava that specialises in creating inventory lists of trivial objects."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "If the system hadn't stalled, Antar would never have guessed that the scrap of paper on his screen was the remnant of an ID card. It looked as though it had been rescued from a fire: the plastic laminate was warped and melted along the edge. The lettering was mostly illegible, and the photograph had vanished under a smudge of soot. But a four-inch metal chain had somehow stayed attached to the card: it hung down in a rusty loop from a perforation in the top left-hand corner, like a drooping tail. It was the chain that triggered the system, not the card.\nThe card turned up in one of those routine inventories that went flashing around the globe with metronome regularity, for no reason that Antar could understand, except that it was what the system did best. Once it got started, it would keep them coming, hour after hour, an endless succession of documents and objects, stopping only when it stumbled on something it couldn't file: the most trivial things usually. Once it was a glass paperweight, of the kind that rain snowflakes if you turn them upside down; another time it was a bottle of correcting fluid, from an irrigation overseer's office just south of the Arab Sea. Both times the machine went into a controlled frenzy, firing off questions, one after another.\nAntar had met children who were like that: What? Why? When? Where? How? But the children asked because they were curious. With these AVA/Ile systems it was something else - something he could only think of as a simulated urge for self-improvement. He'd been using Ava for a couple of years now, and he was still awed by her eagerness to become herself. Anything she did not recognise, she'd take apart on screen, producing ever greater refinements of details.",
+      "question": "The plastic laminate was warped. This means that:",
+      "options": [
+        "it was twisted",
+        "it became colourless",
+        "it got stretched",
+        "it got burnt"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "If the system hadn't stalled, Antar would never have guessed that the scrap of paper on his screen was the remnant of an ID card. It looked as though it had been rescued from a fire: the plastic laminate was warped and melted along the edge. The lettering was mostly illegible, and the photograph had vanished under a smudge of soot. But a four-inch metal chain had somehow stayed attached to the card: it hung down in a rusty loop from a perforation in the top left-hand corner, like a drooping tail. It was the chain that triggered the system, not the card.\nThe card turned up in one of those routine inventories that went flashing around the globe with metronome regularity, for no reason that Antar could understand, except that it was what the system did best. Once it got started, it would keep them coming, hour after hour, an endless succession of documents and objects, stopping only when it stumbled on something it couldn't file: the most trivial things usually. Once it was a glass paperweight, of the kind that rain snowflakes if you turn them upside down; another time it was a bottle of correcting fluid, from an irrigation overseer's office just south of the Arab Sea. Both times the machine went into a controlled frenzy, firing off questions, one after another.\nAntar had met children who were like that: What? Why? When? Where? How? But the children asked because they were curious. With these AVA/Ile systems it was something else - something he could only think of as a simulated urge for self-improvement. He'd been using Ava for a couple of years now, and he was still awed by her eagerness to become herself. Anything she did not recognise, she'd take apart on screen, producing ever greater refinements of details.",
+      "question": "Read the following sentence from the given passage carefully and identify the figure of speech used:-\nBoth times the machine went into a controlled frenzy, firing off questions, one after another.",
+      "options": [
+        "oxymoron",
+        "onomatopoeia",
+        "simile",
+        "metonymy"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "If the system hadn't stalled, Antar would never have guessed that the scrap of paper on his screen was the remnant of an ID card. It looked as though it had been rescued from a fire: the plastic laminate was warped and melted along the edge. The lettering was mostly illegible, and the photograph had vanished under a smudge of soot. But a four-inch metal chain had somehow stayed attached to the card: it hung down in a rusty loop from a perforation in the top left-hand corner, like a drooping tail. It was the chain that triggered the system, not the card.\nThe card turned up in one of those routine inventories that went flashing around the globe with metronome regularity, for no reason that Antar could understand, except that it was what the system did best. Once it got started, it would keep them coming, hour after hour, an endless succession of documents and objects, stopping only when it stumbled on something it couldn't file: the most trivial things usually. Once it was a glass paperweight, of the kind that rain snowflakes if you turn them upside down; another time it was a bottle of correcting fluid, from an irrigation overseer's office just south of the Arab Sea. Both times the machine went into a controlled frenzy, firing off questions, one after another.\nAntar had met children who were like that: What? Why? When? Where? How? But the children asked because they were curious. With these AVA/Ile systems it was something else - something he could only think of as a simulated urge for self-improvement. He'd been using Ava for a couple of years now, and he was still awed by her eagerness to become herself. Anything she did not recognise, she'd take apart on screen, producing ever greater refinements of details.",
+      "question": "Why did the system stall when it came across the ID card?",
+      "options": [
+        "The system had a simulated curiosity.",
+        "The system had been programmed to highlight trivial things.",
+        "The system could not file the ID card.",
+        "The system wanted to take the ID card apart and needed to be programmed."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "If the system hadn't stalled, Antar would never have guessed that the scrap of paper on his screen was the remnant of an ID card. It looked as though it had been rescued from a fire: the plastic laminate was warped and melted along the edge. The lettering was mostly illegible, and the photograph had vanished under a smudge of soot. But a four-inch metal chain had somehow stayed attached to the card: it hung down in a rusty loop from a perforation in the top left-hand corner, like a drooping tail. It was the chain that triggered the system, not the card.\nThe card turned up in one of those routine inventories that went flashing around the globe with metronome regularity, for no reason that Antar could understand, except that it was what the system did best. Once it got started, it would keep them coming, hour after hour, an endless succession of documents and objects, stopping only when it stumbled on something it couldn't file: the most trivial things usually. Once it was a glass paperweight, of the kind that rain snowflakes if you turn them upside down; another time it was a bottle of correcting fluid, from an irrigation overseer's office just south of the Arab Sea. Both times the machine went into a controlled frenzy, firing off questions, one after another.\nAntar had met children who were like that: What? Why? When? Where? How? But the children asked because they were curious. With these AVA/Ile systems it was something else - something he could only think of as a simulated urge for self-improvement. He'd been using Ava for a couple of years now, and he was still awed by her eagerness to become herself. Anything she did not recognise, she'd take apart on screen, producing ever greater refinements of details.",
+      "question": "Which feature of the ruined ID card stalled Ava's system?",
+      "options": [
+        "The illegible lettering",
+        "The chain that hung from a perforated loop",
+        "The plastic laminate that had warped and melted along the edges",
+        "The photograph that had suspiciously vanished under a smudge of soot"
+      ],
+      "answer": [
+        2
+      ]
+    }
+  ]
+}

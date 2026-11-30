@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "21 May Shift 1",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Choose the correct word which can substitute the following words:\nA person who is in his/her eighties.",
+      "options": [
+        "Septuagenarian",
+        "Quinquagenarian",
+        "Nanogenarian",
+        "Octagenarian"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Rearrange the following phrases into a meaningful sentence.\n(A) a complete record but by the time\n(B) the sum of the results will be a genuine addition to history\n(C) a single excavation is not likely to yield\n(D) a number of sites have been dug",
+      "options": [
+        "(A), (C), (B), (D)",
+        "(C), (D), (A), (B)",
+        "(B), (C), (A), (D)",
+        "(C), (A), (D), (B)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Fill in the blank in the sentences given in List-I with the phrasal verbs given in List-II.\nList-I (Sentences) | List-II (Phrasal verbs)\n(A) He can easily ___ the difference in their style of working. | (I) make up\n(B) The employees generally ___ his charming manners and trust him blindly. | (II) fall out\n(C) Vinay had to do a double shift to ___ for the time lost on the previous day. | (III) fall for\n(D) The difference in ideology led to the ___ between the two friends. | (IV) make out",
+      "options": [
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)",
+        "(A) - (III), (B) - (II), (C) - (IV), (D) - (I)",
+        "(A) - (IV), (B) - (II), (C) - (I), (D) - (III)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Which of the following is the correct passive of the following sentence?\nHe is finalising the syllabus for the next term.",
+      "options": [
+        "The syllabus for the next term is finalised by him.",
+        "The syllabus for the next term was finalised by him.",
+        "The syllabus for the next term is being finalised by him.",
+        "The syllabus for the next term will be finalised by him."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Choose the most appropriate synonym of the following underlined word:\nShe reproached him gently for forgetting their anniversary.",
+      "options": [
+        "advised",
+        "berated",
+        "expected",
+        "instructed"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Choose the sentences which are grammatically correct :\n(A) Every boy was present.\n(B) Each of the boys will come.\n(C) I requested him to bring me few books.\n(D) She is the best and beautiful girl of our village.",
+      "options": [
+        "(A) and (D) only",
+        "(B) and (D) only",
+        "(A) and (B) only",
+        "(A) and (C) only"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Choose the most appropriate option to fill in the blank in the given sentence:\nWe were instructed to keep the things in the room in an ______ manner.",
+      "options": [
+        "ordainly",
+        "orderly",
+        "ordinarily",
+        "ordering"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Choose the most appropriate option to fill in the blank:\nThe domestic help gradually _____from the pantry and hence his actions went unnoticed for a long time.",
+      "options": [
+        "picked up",
+        "subtended",
+        "pilfered",
+        "spent"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Choose the correct antonym of the following word:\nDISDAIN",
+      "options": [
+        "Scorn",
+        "Allure",
+        "Respect",
+        "Arrogance"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Choose the most appropriate option to fill in the blank:\nThe crowd panicked on hearing a loud scream and ten people were ___ to death.",
+      "options": [
+        "trampled",
+        "traipsed",
+        "traduced",
+        "tousled"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Rearrange the following phrases into a meaningful sentence.\n(A) who passively watch what is mostly nonsensical\n(B) and monotonous in its content of story and plot\n(C) and attracts large crowds all over the world\n(D) cinema gives universal pleasure",
+      "options": [
+        "(A), (C), (B), (D)",
+        "(B), (C), (D), (A)",
+        "(D), (C), (A), (B)",
+        "(C), (A), (D), (B)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Choose the correctly spelled word to fill in the blank:\nMedical authorities have tried to ___ the public fear about the new coronavirus strain.",
+      "options": [
+        "assage",
+        "assuage",
+        "assauge",
+        "assuge"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Fill in the blanks in the sentences given in List-I by choosing the appropriate idioms given in List-II.\nList-I (Sentences) | List-II (Idioms)\n(A) As soon as the thief saw the police, he _____. | (I) heart and soul\n(B) Rakesh's dream of succeeding in Hollywood is like _____. | (II) cost an arm and leg\n(C) He put his ___ in completing the task. | (III) took to his heels\n(D) She was hesitant to buy the designer handbag as it would ___ to her. | (IV) chasing a rainbow",
+      "options": [
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Choose the most appropriate option to fill in the blank.\nManish would offer his chair to the visitor and would stand leaning ___ the wall.",
+      "options": [
+        "for",
+        "at",
+        "against",
+        "on"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Choose the most appropriate option to fill in the blank:\nThe school organised a cancer awareness programme in ____with AIIMS.",
+      "options": [
+        "corroboration",
+        "collaboration",
+        "cansensus",
+        "consensual"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Which of the following sentences is correct Indirect Speech of the following sentence?\nShe said to me, \"Where are you going to deposit this amount?\"",
+      "options": [
+        "She asked me where to deposit that amount.",
+        "She asked me where am I going to deposit that amount.",
+        "She asked me where was I going to deposit that amount.",
+        "She asked me where would I deposit that amount."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Choose the correct word which can substitute the following words:\nCollection and study of postage and revenue stamps",
+      "options": [
+        "Anthology",
+        "Convoy",
+        "Philately",
+        "Numeracy"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Choose the correct antonym of the following word:\nFURTHERANCE",
+      "options": [
+        "Dominance",
+        "Retraction",
+        "Benevolence",
+        "Influence"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Which of the following words can fill in the blank suitably in the following sentence?\nThe employees refused to follow the rules of the company. They have been called ___.\n(A) amiable\n(B) recalcitrant\n(C) obstreperous\n(D) obsequious",
+      "options": [
+        "(A) and (D) only",
+        "(B) and (C) only",
+        "(A) and (C) only",
+        "(C) and (D) only"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Fill in the blanks in the sentences given in List-I with the phrasal verbs given in List-II.\nList-I (Sentences) | List-II (Phrasal Verbs)\n(A) The media needs to ___ communal feelings. | (I) pulled down\n(B) They ____ the old building to save people's lives. | (II) play down\n(C) He ___ people's emotions for his personal benefit. | (III) pulled off\n(D) He _____ the event efficiently despite many obstacles. | (IV) plays upon",
+      "options": [
+        "(A) - (II), (B) - (III), (C) - (I), (D) - (IV)",
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Choose the most appropriate antonym of the following word:\nPETULANCE",
+      "options": [
+        "Forbearance",
+        "Resentment",
+        "Obstinacy",
+        "Felicitousness"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Choose the most appropriate option to fill in the blank:\nDoctor has ___ him from drinking alcohol if he wants to get well.",
+      "options": [
+        "conducted",
+        "scolded",
+        "encouraged",
+        "proscribed"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Choose the options that can fill in the blank suitably in the following sentence:\nSheeja's ___ personality makes her the life of every party.\n(A) ebullient\n(B) timid\n(C) timorous\n(D) exuberant",
+      "options": [
+        "(A) and (D) only",
+        "(A) and (B) only",
+        "(B) and (C) only",
+        "(C) and (D) only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Choose the correctly spelled word to fill in the blank:\nOne should always be aware of the __ effect of overeating.",
+      "options": [
+        "deliterious",
+        "dileterious",
+        "deleterious",
+        "deletirious"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Choose the correct option to fill in the blank:\nAfter a prolonged illness, Nikhil became ____on hearing the ___of the bell.",
+      "options": [
+        "pail, peel",
+        "pale, peal",
+        "pail, peal",
+        "pale, peel"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Choose the correct pair to fill in the blanks in the given sentences:\nOne of the fall out of modern times is that we ___ or___meet our relatives these days.",
+      "options": [
+        "seldom , ever",
+        "seldom , always",
+        "seldom , never",
+        "seldom , nor"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Choose the most appropriate synonym of the following underlined word:\nA severe dog bite in his youth has left him with an aversion for all canines.",
+      "options": [
+        "appreciation",
+        "friendship",
+        "patience",
+        "dislike"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Match the idioms given in List-I with the meanings in List-II.\nList-I (Idioms) | List-II (Meanings)\n(A) To take your hat off | (I) To be in a state of suspense\n(B) To flog a dead horse | (II) Lost in one's own thoughts\n(C) To be on tenterhooks | (III) To waste energy on a lost cause\n(D) In a brown study | (IV) To state your admiration for someone",
+      "options": [
+        "(A) - (II), (B) - (III), (C) - (I), (D) - (IV)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)",
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Rearrange the following phrases into a meaningful sentence.\n(A) which fills the coffers of the state\n(B) has grown into an industry\n(C) travel for pleasure in our times\n(D) under the nomenclature of tourism",
+      "options": [
+        "(B), (A), (C), (D)",
+        "(C), (A), (D), (B)",
+        "(A), (B), (C), (D)",
+        "(D), (C), (B), (A)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Rearrange the following phrases into a meaningful sentence.\n(A) definitely possible to solve most of the\n(B) the advancement of science and technology makes it\n(C) to provide primary necessities of life to everyone\n(D) economic problems of the world and",
+      "options": [
+        "(B), (A), (D), (C)",
+        "(A), (B), (D), (C)",
+        "(D), (A), (C), (B)",
+        "(C), (A), (B), (D)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Choose the most appropriate option to fill in the blank.\nA servant comes daily to tend ___ the trees in the garden.",
+      "options": [
+        "for",
+        "with",
+        "on",
+        "to"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Choose the most appropriate option to fill in the blank:\nThis year he visited ____ Varanasi, ___ Ayodhya.",
+      "options": [
+        "not only, or",
+        "or, but also",
+        "not only, nor",
+        "not only, but also"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Match the phrasal verbs given in List-I with the meanings given in List-II.\nList-I (Phrasal Verbs) | List-II (Meanings)\n(A) Let down | (I) To punish somebody lightly\n(B) Let off | (II) To knock somebody unconscious\n(C) Lay out | (III) To provide something\n(D) Lay on | (IV) To disappoint somebody because of not being reliable",
+      "options": [
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (II), (B) - (III), (C) - (I), (D) - (IV)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Choose the correct word which can substitute the following words:\nA very small village",
+      "options": [
+        "Camp",
+        "Hamlet",
+        "Villa",
+        "Canopy"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Choose the correct option to fill in the blank:\nHis bark is worse ____ his bite, so stay calm.",
+      "options": [
+        "then",
+        "than",
+        "thus",
+        "but"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Choose the most appropriate synonym of the following underlined word:\nThe chairman of the organisation had to intervene to solve the grievances of the staff.",
+      "options": [
+        "intoxicate",
+        "mutter",
+        "mediate",
+        "shout"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Match the figures of speech given in List-I with the sentences given in List-II.\nList-I (Figures of speech) | List-II (Sentences)\n(A) Simile | (I) The old house groaned in the wind.\n(B) Metaphor | (II) Her smile is as bright as the sun.\n(C) Personification | (III) Sly snakes slither slowly.\n(D) Alliteration | (IV) The whole world is a stage.",
+      "options": [
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Rearrange the following phrases into a meaningful sentence.\n(A) through good and evil fortune\n(B) of that quest or forgotten the\n(C) ideals which gave her strength\n(D) alike she has never lost sight",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(B), (D), (C), (A)",
+        "(A), (D), (B), (C)",
+        "(D), (A), (C), (B)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Which of the following figures of speech is used in the following sentence?\nIt is an open secret that the administration is planning to promote Mr. Vinod as the General Manager.",
+      "options": [
+        "Simile",
+        "Oxymoron",
+        "Metaphor",
+        "Hyperbole"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Match the idioms used in sentences given in List-I with the meanings given in List-II.\nList-I (Sentences with idioms) | List-II (Meanings)\n(A) Mohan is really up in the creek without any support. | (I) people who desert you in difficult times\n(B) The students should take time by the forelock. | (II) in serious difficulties\n(C) Just get a wiggle on. Everything will be alright. | (III) seize opportunity\n(D) Ashok had all fair-weather friends. | (IV) get moving",
+      "options": [
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "Colour therapy, also known as chromotherapy, is a form of therapy that uses colour and light to treat certain mental and physical health conditions. We can trace this form of therapy back to the ancient Egyptians. They made use of sun-filled rooms with coloured glasses for therapeutic purposes.\nAlthough colour therapy has gained some popularity over the years, it's still not a widely accepted form of therapy in Western medicine. Many medical experts consider it to be pseudoscience or quackery.\nThere are two major techniques of colour therapy. It can either be done through sight, that is, by looking at a particular colour in hopes that it elicits the desired response in your body or by directly reflecting certain colours on parts of the body.\nColour therapists believe that colour can enter our bodies either through our eyes or skin. Each colour we can see has its wavelength and unique frequency. Each unique frequency has a different effect on people and is used for different purposes. Warm colours are typically used for stimulating effects, while cool colours are used for calming effects.\nCertain colours like blue and green are thought to have soothing effects on people who are stressed or anxious. Warm and stimulating colours are thought to boost your appetite when you struggle with having a desire for food. Colours such as red and yellow are believed to boost your energy and make you more motivated. The effects of certain colours on people may range from person to person. Colours most people might find calming or soothing might be anxiety-inducing or depressing to others.",
+      "question": "Which of the following is not an effect of colours?",
+      "options": [
+        "Simulating effect by warm colours",
+        "Calming effect of cool colours",
+        "Colours can treat physical and mental illness",
+        "Colours can be used to prepare food also"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "Colour therapy, also known as chromotherapy, is a form of therapy that uses colour and light to treat certain mental and physical health conditions. We can trace this form of therapy back to the ancient Egyptians. They made use of sun-filled rooms with coloured glasses for therapeutic purposes.\nAlthough colour therapy has gained some popularity over the years, it's still not a widely accepted form of therapy in Western medicine. Many medical experts consider it to be pseudoscience or quackery.\nThere are two major techniques of colour therapy. It can either be done through sight, that is, by looking at a particular colour in hopes that it elicits the desired response in your body or by directly reflecting certain colours on parts of the body.\nColour therapists believe that colour can enter our bodies either through our eyes or skin. Each colour we can see has its wavelength and unique frequency. Each unique frequency has a different effect on people and is used for different purposes. Warm colours are typically used for stimulating effects, while cool colours are used for calming effects.\nCertain colours like blue and green are thought to have soothing effects on people who are stressed or anxious. Warm and stimulating colours are thought to boost your appetite when you struggle with having a desire for food. Colours such as red and yellow are believed to boost your energy and make you more motivated. The effects of certain colours on people may range from person to person. Colours most people might find calming or soothing might be anxiety-inducing or depressing to others.",
+      "question": "Which of the following statements about colour therapy is incorrect?",
+      "options": [
+        "The effects of certain colours on people are different from person to person.",
+        "Colours can be soothing for some and depressing for others.",
+        "Western medical experts have used sun-filled rooms with coloured glass for therapeutic purposes.",
+        "Each wavelength has a different effect on people and is used for different purposes."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "Colour therapy, also known as chromotherapy, is a form of therapy that uses colour and light to treat certain mental and physical health conditions. We can trace this form of therapy back to the ancient Egyptians. They made use of sun-filled rooms with coloured glasses for therapeutic purposes.\nAlthough colour therapy has gained some popularity over the years, it's still not a widely accepted form of therapy in Western medicine. Many medical experts consider it to be pseudoscience or quackery.\nThere are two major techniques of colour therapy. It can either be done through sight, that is, by looking at a particular colour in hopes that it elicits the desired response in your body or by directly reflecting certain colours on parts of the body.\nColour therapists believe that colour can enter our bodies either through our eyes or skin. Each colour we can see has its wavelength and unique frequency. Each unique frequency has a different effect on people and is used for different purposes. Warm colours are typically used for stimulating effects, while cool colours are used for calming effects.\nCertain colours like blue and green are thought to have soothing effects on people who are stressed or anxious. Warm and stimulating colours are thought to boost your appetite when you struggle with having a desire for food. Colours such as red and yellow are believed to boost your energy and make you more motivated. The effects of certain colours on people may range from person to person. Colours most people might find calming or soothing might be anxiety-inducing or depressing to others.",
+      "question": "Colour therapy is still not accepted as a form of treatment by majority of western medical fraternity as",
+      "options": [
+        "their approval has not been taken.",
+        "it uses warm and cool colours separately.",
+        "they consider it as fake and deceptive.",
+        "they consider it dangerous."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "Colour therapy, also known as chromotherapy, is a form of therapy that uses colour and light to treat certain mental and physical health conditions. We can trace this form of therapy back to the ancient Egyptians. They made use of sun-filled rooms with coloured glasses for therapeutic purposes.\nAlthough colour therapy has gained some popularity over the years, it's still not a widely accepted form of therapy in Western medicine. Many medical experts consider it to be pseudoscience or quackery.\nThere are two major techniques of colour therapy. It can either be done through sight, that is, by looking at a particular colour in hopes that it elicits the desired response in your body or by directly reflecting certain colours on parts of the body.\nColour therapists believe that colour can enter our bodies either through our eyes or skin. Each colour we can see has its wavelength and unique frequency. Each unique frequency has a different effect on people and is used for different purposes. Warm colours are typically used for stimulating effects, while cool colours are used for calming effects.\nCertain colours like blue and green are thought to have soothing effects on people who are stressed or anxious. Warm and stimulating colours are thought to boost your appetite when you struggle with having a desire for food. Colours such as red and yellow are believed to boost your energy and make you more motivated. The effects of certain colours on people may range from person to person. Colours most people might find calming or soothing might be anxiety-inducing or depressing to others.",
+      "question": "Which of the following pairs of colour and their treatment is incorrect?",
+      "options": [
+        "Blue colour can relieve stress.",
+        "Green colour can increase strain.",
+        "Warm colours can increase your desire for food.",
+        "Yellow colour can motivate you."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "Colour therapy, also known as chromotherapy, is a form of therapy that uses colour and light to treat certain mental and physical health conditions. We can trace this form of therapy back to the ancient Egyptians. They made use of sun-filled rooms with coloured glasses for therapeutic purposes.\nAlthough colour therapy has gained some popularity over the years, it's still not a widely accepted form of therapy in Western medicine. Many medical experts consider it to be pseudoscience or quackery.\nThere are two major techniques of colour therapy. It can either be done through sight, that is, by looking at a particular colour in hopes that it elicits the desired response in your body or by directly reflecting certain colours on parts of the body.\nColour therapists believe that colour can enter our bodies either through our eyes or skin. Each colour we can see has its wavelength and unique frequency. Each unique frequency has a different effect on people and is used for different purposes. Warm colours are typically used for stimulating effects, while cool colours are used for calming effects.\nCertain colours like blue and green are thought to have soothing effects on people who are stressed or anxious. Warm and stimulating colours are thought to boost your appetite when you struggle with having a desire for food. Colours such as red and yellow are believed to boost your energy and make you more motivated. The effects of certain colours on people may range from person to person. Colours most people might find calming or soothing might be anxiety-inducing or depressing to others.",
+      "question": "Which of the following is not one of the techniques of colour therapy?",
+      "options": [
+        "Through seeing the colours",
+        "Through studying the effect of colour on body",
+        "Through reflecting colours on parts of body",
+        "Through drinking colourful water without seeing"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "Swami's day takes a turn when he finds himself alone after the Geography Master's absence. He wanders the school corridors, looking down on the younger kids engaged in seemingly trivial activities like playing with clay. To Swami, school should be about serious subjects, not child's play. Eventually, he finds his friends, but their demeanor is off; they seem distant and unfriendly. When Swami attempts to join their game, he is met with ridicule, particularly the insult of being called \"Rajam's Tail,\" which signifies his perceived eagerness to follow only one friend, Rajam. This harsh label hits Swami hard, leaving him embarrassed and feeling isolated.\nIn English class, Swami struggles to focus on the lesson, his mind plagued by feelings of rejection. After school, he walks home in a daze, contemplating the rift between him and his friends. When he reaches home, he distracts himself by watching a piece of tin float by in the gutter, creating a makeshift boat for it using paper. As he gets lost in his thoughts while observing the boat's journey, it encounters many obstacles, symbolising his own struggles and feelings of helplessness.\nThough Swami tries to adapt to his new social position as an outcast, he often longs for his old friendships.\nThe day starts with Swaminathan eagerly cleaning his room and preparing for Rajam's arrival, worried about how to make a good impression.\nWhen Rajam arrives, the visit exceeds Swaminathan's expectations; the atmosphere is pleasant with good food and good conversation. They chat about everything from local friends to tiger-hunting tales. Swaminathan feels a bit shy when Rajam inquires about his books, adding to the comedic moments.",
+      "question": "How did Swamy resolve the situation he found himself in?",
+      "options": [
+        "He did nothing to resolve the situation.",
+        "He decided to become more friendly with his classmates.",
+        "He resigned to the fact of being an outsider.",
+        "He left the company of his friends and considered them outcasts."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "Swami's day takes a turn when he finds himself alone after the Geography Master's absence. He wanders the school corridors, looking down on the younger kids engaged in seemingly trivial activities like playing with clay. To Swami, school should be about serious subjects, not child's play. Eventually, he finds his friends, but their demeanor is off; they seem distant and unfriendly. When Swami attempts to join their game, he is met with ridicule, particularly the insult of being called \"Rajam's Tail,\" which signifies his perceived eagerness to follow only one friend, Rajam. This harsh label hits Swami hard, leaving him embarrassed and feeling isolated.\nIn English class, Swami struggles to focus on the lesson, his mind plagued by feelings of rejection. After school, he walks home in a daze, contemplating the rift between him and his friends. When he reaches home, he distracts himself by watching a piece of tin float by in the gutter, creating a makeshift boat for it using paper. As he gets lost in his thoughts while observing the boat's journey, it encounters many obstacles, symbolising his own struggles and feelings of helplessness.\nThough Swami tries to adapt to his new social position as an outcast, he often longs for his old friendships.\nThe day starts with Swaminathan eagerly cleaning his room and preparing for Rajam's arrival, worried about how to make a good impression.\nWhen Rajam arrives, the visit exceeds Swaminathan's expectations; the atmosphere is pleasant with good food and good conversation. They chat about everything from local friends to tiger-hunting tales. Swaminathan feels a bit shy when Rajam inquires about his books, adding to the comedic moments.",
+      "question": "Swami is not popular with his classmates as-",
+      "options": [
+        "the children were unfriendly.",
+        "he was friends with only one student.",
+        "he didn't know how to play games.",
+        "the children were scared of his aloofness."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "Swami's day takes a turn when he finds himself alone after the Geography Master's absence. He wanders the school corridors, looking down on the younger kids engaged in seemingly trivial activities like playing with clay. To Swami, school should be about serious subjects, not child's play. Eventually, he finds his friends, but their demeanor is off; they seem distant and unfriendly. When Swami attempts to join their game, he is met with ridicule, particularly the insult of being called \"Rajam's Tail,\" which signifies his perceived eagerness to follow only one friend, Rajam. This harsh label hits Swami hard, leaving him embarrassed and feeling isolated.\nIn English class, Swami struggles to focus on the lesson, his mind plagued by feelings of rejection. After school, he walks home in a daze, contemplating the rift between him and his friends. When he reaches home, he distracts himself by watching a piece of tin float by in the gutter, creating a makeshift boat for it using paper. As he gets lost in his thoughts while observing the boat's journey, it encounters many obstacles, symbolising his own struggles and feelings of helplessness.\nThough Swami tries to adapt to his new social position as an outcast, he often longs for his old friendships.\nThe day starts with Swaminathan eagerly cleaning his room and preparing for Rajam's arrival, worried about how to make a good impression.\nWhen Rajam arrives, the visit exceeds Swaminathan's expectations; the atmosphere is pleasant with good food and good conversation. They chat about everything from local friends to tiger-hunting tales. Swaminathan feels a bit shy when Rajam inquires about his books, adding to the comedic moments.",
+      "question": "Which of the following is incorrect regarding the visit of his friend?",
+      "options": [
+        "The atmosphere was pleasant with good food and good conversation.",
+        "They talked about their friends and exchanged notes on hunting tales.",
+        "His friend was interested in his books, adding to the comedic moments.",
+        "They talked about the day at school and behaviour of classmates."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "Swami's day takes a turn when he finds himself alone after the Geography Master's absence. He wanders the school corridors, looking down on the younger kids engaged in seemingly trivial activities like playing with clay. To Swami, school should be about serious subjects, not child's play. Eventually, he finds his friends, but their demeanor is off; they seem distant and unfriendly. When Swami attempts to join their game, he is met with ridicule, particularly the insult of being called \"Rajam's Tail,\" which signifies his perceived eagerness to follow only one friend, Rajam. This harsh label hits Swami hard, leaving him embarrassed and feeling isolated.\nIn English class, Swami struggles to focus on the lesson, his mind plagued by feelings of rejection. After school, he walks home in a daze, contemplating the rift between him and his friends. When he reaches home, he distracts himself by watching a piece of tin float by in the gutter, creating a makeshift boat for it using paper. As he gets lost in his thoughts while observing the boat's journey, it encounters many obstacles, symbolising his own struggles and feelings of helplessness.\nThough Swami tries to adapt to his new social position as an outcast, he often longs for his old friendships.\nThe day starts with Swaminathan eagerly cleaning his room and preparing for Rajam's arrival, worried about how to make a good impression.\nWhen Rajam arrives, the visit exceeds Swaminathan's expectations; the atmosphere is pleasant with good food and good conversation. They chat about everything from local friends to tiger-hunting tales. Swaminathan feels a bit shy when Rajam inquires about his books, adding to the comedic moments.",
+      "question": "Why were the children playing in school instead of studying?",
+      "options": [
+        "Because the school had declared a holiday.",
+        "Because it was lunch time.",
+        "Because one of the teachers was on leave.",
+        "Because the children decided to bunk the classes."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "Swami's day takes a turn when he finds himself alone after the Geography Master's absence. He wanders the school corridors, looking down on the younger kids engaged in seemingly trivial activities like playing with clay. To Swami, school should be about serious subjects, not child's play. Eventually, he finds his friends, but their demeanor is off; they seem distant and unfriendly. When Swami attempts to join their game, he is met with ridicule, particularly the insult of being called \"Rajam's Tail,\" which signifies his perceived eagerness to follow only one friend, Rajam. This harsh label hits Swami hard, leaving him embarrassed and feeling isolated.\nIn English class, Swami struggles to focus on the lesson, his mind plagued by feelings of rejection. After school, he walks home in a daze, contemplating the rift between him and his friends. When he reaches home, he distracts himself by watching a piece of tin float by in the gutter, creating a makeshift boat for it using paper. As he gets lost in his thoughts while observing the boat's journey, it encounters many obstacles, symbolising his own struggles and feelings of helplessness.\nThough Swami tries to adapt to his new social position as an outcast, he often longs for his old friendships.\nThe day starts with Swaminathan eagerly cleaning his room and preparing for Rajam's arrival, worried about how to make a good impression.\nWhen Rajam arrives, the visit exceeds Swaminathan's expectations; the atmosphere is pleasant with good food and good conversation. They chat about everything from local friends to tiger-hunting tales. Swaminathan feels a bit shy when Rajam inquires about his books, adding to the comedic moments.",
+      "question": "What resonates with Swami's feelings after reaching back home?",
+      "options": [
+        "The label of being Rajam's tail",
+        "The games played in school",
+        "A floating piece of tin",
+        "The books in his bag"
+      ],
+      "answer": [
+        3
+      ]
+    }
+  ]
+}

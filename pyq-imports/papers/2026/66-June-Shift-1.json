@@ -1,0 +1,669 @@
+{
+  "year": 2026,
+  "dateAndShift": "66 June Shift 1",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Choose the correctly spelled word from the given options:",
+      "options": [
+        "Commisionor",
+        "commissioner",
+        "comissioner",
+        "commisioner"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Choose the word OPPOSITE in meaning to the underlined word in the following sentence:\nShe declined to participate in the soccer game.",
+      "options": [
+        "supported",
+        "avoided",
+        "opposed",
+        "repudiated"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\n(A) and saw her son in a blue shirt\n(B) she came to the balcony\n(C) surging on the rocking horse\n(D) hearing some sound suddenly",
+      "options": [
+        "(D), (B), (A), (C)",
+        "(A), (B), (D), (C)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Select the word from the given options that is OPPOSITE to the meaning of the word-TACITURN.",
+      "options": [
+        "tainted",
+        "reticent",
+        "garrulous",
+        "imprudent"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Choose the sentences which show the correct usage of phrasal verbs:\n(A) The unruly students egged on him to break the lock and enter the dean's office.\n(B) We promise to wrap up the session before sun-down.\n(C) Please turn in the volume of your music system.\n(D) She will not come to school today as she has suddenly come up with viral fever.",
+      "options": [
+        "(A) and (C) only",
+        "(A) and (D) only",
+        "(A) and (B) only",
+        "(B) and (D) only"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Fill in the blank with the correct option.\nMy friend had barely __ to pull out of the garage when he realised that he had left the dog inside.",
+      "options": [
+        "had been starting",
+        "have started",
+        "will start",
+        "started"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\n(A) actions of characters and dialogues\n(B) intended to be\n(C) a drama is a composition in prose or verse\n(D) acted on stage through",
+      "options": [
+        "(C), (B), (D), (A)",
+        "(A), (B), (C), (D)",
+        "(B), (A), (D), (C)",
+        "(D), (B), (C), (A)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\n(A) most roads and routes across Delhi NCR\n(B) appeared as a crimson streak on real-time traffic maps\n(C) and increased travel time\n(D) indicating high traffic volume",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(B), (A), (D), (C)",
+        "(A), (B), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Fill in the blank in the sentence with the correct word from the options given:-\nAfter a minor accident with a bus, Madan's movements are-------------- restricted, otherwise he is very active.",
+      "options": [
+        "frequently",
+        "slightly",
+        "very much",
+        "entirely"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Choose the correct option given below to fill in the blank.\nI could not stand in that room as there was a __________ smell.",
+      "options": [
+        "fowl",
+        "foil",
+        "foul",
+        "fuel"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Fill in the blanks given in List-I with the words given in List-II\nList-I | List-II\n(A) He______ the television when the bell rang. | (I) watch\n(B) I,already, _________ this movie. | (II) watching\n(C) The police teams are on duty to _________ over his whereabouts. | (III) have watched\n(D) At this time tomorrow, you will be ____ the cricket match in London. | (IV) was watching",
+      "options": [
+        "(A) - (II), (B) - (I), (C) - (III), (D) - (IV)",
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)",
+        "(A) - (III), (B) - (II), (C) - (IV), (D) - (I)",
+        "(A) - (III), (B) - (II), (C) - (I), (D) - (IV)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Match the idioms given in List-I with their meanings given in List-II\nList-I (Idioms) | List-II (Meanings)\n(A) Eat one's words | (I) Straightforward\n(B) Fair and square | (II) Expressionless\n(C) Play with fire | (III) Admit one's mistakes humbly\n(D) Poker-faced | (IV) To do something dangerous",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (III), (B) - (I), (C) - (II), (D) - (IV)",
+        "(A) - (III), (B) - (II), (C) - (IV), (D) - (I)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Choose the correct passive construction of the given sentence from the options given :-\nThe government will offer incentives to contractors completing high priority projects.",
+      "options": [
+        "The government will be offered incentives by contractors completing high priority projects.",
+        "Contractors who complete high priority projects would offer incentives to the government.",
+        "Contractors completing high priority projects would be offered incentives by the government",
+        "The government would offer incentives to contractors completing high priority projects"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Select the word from the given options that is similar in meaning to the word-VOLATILE.",
+      "options": [
+        "unstable",
+        "trespass",
+        "transient",
+        "perpetual"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Choose the word which is correctly spelled from the given options:",
+      "options": [
+        "Aggressive",
+        "Agresive",
+        "Agressive",
+        "Aggresive"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Select the word which can replace the given phrase:.\nThe state of being legally responsible for something.",
+      "options": [
+        "legitimate",
+        "liable",
+        "legalised",
+        "eligible"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Fill in the blank by selecting the appropriate word from the options given below:-\nAs Rohit was driving fast, his car hit the divider and fell ------------- a ditch.",
+      "options": [
+        "on",
+        "into",
+        "inside",
+        "under"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Fill in the blank with the appropriate word from the options given:\nAs an employee working for a long time, you know too _________ who could have spilled the beans.",
+      "options": [
+        "more",
+        "little",
+        "few",
+        "well"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Fill in the blanks in the sentences given in List-I with the appropriate Idioms given in List-II\nList-I (Sentences) | List-II (Idioms)\n(A) The persuasive powers of his friends proved successful and he _______. | (I) to live the life of Reilly\n(B) After inheriting her family fortunes, she is going ________. | (II) hold your horses\n(C) Please __________ and do not jump to unfounded conclusions. | (III) cloud nine\n(D) When my brother was selected in the NDA, he was on _________. | (IV) knuckled under",
+      "options": [
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (I), (B) - (III), (C) - (IV), (D) - (II)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Match the idioms given in List-I with their meanings given in List-II\nList-I (Idioms) | List-II (Meanings)\n(A) Hands full | (I) Leave in a difficult situation\n(B) Hand in glove with | (II) To be busy\n(C) grease someone's palm | (III) To be closely associated with\n(D) Leave in the lurch | (IV) To bribe someone",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (II), (B) - (I), (C) - (III), (D) - (IV)",
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (IV), (B) - (I), (C) - (III), (D) - (II)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Select the word/ words which mean the same as the given word.\nCalumny\n(A) Defamation\n(B) Praise\n(C) Vindication\n(D) Aspersion",
+      "options": [
+        "(A) and (D) only",
+        "(A) and (B) only",
+        "(A) and (C) only",
+        "(B) and (C) only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Fill in the blanks in the sentences given in List I with the appropriate words given in List II:-\nList-I (Sentences) | List-II (Words)\n(A) A/an _________ studies secret writing and coded words. | (I) lexicographer\n(B) A/an________ compiles a dictionary. | (II) cartographer\n(C) A/an _____ draws a map. | (III) anthropologist\n(D) A/an _________ studies the evolution of mankind. | (IV) cryptographer",
+      "options": [
+        "(A) – (I), (B) – (II), (C) – (III), (D) – (IV)",
+        "(A) - (II), (B) - (I), (C) - (III), (D) - (IV)",
+        "(A) - (IV), (B) - (II), (C) - (I ), (D) - (III)",
+        "(A) – (IV), (B) – (I), (C) – (II), (D) – (III)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Fill in the blanks with the correct pair from the options given below.\nEven in the present times, some people ---------------their votes according to their ------------.\nChoose the appropriate words from the given options:-",
+      "options": [
+        "cast, caste",
+        "cast, casted",
+        "caste, casted",
+        "caste, cast"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Identify the figure of speech used in the following lines:-\n'The house was crouching on its elbows then,'",
+      "options": [
+        "Personification",
+        "Alliteration",
+        "Simile",
+        "Hyperbole"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Identify the Figure of Speech used in the given sentence :-\nShe was impressed to see shining silver spoons at the serving counter.",
+      "options": [
+        "Pun",
+        "Alliteration",
+        "Oxymoron",
+        "Simile"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Choose the word/words which are opposite in meaning to the given word.\nRedress\n(A) set right\n(B) remedy\n(C) retribution\n(D) harm",
+      "options": [
+        "(A) and (D) only",
+        "(A) and (B) only",
+        "(A), (B) and (D) only",
+        "(C) and (D) only"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Choose the correct transformation of the given sentence in Indirect Speech:-\nThe teacher said to the boy, \"Why don't you bring your books?\"",
+      "options": [
+        "The teacher said to the boy that why don't you bring your books?",
+        "The teacher asked the boy why he didn't bring his books.",
+        "The teacher asked the boy, why didn't he bring your books?\"",
+        "The teacher asked the boy, why didn't he bring his books."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Fill in the blanks with the appropriate Phrasal Verb from the options given below:-\nA snake might be hidden in this garden. You are advised to --------------- the grass.",
+      "options": [
+        "keep out",
+        "keep under",
+        "keep off",
+        "keep up"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Fill in the blank with the appropriate word from the options given below:\nThe director is a perfectionist,_____, he is seldom satisfied with average performance",
+      "options": [
+        "hence",
+        "however",
+        "nevertheless",
+        "but"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Complete the sentence with the appropriate word from the given options:-\nHer command over English is --------------------------- .",
+      "options": [
+        "more excellent",
+        "most excellent",
+        "excellent",
+        "the most excellent"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Given below are four sentences.Choose the one which is grammatically correct:-",
+      "options": [
+        "I gave him a few coins I had.",
+        "I gave him few coins I had.",
+        "I gave him the few coins I had.",
+        "I gave him the fewer coins I had."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\n(A) following the guidelines of the Supreme Court,\n(B) I appeal to the people of Delhi,\n(C) as responsible citizens,\n(D) to burn only green crackers",
+      "options": [
+        "(B), (D), (C), (A)",
+        "(B), (C), (D), (A)",
+        "(A), (B), (C), (D)",
+        "(C), (D), (B), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Fill in the blanks given in List-I with the correct words given in List-II\nList-I | List-II\n(A) He has changed a lot _________ I last saw him. | (I) although\n(B) She arrived on time______ it was raining cats and dogs. | (II) unless\n(C) _______ there is an emergency don't disturb me. | (III) as\n(D) Do unto others_______ you would have them do unto you. | (IV) since",
+      "options": [
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (I), (B) - (IV), (C) - (II), (D) - (III)",
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Fill in the blanks with the correct pair of words arranged sequentiallly:\nI__________ now that his views on how to control pollution _____ worth listening to.",
+      "options": [
+        "am convinced, are",
+        "am convinced, is",
+        "was convinced, is",
+        "have been convinced, is"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\n(A) that true science fiction\n(B) is a creation of\n(C) I have often made the point\n(D) the last two centuries",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(C), (A), (B), (D)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Choose the word similar in meaning to the underlined word in the following sentence:\nVitality and zest for life were at a vanishing point, spirituality glowed but in fitful embers.",
+      "options": [
+        "zenith",
+        "enthusiasm",
+        "propensity",
+        "satisfaction"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Fill in the blank with the appropriate word from the options given below.-\nIt is really difficult to deal ___those people who do not want to listen to others .",
+      "options": [
+        "at",
+        "about",
+        "after",
+        "with"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Match the words given in List-I with the phrases given in List-II\nList-I (Words) | List-II (Phrases)\n(A) ERGONOMY | (I) The study of the human race\n(B) ETHNOLOGY | (II) The study of earthquakes\n(C) ARBORICULTURE | (III) The study of the effect of environment on workers\n(D) SEISMOLOGY | (IV) Cultivation of trees and vegetables",
+      "options": [
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Fill in the blank with the correct word from the options given below:-\nEven at the risk of losing his job, as a man of character, he -----------------will not compromise with his morals.",
+      "options": [
+        "steadfastly",
+        "surely",
+        "willingly",
+        "often"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Fill in the blanks with the appropriate Phrasal Verbs from the options given below:-\nThe negotiations between the neighbouring states will surely ------------------ over the contentious river water issue.",
+      "options": [
+        "break down",
+        "break in",
+        "break of",
+        "break with"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "Declining Number of Elephants\nAll is not well with India's elephants. A population estimation exercise by the Wildlife Institute of India has suggested a disturbing decline in their number: the 2025 count is 22,446, 17% lower than in 2017, when the count was 27,312. Incidentally, the Centre informed the Lok Sabha in 2024 that India's pachyderm population, as per a synchronised estimation, was 29,964. These surveys are not comparable because of methodological differences. Experts have also said that the DNA model may have under-estimated the elephant count. These counters are valid, but there is enough and more evidence to be concerned about the health of the Indian elephants.\nAt least three inferences in the SAIFE report ask for close reading. One, the once-contiguous elephant population in the Western Ghats is rapidly splintering due to changing land use, including expanding commercial plantations, invasive plants, farmland fencing, human encroachment and mushrooming developmental projects, all of which impact elephant survival and migration. Two, habitats in East Central India face fragmentation and deterioration from unmitigated mining and infrastructure projects, habitat degradation and human use. This has prompted long-ranging elephants to venture into human dwellings, escalating human-wildlife conflict.\nThree, the North East holds the second-largest elephant population in India but exploitation of natural resources since colonial times, driven by the productive nature of floodplains and geopolitics, has led to habitat loss and rising conflict with humans. The frequent reports of such conflicts and accidents on rail tracks from states such as Kerala, West Bengal and Assam confirm the anxieties recorded by the report. Project Elephant, established in 1992, needs a renewed push.",
+      "question": "The changing land use in the Western Ghats is responsible for the---------------- of the elephant population.",
+      "options": [
+        "augmentation",
+        "deterioration",
+        "sickness",
+        "migration"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "Declining Number of Elephants\nAll is not well with India's elephants. A population estimation exercise by the Wildlife Institute of India has suggested a disturbing decline in their number: the 2025 count is 22,446, 17% lower than in 2017, when the count was 27,312. Incidentally, the Centre informed the Lok Sabha in 2024 that India's pachyderm population, as per a synchronised estimation, was 29,964. These surveys are not comparable because of methodological differences. Experts have also said that the DNA model may have under-estimated the elephant count. These counters are valid, but there is enough and more evidence to be concerned about the health of the Indian elephants.\nAt least three inferences in the SAIFE report ask for close reading. One, the once-contiguous elephant population in the Western Ghats is rapidly splintering due to changing land use, including expanding commercial plantations, invasive plants, farmland fencing, human encroachment and mushrooming developmental projects, all of which impact elephant survival and migration. Two, habitats in East Central India face fragmentation and deterioration from unmitigated mining and infrastructure projects, habitat degradation and human use. This has prompted long-ranging elephants to venture into human dwellings, escalating human-wildlife conflict.\nThree, the North East holds the second-largest elephant population in India but exploitation of natural resources since colonial times, driven by the productive nature of floodplains and geopolitics, has led to habitat loss and rising conflict with humans. The frequent reports of such conflicts and accidents on rail tracks from states such as Kerala, West Bengal and Assam confirm the anxieties recorded by the report. Project Elephant, established in 1992, needs a renewed push.",
+      "question": "In the word PACHYDERM, derm means--",
+      "options": [
+        "trunk",
+        "tusk",
+        "tail",
+        "skin"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "Declining Number of Elephants\nAll is not well with India's elephants. A population estimation exercise by the Wildlife Institute of India has suggested a disturbing decline in their number: the 2025 count is 22,446, 17% lower than in 2017, when the count was 27,312. Incidentally, the Centre informed the Lok Sabha in 2024 that India's pachyderm population, as per a synchronised estimation, was 29,964. These surveys are not comparable because of methodological differences. Experts have also said that the DNA model may have under-estimated the elephant count. These counters are valid, but there is enough and more evidence to be concerned about the health of the Indian elephants.\nAt least three inferences in the SAIFE report ask for close reading. One, the once-contiguous elephant population in the Western Ghats is rapidly splintering due to changing land use, including expanding commercial plantations, invasive plants, farmland fencing, human encroachment and mushrooming developmental projects, all of which impact elephant survival and migration. Two, habitats in East Central India face fragmentation and deterioration from unmitigated mining and infrastructure projects, habitat degradation and human use. This has prompted long-ranging elephants to venture into human dwellings, escalating human-wildlife conflict.\nThree, the North East holds the second-largest elephant population in India but exploitation of natural resources since colonial times, driven by the productive nature of floodplains and geopolitics, has led to habitat loss and rising conflict with humans. The frequent reports of such conflicts and accidents on rail tracks from states such as Kerala, West Bengal and Assam confirm the anxieties recorded by the report. Project Elephant, established in 1992, needs a renewed push.",
+      "question": "'Project Elephant' needs a renewed push because:",
+      "options": [
+        "wildlife surveys are not conclusive.",
+        "farmland fencing has proved to be a boon.",
+        "human-wildlife conflict is on the rise.",
+        "the North East has the second largest elephant population."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "Declining Number of Elephants\nAll is not well with India's elephants. A population estimation exercise by the Wildlife Institute of India has suggested a disturbing decline in their number: the 2025 count is 22,446, 17% lower than in 2017, when the count was 27,312. Incidentally, the Centre informed the Lok Sabha in 2024 that India's pachyderm population, as per a synchronised estimation, was 29,964. These surveys are not comparable because of methodological differences. Experts have also said that the DNA model may have under-estimated the elephant count. These counters are valid, but there is enough and more evidence to be concerned about the health of the Indian elephants.\nAt least three inferences in the SAIFE report ask for close reading. One, the once-contiguous elephant population in the Western Ghats is rapidly splintering due to changing land use, including expanding commercial plantations, invasive plants, farmland fencing, human encroachment and mushrooming developmental projects, all of which impact elephant survival and migration. Two, habitats in East Central India face fragmentation and deterioration from unmitigated mining and infrastructure projects, habitat degradation and human use. This has prompted long-ranging elephants to venture into human dwellings, escalating human-wildlife conflict.\nThree, the North East holds the second-largest elephant population in India but exploitation of natural resources since colonial times, driven by the productive nature of floodplains and geopolitics, has led to habitat loss and rising conflict with humans. The frequent reports of such conflicts and accidents on rail tracks from states such as Kerala, West Bengal and Assam confirm the anxieties recorded by the report. Project Elephant, established in 1992, needs a renewed push.",
+      "question": "Pachyderm population refers to the population of ___.",
+      "options": [
+        "Wildlife",
+        "White Elephants",
+        "Humans",
+        "Elephants"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "Declining Number of Elephants\nAll is not well with India's elephants. A population estimation exercise by the Wildlife Institute of India has suggested a disturbing decline in their number: the 2025 count is 22,446, 17% lower than in 2017, when the count was 27,312. Incidentally, the Centre informed the Lok Sabha in 2024 that India's pachyderm population, as per a synchronised estimation, was 29,964. These surveys are not comparable because of methodological differences. Experts have also said that the DNA model may have under-estimated the elephant count. These counters are valid, but there is enough and more evidence to be concerned about the health of the Indian elephants.\nAt least three inferences in the SAIFE report ask for close reading. One, the once-contiguous elephant population in the Western Ghats is rapidly splintering due to changing land use, including expanding commercial plantations, invasive plants, farmland fencing, human encroachment and mushrooming developmental projects, all of which impact elephant survival and migration. Two, habitats in East Central India face fragmentation and deterioration from unmitigated mining and infrastructure projects, habitat degradation and human use. This has prompted long-ranging elephants to venture into human dwellings, escalating human-wildlife conflict.\nThree, the North East holds the second-largest elephant population in India but exploitation of natural resources since colonial times, driven by the productive nature of floodplains and geopolitics, has led to habitat loss and rising conflict with humans. The frequent reports of such conflicts and accidents on rail tracks from states such as Kerala, West Bengal and Assam confirm the anxieties recorded by the report. Project Elephant, established in 1992, needs a renewed push.",
+      "question": "_________ have compelled the elephant population to invade human dwellings.",
+      "options": [
+        "Infrastructure projects",
+        "Habitats in Central India",
+        "Contiguous elephant population",
+        "Health of the elephants"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "When Tao Ying rides on the bus alone, quite often she does not bother to buy a ticket.\nWhy should she? Without her, the bus would still be stopping at every stop, a driver and a conductor would still have to be employed, and the same amount of petrol used.\nClearly Tao Ying has to be astute. When the bus conductor looked like the responsible type, she would buy a ticket as soon as she got on board. But if he appeared to be casual and careless, she would not dream of paying, considering it a small punishment for him and a little saving for herself.\nTao Ying works as a cook in the canteen of a factory. She spends all day next to an open fire, baking screw-shaped wheat cakes with sesame butter.\nToday she is with her son Xiao Ye. She follows him onto the bus. As the doors shut her jacket is caught, ballooning up like a tent behind her. She twists this way and that, finally wrenching herself free.\n'Mama, tickets!' Xiao Ye says. Children are often more conscious of rituals than adults. Without a ticket in his hand, the ride doesn't count as a proper ride.\nOn the peeling paint of the door somebody has painted the shape of a pale finger. It points at a number: 1.10 m.\nXiao Ye pushed through. His hair looks as fluffy as a bundle of straw-dry and without lustre. As a rule, Tao Ying is very careful with her purse, but she has never skimped on her child's diet. Nonetheless, the goodness in his food refuses to advance beyond his hairline. As a result, Xiao Ye is healthy and clever, but his hair is a mess.",
+      "question": "Tao Ying's son's concern about the ticket shows that children, compared to adults, are :",
+      "options": [
+        "lackadaisical",
+        "reckless",
+        "conscientious",
+        "dexterous"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "When Tao Ying rides on the bus alone, quite often she does not bother to buy a ticket.\nWhy should she? Without her, the bus would still be stopping at every stop, a driver and a conductor would still have to be employed, and the same amount of petrol used.\nClearly Tao Ying has to be astute. When the bus conductor looked like the responsible type, she would buy a ticket as soon as she got on board. But if he appeared to be casual and careless, she would not dream of paying, considering it a small punishment for him and a little saving for herself.\nTao Ying works as a cook in the canteen of a factory. She spends all day next to an open fire, baking screw-shaped wheat cakes with sesame butter.\nToday she is with her son Xiao Ye. She follows him onto the bus. As the doors shut her jacket is caught, ballooning up like a tent behind her. She twists this way and that, finally wrenching herself free.\n'Mama, tickets!' Xiao Ye says. Children are often more conscious of rituals than adults. Without a ticket in his hand, the ride doesn't count as a proper ride.\nOn the peeling paint of the door somebody has painted the shape of a pale finger. It points at a number: 1.10 m.\nXiao Ye pushed through. His hair looks as fluffy as a bundle of straw-dry and without lustre. As a rule, Tao Ying is very careful with her purse, but she has never skimped on her child's diet. Nonetheless, the goodness in his food refuses to advance beyond his hairline. As a result, Xiao Ye is healthy and clever, but his hair is a mess.",
+      "question": "Which of the following does not hold true for the protagonist of the story?",
+      "options": [
+        "She is a law abiding citizen.",
+        "She is astute.",
+        "Plentitude is her second name.",
+        "She works in highly conducive environment."
+      ],
+      "answer": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "When Tao Ying rides on the bus alone, quite often she does not bother to buy a ticket.\nWhy should she? Without her, the bus would still be stopping at every stop, a driver and a conductor would still have to be employed, and the same amount of petrol used.\nClearly Tao Ying has to be astute. When the bus conductor looked like the responsible type, she would buy a ticket as soon as she got on board. But if he appeared to be casual and careless, she would not dream of paying, considering it a small punishment for him and a little saving for herself.\nTao Ying works as a cook in the canteen of a factory. She spends all day next to an open fire, baking screw-shaped wheat cakes with sesame butter.\nToday she is with her son Xiao Ye. She follows him onto the bus. As the doors shut her jacket is caught, ballooning up like a tent behind her. She twists this way and that, finally wrenching herself free.\n'Mama, tickets!' Xiao Ye says. Children are often more conscious of rituals than adults. Without a ticket in his hand, the ride doesn't count as a proper ride.\nOn the peeling paint of the door somebody has painted the shape of a pale finger. It points at a number: 1.10 m.\nXiao Ye pushed through. His hair looks as fluffy as a bundle of straw-dry and without lustre. As a rule, Tao Ying is very careful with her purse, but she has never skimped on her child's diet. Nonetheless, the goodness in his food refuses to advance beyond his hairline. As a result, Xiao Ye is healthy and clever, but his hair is a mess.",
+      "question": "'She has never skimped on her child's diet' clearly states that:",
+      "options": [
+        "She is a strict mother.",
+        "She wants to save on eatables.",
+        "She is careful about her child's nutritive requirements.",
+        "She takes her maternal duties for granted."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "When Tao Ying rides on the bus alone, quite often she does not bother to buy a ticket.\nWhy should she? Without her, the bus would still be stopping at every stop, a driver and a conductor would still have to be employed, and the same amount of petrol used.\nClearly Tao Ying has to be astute. When the bus conductor looked like the responsible type, she would buy a ticket as soon as she got on board. But if he appeared to be casual and careless, she would not dream of paying, considering it a small punishment for him and a little saving for herself.\nTao Ying works as a cook in the canteen of a factory. She spends all day next to an open fire, baking screw-shaped wheat cakes with sesame butter.\nToday she is with her son Xiao Ye. She follows him onto the bus. As the doors shut her jacket is caught, ballooning up like a tent behind her. She twists this way and that, finally wrenching herself free.\n'Mama, tickets!' Xiao Ye says. Children are often more conscious of rituals than adults. Without a ticket in his hand, the ride doesn't count as a proper ride.\nOn the peeling paint of the door somebody has painted the shape of a pale finger. It points at a number: 1.10 m.\nXiao Ye pushed through. His hair looks as fluffy as a bundle of straw-dry and without lustre. As a rule, Tao Ying is very careful with her purse, but she has never skimped on her child's diet. Nonetheless, the goodness in his food refuses to advance beyond his hairline. As a result, Xiao Ye is healthy and clever, but his hair is a mess.",
+      "question": "Tao Ying is 'very careful with her purse'. This means that :",
+      "options": [
+        "She is paranoid about being robbed.",
+        "She is particular about carrying the most fashionable purse.",
+        "Her purse is an unwanted burden.",
+        "She is frugal by nature."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "When Tao Ying rides on the bus alone, quite often she does not bother to buy a ticket.\nWhy should she? Without her, the bus would still be stopping at every stop, a driver and a conductor would still have to be employed, and the same amount of petrol used.\nClearly Tao Ying has to be astute. When the bus conductor looked like the responsible type, she would buy a ticket as soon as she got on board. But if he appeared to be casual and careless, she would not dream of paying, considering it a small punishment for him and a little saving for herself.\nTao Ying works as a cook in the canteen of a factory. She spends all day next to an open fire, baking screw-shaped wheat cakes with sesame butter.\nToday she is with her son Xiao Ye. She follows him onto the bus. As the doors shut her jacket is caught, ballooning up like a tent behind her. She twists this way and that, finally wrenching herself free.\n'Mama, tickets!' Xiao Ye says. Children are often more conscious of rituals than adults. Without a ticket in his hand, the ride doesn't count as a proper ride.\nOn the peeling paint of the door somebody has painted the shape of a pale finger. It points at a number: 1.10 m.\nXiao Ye pushed through. His hair looks as fluffy as a bundle of straw-dry and without lustre. As a rule, Tao Ying is very careful with her purse, but she has never skimped on her child's diet. Nonetheless, the goodness in his food refuses to advance beyond his hairline. As a result, Xiao Ye is healthy and clever, but his hair is a mess.",
+      "question": "The poetic device used in the line 'his hair looks as fluffy as a bundle of straw' is:",
+      "options": [
+        "metaphor",
+        "irony",
+        "personification",
+        "simile"
+      ],
+      "answer": [
+        4
+      ]
+    }
+  ]
+}

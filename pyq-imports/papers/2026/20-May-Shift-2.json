@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "20 May Shift 2",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Choose the appropriate option that conveys the correct meaning of the following idiom:\nEvery nook and cranny",
+      "options": [
+        "Every nose and cheek",
+        "Everyone is equal",
+        "Everyone has equal rights",
+        "Every part or aspect of something"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Choose the words given in List-I to fill in the blanks given in List-II.\nLIST-I | LIST-II\nA. behind | I. If our parents were strict they did it __ our good.\nB. with | II. Is it possible to reschedule the interview __ an early date?\nC. for | III. He had practised so much that he won __ ease.\nD. at | IV. The fear that he was running __ time pushed him to finish the project.",
+      "options": [
+        "A - I, B - II, C - IV, D - III",
+        "A - II, B - III, C - I, D - IV",
+        "A - IV, B - III, C - I, D - II",
+        "A - III, B - IV, C - I, D - II"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Match the words given in List-I with their antonyms given in List-II\nLIST-I Words | LIST-II Antonyms\nA. Curvature | I. Concealment\nB. Durability | II. Straightness\nC. Indication | III. Receptivity\nD. Obstinacy | IV. Transience",
+      "options": [
+        "A - I, B - II, C - III, D - IV",
+        "A - II, B - I, C - III, D - IV",
+        "A - II, B - IV, C - I, D - III",
+        "A - III, B - II, C - I, D - IV"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Choose the correct synonym for the underlined word in the following sentence:\nAfter years of working in obscurity, he at last found recognition.",
+      "options": [
+        "ambiguity",
+        "light",
+        "certainty",
+        "transparency"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Choose the correct option to fill in the blank in the given sentence:\nThe issue of economic reforms______ party lines.",
+      "options": [
+        "cut across",
+        "cut back",
+        "cut out",
+        "cut up"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Choose the sentences which are examples of the figure of speech--Simile:\nA. Life is as tedious as a twice-told tale.\nB. O my Love's like a red, red rose\nC. The righteous shall flourish as the palm tree\nD. Revenge is wild juice which destroys people.",
+      "options": [
+        "A, B and C only",
+        "A, B and D only",
+        "A, C, and D only",
+        "B, C and D only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Choose expressions given in List-I to complete the sentences given in List-II.\nLIST-I | LIST-II\nA. Although--yet | I. __ the leader __ the deputy has condoned the new policy affecting the workers.\nB. As--- so | II. The principal is __ an able leader __ a fine sportsman.\nC. Neither---nor | III. __ he had no surplus capital to invest __ he jumped into the stock market risking all his savings.\nD. Not only---but also | IV. __ it was raining incessantly __ we had to cancel the picnic.",
+      "options": [
+        "A - I, B - II, C - III, D - IV",
+        "A - II, B - IV, C - I, D - III",
+        "A - I, B - II, C - IV, D - III",
+        "A - III, B - IV, C - I, D - II"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Choose the correct synonym for the underlined word from the options given:\nIncongruity",
+      "options": [
+        "Coalescence",
+        "Coincidence",
+        "Oneness",
+        "Inapt"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Choose the antonym of the given word from the options given:\nAffable",
+      "options": [
+        "Churlish",
+        "Friendly",
+        "Gracious",
+        "Approachable"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Choose the correct option to fill in the blank in the given sentence:\nChildren are more____than adults; it is reflected in their quickness in learning a new language.",
+      "options": [
+        "vulnerable",
+        "adaptable",
+        "susceptible",
+        "resourceful"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Choose the correct option to fill in the blank in the given sentence:\nStatistics is an______tool for researchers that enables them to make inference of generalisations about population.",
+      "options": [
+        "imperceptible",
+        "indistinct",
+        "indispensable",
+        "inconsequential"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Choose the correct option to fill in the blanks in the given sentence:\nThe office needs to know your address and phone number. Could you ____ them ____ on this form please?",
+      "options": [
+        "fill, to",
+        "fill, in",
+        "fill, up",
+        "fill, for"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Match the words given in List-I with their expanded form given in List-II\nLIST-I Word | LIST-II Expanded form\nA. Allegory | I. a short story about a real person or event\nB. Parable | II. a short story with a moral\nC. Narrative | III. description of events given in a story\nD. Anecdote | IV. a story that expresses ideas through symbols",
+      "options": [
+        "A - I, B - II, C - III, D - IV",
+        "A - IV, B - II, C - III, D - I",
+        "A - I, B - II, C - IV, D - III",
+        "A - III, B - IV, C - I, D - II"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Choose the correct pair of words from the options to fill in the blank in the given sentence:\nRekha's ___responses were responsible for her failure at the interview for the most____job on the campus.",
+      "options": [
+        "tedious, demanding",
+        "obtuse, coveted",
+        "dampening, tedious",
+        "thoughtful, boring"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Choose the most appropriate option to fill in the blank in the given sentence:\nDon't loiter ____ the street.",
+      "options": [
+        "around",
+        "after",
+        "over",
+        "off"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Choose the correct option to fill in the blank in the given sentence:\nSo long as the rain _______, I stayed at home.",
+      "options": [
+        "continues",
+        "will continue",
+        "continue",
+        "continued"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Choose the grammatically correct sentence from the given options:",
+      "options": [
+        "The book is containing good aptitude based questions.",
+        "The book was containing good aptitude based questions.",
+        "The book will be containing good aptitude based questions.",
+        "The book contains good aptitude based questions."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Match the words given in List-I with their meanings given in List-II\nLIST-I Words | LIST-II Meanings\nA. Loath | I. Tactful\nB. Loathe | II. Detest\nC. Discreet | III. Separate\nD. Discrete | IV. Unwilling",
+      "options": [
+        "A - I, B - II, C - IV, D - III",
+        "A - II, B - III, C - IV, D - I",
+        "A - II, B - IV, C - I, D - III",
+        "A - IV, B - II, C - I, D - III"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Choose the expressions which are examples of the figure of speech--Antithesis:\nA. To err is human, to forgive divine.\nB. He had his jest, and they had his estate.\nC. As spice flavours food, so variety makes life more pleasant.\nD. Give every man thy ear, but few thy voice.",
+      "options": [
+        "A, B and D only",
+        "B, C and D only",
+        "A, C and D only",
+        "A, B and C only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Rearrange the following parts of a sentence to make a meaningful sentence:\nA. the local language and see how your\nB. travel to a foreign country, even to\nC. hands and expressions do the talking\nD. a region of India where you don't know",
+      "options": [
+        "B, D, A, C",
+        "A, B, C, D",
+        "B, A, D, C",
+        "C, B, D, A"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Rearrange the following parts of a sentence to make a meaningful sentence:\nA. endurance requiring participants to develop skills and\nB. adventure sports provide an adrenaline rush and\nC. confidence while ensuring safety through guidelines\nD. excitement as they challenge both mental and physical",
+      "options": [
+        "D, B, A, C",
+        "A, B, C, D",
+        "B, D, A, C",
+        "C, B, D, A"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Rearrange the following parts of a sentence to make a meaningful sentence:\nA. the racial conflict and could run\nB. a new modern country in a modern way\nC. the people so they could heal\nD. But Nelson Mandela shifted the beliefs of",
+      "options": [
+        "D, B, C, A",
+        "A, C, B, D",
+        "C, B, A, D",
+        "D, C, A, B"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Rearrange the following parts of a sentence to make a meaningful sentence:\nA. the companies are often asked\nB. for their opinions during\nC. employees who are leaving\nD. the formal or informal interviews",
+      "options": [
+        "C, A, B, D",
+        "C, B, D, A",
+        "B, D, C, A",
+        "C, D, B, A"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Choose the correctly spelled option to fill in the blank in the given sentence:\nTo meditate between two factions in a dispute is to________.",
+      "options": [
+        "Intarcede",
+        "Intercede",
+        "Interceed",
+        "Intercade"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Rearrange the following parts of a sentence to make a meaningful sentence:\nA. keeping in view the prevailing weather conditions\nB. farmers to smoke their fields during\nC. the night to protect vegetables from cold\nD. agricultural experts have advised the",
+      "options": [
+        "A, B, D, C",
+        "A, D, B, C",
+        "B, A, D, C",
+        "D, B, A, C"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Choose the correct option to fill in the blank in the given sentence:\nSuch an act would not be kind _______ it were just.",
+      "options": [
+        "but also",
+        "or",
+        "even if",
+        "both and"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Match the words given in List I with their correct synonyms given in List II\nLIST-I Words | LIST-II Synonyms\nA. Proscription | I. Prohibition\nB. Subjection | II. Assortment\nC. Miscellany | III. Salary\nD. Emolument | IV. Subjugation",
+      "options": [
+        "A - I, B - II, C - III, D - IV",
+        "A - I, B - III, C - II, D - IV",
+        "A - I, B - IV, C - II, D - III",
+        "A - III, B - IV, C - I, D - II"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Choose the correct option to fill in the blank in the given sentence:\nThe miser gazed_________at the pile of gold coins in front of him.",
+      "options": [
+        "nonchalantly",
+        "altruistically",
+        "avidly",
+        "casually"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Choose the correctly spelled option to fill in the blank in the given sentence:\nVirat Kohli is known for his ______ cricketing career",
+      "options": [
+        "marveluos",
+        "mervallous",
+        "marvellous",
+        "mervelous"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Choose the appropriate option that conveys the correct meaning of the underlined expression:\nHis avarice for making quick money proved to be his achilles' heel while playing in the stock market.",
+      "options": [
+        "a person's strong point",
+        "a person's humbleness",
+        "a person's vulnerable spot",
+        "a person's choice of fashion"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Choose the correct option to fill in the blank in the given sentence:\nEvery product is ______tested before being sold in the retail market.",
+      "options": [
+        "exhaustively",
+        "desultorily",
+        "indeterminately",
+        "haphazardly"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Choose the correct option to fill in the blank in the given sentence:\nEconomist Deena Khatkhate, who________at the age of 92 on September 15 in Bethesda Maryland, in the US, was an unusual man.",
+      "options": [
+        "will pass away",
+        "passed away",
+        "shall passed away",
+        "has passed away"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Choose the correct option to fill in the blank in the given sentence:\nIf you are going to Punjab you better ____ your Punjabi.",
+      "options": [
+        "brush aside",
+        "brush off",
+        "brush up on",
+        "brush down"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Choose the appropriate word from the options given that can substitute the following phrase:\nOne who is not sure about God's existence-",
+      "options": [
+        "Altruist",
+        "Ascetic",
+        "Agnostic",
+        "Philanthropist"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Choose the sentences with a passive voice construction from the given options:\nA. By whom was French taught to you?\nB. Admittance was refused to him by the guard.\nC. He was refused admittance by the guard.\nD. Who taught you French?",
+      "options": [
+        "A, B and D only",
+        "A, B and C only",
+        "B, C and D only",
+        "A, C and D only"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Choose the correct option to complete the following sentence:\nThe______ field is known for the study of caves.",
+      "options": [
+        "Zoology",
+        "Philology",
+        "Ethology",
+        "Spelelogy"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Choose the appropriate option that conveys the correct meaning of the given idiom:\nFools rush in where angels fear to tread",
+      "options": [
+        "Foolish people pray to God to give them strength to tackle any difficult situation of their life.",
+        "Wise people can tackle any difficult situation in their life.",
+        "Wise people will have no hesitation in tackling a situation where angels travel.",
+        "People without good sense will have no hesitation in tackling a situation that even the wisest would avoid."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Choose the correct pair of words from the options given to fill in the blank in the given sentence:\nOnce his ....., now Raj is the arch enemy of his friend and keeps passing trite_________.",
+      "options": [
+        "confident, complements",
+        "confidant, compliments",
+        "confidentiality, compliments",
+        "confidence, complements"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Choose the correct antonym for the underlined word from the options given:\nCharlie was fond of living in the world of illusions.",
+      "options": [
+        "delusion",
+        "hallucination",
+        "apparition",
+        "reality"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Choose the correct indirect construction of the following question:\nHe said to him, \"Is your name not Rama?\"",
+      "options": [
+        "He inquired whether his name is not Rama.",
+        "He asked me whether my name was not Rama.",
+        "He asked me if his name is not Rama.",
+        "He inquired whether his name was not Rama."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "This Venice, which was a haughty, invincible, magnificent Republic for nearly fourteen hundred years; whose armies compelled the world's applause whenever and wherever they battled; whose navies well-nigh held dominion of the seas, and whose merchant fleets whitened the remotest oceans with their sails and loaded these piers with the products of every clime, is fallen a prey to poverty, neglect and melancholy decay. Six hundred years ago, Venice was the Autocrat of Commerce; her mart was the great commercial centre, the distributing-house from whence the enormous trade of the Orient was spread abroad over the Western world. Today, her piers are deserted, her warehouses are empty, her merchant fleets are vanished, her armies and her navies are but memories. Her glory is departed, and with her crumbling grandeur of wharves and palaces about her, she sits among her stagnant lagoons, forlorn and beggared, forgotten by the world. She that in her palmy days commanded the commerce of the hemisphere and made the weal or woe of nations with the beck of her discussant finger, has become the humblest among the peoples of the earth,--a peddler of glass beads for women, and trifling toys and trinkets for school-girls and children.\nThe venerable Mother of the Republics is scarce a fit subject for flippant speech or the idle gossiping of tourists. It seems a sort of sacrilege to disturb the glamour of old romance that pictures her to us softly from afar off as through a tinted mist, and curtains her ruin and her desolation from our view. One ought, indeed, to turn away from her rags, her poverty and her humiliation, and think of her only as she was when she sunk the fleets of Charlemagne; when she humbled Frederick Barbarossa or waved her victorious banners above the battlements of Constantinople.",
+      "question": "The author does not attempt to describe Venice -",
+      "options": [
+        "of six hundred years ago",
+        "of present",
+        "of fourteen hundred years ago",
+        "of two hundred years ago"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "This Venice, which was a haughty, invincible, magnificent Republic for nearly fourteen hundred years; whose armies compelled the world's applause whenever and wherever they battled; whose navies well-nigh held dominion of the seas, and whose merchant fleets whitened the remotest oceans with their sails and loaded these piers with the products of every clime, is fallen a prey to poverty, neglect and melancholy decay. Six hundred years ago, Venice was the Autocrat of Commerce; her mart was the great commercial centre, the distributing-house from whence the enormous trade of the Orient was spread abroad over the Western world. Today, her piers are deserted, her warehouses are empty, her merchant fleets are vanished, her armies and her navies are but memories. Her glory is departed, and with her crumbling grandeur of wharves and palaces about her, she sits among her stagnant lagoons, forlorn and beggared, forgotten by the world. She that in her palmy days commanded the commerce of the hemisphere and made the weal or woe of nations with the beck of her discussant finger, has become the humblest among the peoples of the earth,--a peddler of glass beads for women, and trifling toys and trinkets for school-girls and children.\nThe venerable Mother of the Republics is scarce a fit subject for flippant speech or the idle gossiping of tourists. It seems a sort of sacrilege to disturb the glamour of old romance that pictures her to us softly from afar off as through a tinted mist, and curtains her ruin and her desolation from our view. One ought, indeed, to turn away from her rags, her poverty and her humiliation, and think of her only as she was when she sunk the fleets of Charlemagne; when she humbled Frederick Barbarossa or waved her victorious banners above the battlements of Constantinople.",
+      "question": "The author suggests that Venice should ideally be remembered as-",
+      "options": [
+        "it is today, poor and humble.",
+        "it was in its glorious past.",
+        "a quiet city with empty piers.",
+        "a simple centre for children's toys."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "This Venice, which was a haughty, invincible, magnificent Republic for nearly fourteen hundred years; whose armies compelled the world's applause whenever and wherever they battled; whose navies well-nigh held dominion of the seas, and whose merchant fleets whitened the remotest oceans with their sails and loaded these piers with the products of every clime, is fallen a prey to poverty, neglect and melancholy decay. Six hundred years ago, Venice was the Autocrat of Commerce; her mart was the great commercial centre, the distributing-house from whence the enormous trade of the Orient was spread abroad over the Western world. Today, her piers are deserted, her warehouses are empty, her merchant fleets are vanished, her armies and her navies are but memories. Her glory is departed, and with her crumbling grandeur of wharves and palaces about her, she sits among her stagnant lagoons, forlorn and beggared, forgotten by the world. She that in her palmy days commanded the commerce of the hemisphere and made the weal or woe of nations with the beck of her discussant finger, has become the humblest among the peoples of the earth,--a peddler of glass beads for women, and trifling toys and trinkets for school-girls and children.\nThe venerable Mother of the Republics is scarce a fit subject for flippant speech or the idle gossiping of tourists. It seems a sort of sacrilege to disturb the glamour of old romance that pictures her to us softly from afar off as through a tinted mist, and curtains her ruin and her desolation from our view. One ought, indeed, to turn away from her rags, her poverty and her humiliation, and think of her only as she was when she sunk the fleets of Charlemagne; when she humbled Frederick Barbarossa or waved her victorious banners above the battlements of Constantinople.",
+      "question": "How does the author describe Venice in the past?",
+      "options": [
+        "A small, humble city",
+        "A city with vast commercial influence",
+        "A city known only for tourism",
+        "A poor and neglected town"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "This Venice, which was a haughty, invincible, magnificent Republic for nearly fourteen hundred years; whose armies compelled the world's applause whenever and wherever they battled; whose navies well-nigh held dominion of the seas, and whose merchant fleets whitened the remotest oceans with their sails and loaded these piers with the products of every clime, is fallen a prey to poverty, neglect and melancholy decay. Six hundred years ago, Venice was the Autocrat of Commerce; her mart was the great commercial centre, the distributing-house from whence the enormous trade of the Orient was spread abroad over the Western world. Today, her piers are deserted, her warehouses are empty, her merchant fleets are vanished, her armies and her navies are but memories. Her glory is departed, and with her crumbling grandeur of wharves and palaces about her, she sits among her stagnant lagoons, forlorn and beggared, forgotten by the world. She that in her palmy days commanded the commerce of the hemisphere and made the weal or woe of nations with the beck of her discussant finger, has become the humblest among the peoples of the earth,--a peddler of glass beads for women, and trifling toys and trinkets for school-girls and children.\nThe venerable Mother of the Republics is scarce a fit subject for flippant speech or the idle gossiping of tourists. It seems a sort of sacrilege to disturb the glamour of old romance that pictures her to us softly from afar off as through a tinted mist, and curtains her ruin and her desolation from our view. One ought, indeed, to turn away from her rags, her poverty and her humiliation, and think of her only as she was when she sunk the fleets of Charlemagne; when she humbled Frederick Barbarossa or waved her victorious banners above the battlements of Constantinople.",
+      "question": "Venice's past powers can be assessed by its-",
+      "options": [
+        "influence over the world through trade and defence domination",
+        "production of glass beads and toys",
+        "peaceful life among the lagoons",
+        "role as a tourist destination"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "This Venice, which was a haughty, invincible, magnificent Republic for nearly fourteen hundred years; whose armies compelled the world's applause whenever and wherever they battled; whose navies well-nigh held dominion of the seas, and whose merchant fleets whitened the remotest oceans with their sails and loaded these piers with the products of every clime, is fallen a prey to poverty, neglect and melancholy decay. Six hundred years ago, Venice was the Autocrat of Commerce; her mart was the great commercial centre, the distributing-house from whence the enormous trade of the Orient was spread abroad over the Western world. Today, her piers are deserted, her warehouses are empty, her merchant fleets are vanished, her armies and her navies are but memories. Her glory is departed, and with her crumbling grandeur of wharves and palaces about her, she sits among her stagnant lagoons, forlorn and beggared, forgotten by the world. She that in her palmy days commanded the commerce of the hemisphere and made the weal or woe of nations with the beck of her discussant finger, has become the humblest among the peoples of the earth,--a peddler of glass beads for women, and trifling toys and trinkets for school-girls and children.\nThe venerable Mother of the Republics is scarce a fit subject for flippant speech or the idle gossiping of tourists. It seems a sort of sacrilege to disturb the glamour of old romance that pictures her to us softly from afar off as through a tinted mist, and curtains her ruin and her desolation from our view. One ought, indeed, to turn away from her rags, her poverty and her humiliation, and think of her only as she was when she sunk the fleets of Charlemagne; when she humbled Frederick Barbarossa or waved her victorious banners above the battlements of Constantinople.",
+      "question": "According to the passage Venice in the present-",
+      "options": [
+        "has maintained its past glory.",
+        "is a poor, neglected and decayed city.",
+        "has become a major military power.",
+        "is the centre of global trade."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "Emma could not feel a doubt of having given Harriet's fancy a proper direction and raised the gratitude of her young vanity to a very good purpose, for she found her decidedly more sensible than before of Mr. Elton's being a remarkably handsome man, with the most agreeable manners; and as she had no hesitation in following up the assurance of his admiration, by agreeable hints, she was soon pretty confident of creating as much liking on Harriet's side, as there could be any occasion for. She was quite convinced of Mr. Elton's being in the fairest way of falling in love, if not in love already. She had no scruple with regard to him. He talked of Harriet, and praised her so warmly, that she could not suppose anything wanting which a little time would not add. His perception of the striking improvement of Harriet's manner, since her introduction at Hartfield, was not one of the least agreeable proofs of his growing attachment.\n'You have given Miss Smith all that she required,' said he; 'you have made her graceful and easy. She was a beautiful creature when she came to you, but, in my opinion, the attractions you have added are infinitely superior to what she received from nature.'\n'I am glad you think I have been useful to her; but Harriet only wanted to draw out, and receiving a few, very few hints. She had all the natural grace of sweetness of temper and artlessness in herself. I have done very little.'\n'If it were admissible to contradict a lady,' said the gallant Mr. Elton -- 'I have perhaps given her a little more decision of character, have taught her to think on points which had not fallen in her way before.'",
+      "question": "How does Mr. Elton describe Harriet's improvement?",
+      "options": [
+        "Emma had made Harriet more graceful and easy.",
+        "Harriet had lost her natural charm.",
+        "Harriet is beautiful only because of Emma.",
+        "Emma had done nothing for Harriet."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "Emma could not feel a doubt of having given Harriet's fancy a proper direction and raised the gratitude of her young vanity to a very good purpose, for she found her decidedly more sensible than before of Mr. Elton's being a remarkably handsome man, with the most agreeable manners; and as she had no hesitation in following up the assurance of his admiration, by agreeable hints, she was soon pretty confident of creating as much liking on Harriet's side, as there could be any occasion for. She was quite convinced of Mr. Elton's being in the fairest way of falling in love, if not in love already. She had no scruple with regard to him. He talked of Harriet, and praised her so warmly, that she could not suppose anything wanting which a little time would not add. His perception of the striking improvement of Harriet's manner, since her introduction at Hartfield, was not one of the least agreeable proofs of his growing attachment.\n'You have given Miss Smith all that she required,' said he; 'you have made her graceful and easy. She was a beautiful creature when she came to you, but, in my opinion, the attractions you have added are infinitely superior to what she received from nature.'\n'I am glad you think I have been useful to her; but Harriet only wanted to draw out, and receiving a few, very few hints. She had all the natural grace of sweetness of temper and artlessness in herself. I have done very little.'\n'If it were admissible to contradict a lady,' said the gallant Mr. Elton -- 'I have perhaps given her a little more decision of character, have taught her to think on points which had not fallen in her way before.'",
+      "question": "What was Emma's response to Mr. Elton's praise?",
+      "options": [
+        "She disagrees and says that Harriet has no grace.",
+        "She modestly claims Harriet only needed a few hints.",
+        "She takes full credit for Harriet's improvement.",
+        "She ignores his remarks."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "Emma could not feel a doubt of having given Harriet's fancy a proper direction and raised the gratitude of her young vanity to a very good purpose, for she found her decidedly more sensible than before of Mr. Elton's being a remarkably handsome man, with the most agreeable manners; and as she had no hesitation in following up the assurance of his admiration, by agreeable hints, she was soon pretty confident of creating as much liking on Harriet's side, as there could be any occasion for. She was quite convinced of Mr. Elton's being in the fairest way of falling in love, if not in love already. She had no scruple with regard to him. He talked of Harriet, and praised her so warmly, that she could not suppose anything wanting which a little time would not add. His perception of the striking improvement of Harriet's manner, since her introduction at Hartfield, was not one of the least agreeable proofs of his growing attachment.\n'You have given Miss Smith all that she required,' said he; 'you have made her graceful and easy. She was a beautiful creature when she came to you, but, in my opinion, the attractions you have added are infinitely superior to what she received from nature.'\n'I am glad you think I have been useful to her; but Harriet only wanted to draw out, and receiving a few, very few hints. She had all the natural grace of sweetness of temper and artlessness in herself. I have done very little.'\n'If it were admissible to contradict a lady,' said the gallant Mr. Elton -- 'I have perhaps given her a little more decision of character, have taught her to think on points which had not fallen in her way before.'",
+      "question": "According to Mr. Elton, what additional qualities has Harriet gained?",
+      "options": [
+        "Greater wealth",
+        "Decisive character",
+        "Popularity among friends",
+        "Knowledge of social etiquette"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "Emma could not feel a doubt of having given Harriet's fancy a proper direction and raised the gratitude of her young vanity to a very good purpose, for she found her decidedly more sensible than before of Mr. Elton's being a remarkably handsome man, with the most agreeable manners; and as she had no hesitation in following up the assurance of his admiration, by agreeable hints, she was soon pretty confident of creating as much liking on Harriet's side, as there could be any occasion for. She was quite convinced of Mr. Elton's being in the fairest way of falling in love, if not in love already. She had no scruple with regard to him. He talked of Harriet, and praised her so warmly, that she could not suppose anything wanting which a little time would not add. His perception of the striking improvement of Harriet's manner, since her introduction at Hartfield, was not one of the least agreeable proofs of his growing attachment.\n'You have given Miss Smith all that she required,' said he; 'you have made her graceful and easy. She was a beautiful creature when she came to you, but, in my opinion, the attractions you have added are infinitely superior to what she received from nature.'\n'I am glad you think I have been useful to her; but Harriet only wanted to draw out, and receiving a few, very few hints. She had all the natural grace of sweetness of temper and artlessness in herself. I have done very little.'\n'If it were admissible to contradict a lady,' said the gallant Mr. Elton -- 'I have perhaps given her a little more decision of character, have taught her to think on points which had not fallen in her way before.'",
+      "question": "Why does Emma feel confident about Harriet's feelings toward Mr. Elton?",
+      "options": [
+        "Harriet confessed her love to Mr. Elton.",
+        "She believes that she has properly guided Harriet's fancy.",
+        "She spoke to Mr. Elton privately.",
+        "Harriet ignores Mr. Elton."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "Emma could not feel a doubt of having given Harriet's fancy a proper direction and raised the gratitude of her young vanity to a very good purpose, for she found her decidedly more sensible than before of Mr. Elton's being a remarkably handsome man, with the most agreeable manners; and as she had no hesitation in following up the assurance of his admiration, by agreeable hints, she was soon pretty confident of creating as much liking on Harriet's side, as there could be any occasion for. She was quite convinced of Mr. Elton's being in the fairest way of falling in love, if not in love already. She had no scruple with regard to him. He talked of Harriet, and praised her so warmly, that she could not suppose anything wanting which a little time would not add. His perception of the striking improvement of Harriet's manner, since her introduction at Hartfield, was not one of the least agreeable proofs of his growing attachment.\n'You have given Miss Smith all that she required,' said he; 'you have made her graceful and easy. She was a beautiful creature when she came to you, but, in my opinion, the attractions you have added are infinitely superior to what she received from nature.'\n'I am glad you think I have been useful to her; but Harriet only wanted to draw out, and receiving a few, very few hints. She had all the natural grace of sweetness of temper and artlessness in herself. I have done very little.'\n'If it were admissible to contradict a lady,' said the gallant Mr. Elton -- 'I have perhaps given her a little more decision of character, have taught her to think on points which had not fallen in her way before.'",
+      "question": "What does Emma notice about Harriet after her guidance?",
+      "options": [
+        "Harriet had become less graceful.",
+        "Harriet was more aware of Mr. Elton's good qualities.",
+        "Harriet disliked social interactions.",
+        "Harriet had grown indifferent."
+      ],
+      "answer": [
+        2
+      ]
+    }
+  ]
+}

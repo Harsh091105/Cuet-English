@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "12 May Shift 1",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Choose the appropriate word from the options given below to complete the following sentence:\nJatin is ______ mature for his age.",
+      "options": [
+        "enough",
+        "much",
+        "rather",
+        "least"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Rearrange the following parts to make a coherent and meaningful sentence:\n(A) written between the 2nd and 6th century\n(B) however it was not discovered\n(C) the classical Tamil text Cilappatikaram was\n(D) until the 19th century",
+      "options": [
+        "(A), (C), (D), (B)",
+        "(C), (A), (B), (D)",
+        "(B), (A), (C), (D)",
+        "(D), (B), (A), (C)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\nShe sent a recording of the class lecture, ______ by Professor Sinha.",
+      "options": [
+        "was delivered",
+        "is delivered",
+        "being delivered",
+        "delivered"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Match List-I with List-II to logically complete the given sentences:\nList-I | List-II\n(A) I ______ eat after 7pm. | (I) frequently\n(B) She ______ crocheted a marigold flower. | (II) seldom\n(C) You are advised to ______ change the air purifier filter. | (III) fluently\n(D) She speaks Marathi ______. | (IV) skillfully",
+      "options": [
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (III), (B) - (I), (C) - (II), (D) - (IV)",
+        "(A) - (IV), (B) - (II), (C) - (I), (D) - (III)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "From the following options, choose the synonym of the word \"Taciturn\".",
+      "options": [
+        "Audacity",
+        "Resentment",
+        "Prosperous",
+        "Reserved"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Fill in the blank in the following sentence with the most appropriate option given below:\nThere were ______ forty students at the lecture today.",
+      "options": [
+        "less",
+        "under",
+        "beneath",
+        "among"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "From the given options, identify the meaning of the underlined phrase in the given sentence:\nAkarshan is a resourceful person who can help us with the project. Moreover, he has the gift of the gab.",
+      "options": [
+        "Someone who is unreliable.",
+        "Someone who has the ability to speak with eloquence and fluency.",
+        "Someone who does the opposite of what is expected of them.",
+        "Someone who overshadows every other person."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Choose the antonym for the word \"Sporadic\" from the options given below:",
+      "options": [
+        "Constant",
+        "Infrequent",
+        "Intermittent",
+        "Compulsion"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "From the given options, choose the synonym of the word \"Primordial\".",
+      "options": [
+        "Harmful",
+        "Recuperation",
+        "Primitive",
+        "Daunting"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Match the words in List-I with their antonyms in List-II:\nList-I (Words) | List-II (Antonyms)\n(A) Consanguine | (I) Original\n(B) Defer | (II) Upright\n(C) Spurious | (III) Expedite\n(D) Nefarious | (IV) of different kind",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (II), (C) - (I), (D) - (IV)",
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)",
+        "(A) - (II), (B) - (I), (C) - (III), (D) - (IV)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Fill in the blank with the suitable word from the options given below:\nIt is mandatory to complete the work ____ you call it a day.",
+      "options": [
+        "after",
+        "and",
+        "before",
+        "than"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "From the following words, identify the ones which are incorrectly spelled:\n(A) Etiquettee\n(B) Assassination\n(C) Irreproachable\n(D) Inquesitor",
+      "options": [
+        "(A) and (D) only",
+        "(B), (C) and (D) only",
+        "(B) and (C) only",
+        "(D) only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Fill in the blank in the following sentence with the most appropriate word from the options given below:\nWhat are you objecting ___?",
+      "options": [
+        "of",
+        "from",
+        "to",
+        "by"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Rearrange the following parts to form a coherent and meaningful sentence:\n(A) to demand a reply to the letter\n(B) Ibrahim, the rent-collector, plodded slowly down the pavement\n(C) he had delivered yesterday morning\n(D) prepared to visit Dina Dalal,",
+      "options": [
+        "(D), (B), (A), (C)",
+        "(C), (B), (D), (A)",
+        "(A), (C), (D), (B)",
+        "(B), (D), (A), (C)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Choose the most suitable word from the given options to complete the following sentence:\nAs soon as we arrived indoors, we ______ our coats.",
+      "options": [
+        "hanged",
+        "hungs",
+        "hung",
+        "hang"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Rearrange the parts to form a coherent and meaningful sentence:\n(A) Mrs. Dell adopted\n(B) a son to take over\n(C) following the death of her husband\n(D) their business empire",
+      "options": [
+        "(B), (A), (D), (C)",
+        "(A), (C), (D), (B)",
+        "(C), (A), (B), (D)",
+        "(C), (D), (A), (B)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Match the words in List-I with their meanings in List-II:\nList-I | List-II\n(A) fall through | (I) take revenge on someone\n(B) crop up | (II) fail to materialise\n(C) get back at | (III) come nearer from all sides\n(D) close in on | (IV) appear without warning",
+      "options": [
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)",
+        "(A) - (III), (B) - (I), (C) - (II), (D) - (IV)",
+        "(A) - (IV), (B) - (II), (C) - (III), (D) - (I)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "From the following options, choose the most suitable form of the word to complete the given sentence:\nNobody is allowed to ______ the trees in the protected areas of Nagarjuna forest.",
+      "options": [
+        "fall",
+        "fell",
+        "fallen",
+        "have fall"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Fill in the blank in the following sentence with the most appropriate word from the options given below:\n______ his mother is a celebrated lawyer, he chose a career in finance.",
+      "options": [
+        "Unless",
+        "Since",
+        "Because",
+        "Although"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Choose the antonym for the word \"Dipsomaniac\" from the options given below:",
+      "options": [
+        "Lunatic",
+        "Directionless",
+        "Dormant",
+        "Teetotaler"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\nThe team needs to ______ this bottleneck for now and complete the project before the deadline.",
+      "options": [
+        "work up",
+        "work around",
+        "work out",
+        "work over"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "From the given options, choose the option that contains the correctly spelled words:\n(A) Depreciation\n(B) Manoeuvre\n(C) Seisemic\n(D) Notoreity",
+      "options": [
+        "(A), (B) and (D) only",
+        "(C) and (D) only",
+        "(A), (B), (C) and (D)",
+        "(A) and (B) only"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Match the idioms in List-I with their meanings in List-II:\nList-I (Idioms) | List-II (Meanings)\n(A) a little bird told me | (I) in close intimacy\n(B) warts and all | (II) making no attempts to hide defect\n(C) Aunt Sally | (III) a scapegoat or an easy target to blame\n(D) cheek by jowl | (IV) something conveyed by a secret source",
+      "options": [
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (IV), (B) - (II), (C) - (III), (D) - (I)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Fill in the blank in the following sentence with the most appropriate word:\nThe cartel fired ______ at the rivals after the negotiations went south.",
+      "options": [
+        "petals",
+        "palates",
+        "palettes",
+        "pellets"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Rearrange the following parts to make a coherent and meaningful sentence:\n(A) as the world's smallest and lightest bird\n(B) known as the bee hummingbird ranks\n(C) one species of hummingbird\n(D) and it is barely visible when it is in flight",
+      "options": [
+        "(A), (C), (B), (D)",
+        "(C), (B), (A), (D)",
+        "(B), (A), (D), (C)",
+        "(C), (D), (B), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Match the word in List-I with their meanings in List-II:\nList-I | List-II\n(A) Mysophobia | (I) Fear of death\n(B) Thanatophobia | (II) Fear of old age\n(C) Xenophobia | (III) Fear of filth and contamination\n(D) Geraphobia | (IV) Fear of foreigners",
+      "options": [
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)",
+        "(A) - (III), (B) - (II), (C) - (IV), (D) - (I)",
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Rearrange the following parts to make a coherent and meaningful sentence:\n(A) to amend the Constitution to introduce a new Article guaranteeing free and compulsory\n(B) early childhood care and education, including nutrition, health services, and pre-primary learning\n(C) the Rajya Sabha discussed a resolution moved by a nominated member urging the Union government to consider steps\n(D) for all children between three and six years of age",
+      "options": [
+        "(D), (B), (C), (A)",
+        "(A), (D), (B), (C)",
+        "(C), (A), (B), (D)",
+        "(B), (C), (D), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Choose the expanded form of the given word from the following options: \"Pangram\".",
+      "options": [
+        "A sentence that reads the same from right to left or from left to right.",
+        "A sentence that uses all the letters of the alphabet.",
+        "A secret transcript",
+        "A letter written with newspaper cut-outs."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Identify the figure of speech in the following sentence:\nAfter surviving the war, the soldier died in a car accident.",
+      "options": [
+        "Irony",
+        "Pun",
+        "Synecdoche",
+        "Pleonasm"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Fill in the blanks in List-I with the correct words given in List-II:\nList-I | List-II\n(A) The literary agent is a close ____ to the publisher. | (I) aide\n(B) He gave me a copy of the bill but the numbers don't quite ____ up. | (II) ad\n(C) The latest ____ was criticised for its sensitive content. | (III) aid\n(D) Mr. Raman gave him an ____ of Rupees 2000. | (IV) add",
+      "options": [
+        "(A) - (IV), (B) - (I), (C) - (III), (D) - (II)",
+        "(A) - (II), (B) - (III), (C) - (I), (D) - (IV)",
+        "(A) - (I), (B) - (IV), (C) - (II), (D) - (III)",
+        "(A) - (III), (B) - (II), (C) - (IV), (D) - (I)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "From the following options, identify the underlined phrase in the given sentence:\nIt seems as if the designer store has made this bag for someone like me who likes to carry around everything but the kitchen sink.",
+      "options": [
+        "one's entire wardrobe",
+        "unnecessary baggage",
+        "the bare minimum",
+        "absolutely everything"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Select the figures of speech used in the given lines.\nFly envious Time, till thou run out thy race,\nCall on the lazy leaden-stepping hours\n(A) personification, alliteration\n(B) personification, simile\n(C) antithesis, pun\n(D) personification, metaphor",
+      "options": [
+        "(A) and (D) only",
+        "(B) and (C) only",
+        "(A), (B), (C) only",
+        "(B) and (D) only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\nThe assistant apparently ______ the money, never to be seen again.",
+      "options": [
+        "made off with",
+        "run down",
+        "went through",
+        "dropped in"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Choose the most appropriate option that has the following sentence from Direct to Indirect Speech:\nLila asked, \"Isn't skydiving a dangerous sport?\"",
+      "options": [
+        "Lila asked me whether skydiving was dangerous?",
+        "Lila told me that skydiving is very dangerous sport.",
+        "Lila inquired whether skydiving wasn't a dangerous sport.",
+        "Lila asked me whether skydiving wasn't a dangerous sport?"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\nOf all the students Gautam was the ______ when the mid-sem results were announced.",
+      "options": [
+        "few worried",
+        "least worried",
+        "less worried",
+        "more worried"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Choose the most appropriate option that converts the following sentence from Active to Passive Voice:\nObserve the bar graph to estimate the next stock market crash.",
+      "options": [
+        "Let the bar graph be observed to estimate the next stock market crash.",
+        "Should you not observe the bar graph to estimate the next stock market crash?",
+        "The bar graph will be observed to estimate the next stock market crash.",
+        "The next stock market crash will be observed in the bar graph."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Choose the grammatically correct sentence.",
+      "options": [
+        "The crystals were stored in a large, old, circular, metallic locker.",
+        "The crystals were stored in a circular, old, large, metallic locker.",
+        "The crystals were stored in a large, circular, old, metallic locker.",
+        "The crystals were stored in a metallic, old, circular, large locker."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\nDharamshala is ______ from Delhi than Chandigarh, a well-planned city in Punjab.",
+      "options": [
+        "further",
+        "further more",
+        "further to",
+        "furthest"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Choose the expanded form of the given word from the options given below: \"Charlatan.\"",
+      "options": [
+        "A person who practises something for the love of it and not as a profession.",
+        "A person who believes that all events are subject to fate.",
+        "Someone who pretends to have special knowledge or ability.",
+        "One who lives in seclusion or apart from society."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Match the words in List-I with their synonyms in List-II:\nList-I (Words) | List-II (Synonyms)\n(A) Soporific | (I) abandon or discard\n(B) Jettison | (II) dull or monotonous\n(C) Myalgia | (III) sleep-inducing\n(D) Humdrum | (IV) pain in a muscle or group of muscles",
+      "options": [
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)",
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (IV), (B) - (I), (C) - (III), (D) - (II)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "On a still, sun-washed afternoon in Tamil Nadu's Chettinad region, light plays across Belgian stained glass, turmeric-and-sea-green Athangudi tiles (traditional handmade floor tiles) and pillared verandas of Burmese teak. Down narrow lanes of century-old mansions, dust swirls around crumbling facades, as if keeping the houses breathing one more day. It is here, among decaying courtyards, abandoned wedding halls and silent streets that a team from Bengaluru's Christ University is steadily building one of India's most ambitious digital heritage repositories.\nThey are racing against time, armed with 360° cameras, microphones, scanners and sketchbooks. Their aim is not to restore these grand homes but to preserve the knowledge locked inside them before it disappears forever. Over two years, they have recorded 1,042 heritage houses, collected 600 survey responses, conducted spatial and thermal studies, mapped water systems and digitally captured 360-degree walkthroughs. Every visit helps them understand a culture whose architectural brilliance is at serious risk of fading. The project, funded by the Indian Council of Social Science Research (ICSSR) and running from April 2024 to March 2026, brings together architecture, computer science and media studies in a rare multidisciplinary effort.\nThe common perception of Chettinad often begins and ends with its sprawling, ornate mansions. Dr Balakrishnan, project co-ordinator and associate professor in the department of computer science at Christ University says, \"The architecture here is truly unique,\" he adds. \"These buildings were designed with eco-friendly features and sustainable practices long before such terms even existed. A century ago, they already understood how to build in harmony with the environment.\" High roofs, clever cross-ventilation systems and the use of local, sustainable materials, from lime mortar to egg whites, allowed these structures to stay cool and comfortable long before air conditioners existed. These choices reveal how deeply the builders understood their climate and how thoughtfully they responded to it.",
+      "question": "In the given passage, the use of materials such as lime mortar and egg whites illustrates:",
+      "options": [
+        "the economic limitations of Chettinad builders.",
+        "the absence of modern construction techniques.",
+        "a climate-responsive and locally grounded building practice.",
+        "an experimental approach with uncertain outcomes."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "On a still, sun-washed afternoon in Tamil Nadu's Chettinad region, light plays across Belgian stained glass, turmeric-and-sea-green Athangudi tiles (traditional handmade floor tiles) and pillared verandas of Burmese teak. Down narrow lanes of century-old mansions, dust swirls around crumbling facades, as if keeping the houses breathing one more day. It is here, among decaying courtyards, abandoned wedding halls and silent streets that a team from Bengaluru's Christ University is steadily building one of India's most ambitious digital heritage repositories.\nThey are racing against time, armed with 360° cameras, microphones, scanners and sketchbooks. Their aim is not to restore these grand homes but to preserve the knowledge locked inside them before it disappears forever. Over two years, they have recorded 1,042 heritage houses, collected 600 survey responses, conducted spatial and thermal studies, mapped water systems and digitally captured 360-degree walkthroughs. Every visit helps them understand a culture whose architectural brilliance is at serious risk of fading. The project, funded by the Indian Council of Social Science Research (ICSSR) and running from April 2024 to March 2026, brings together architecture, computer science and media studies in a rare multidisciplinary effort.\nThe common perception of Chettinad often begins and ends with its sprawling, ornate mansions. Dr Balakrishnan, project co-ordinator and associate professor in the department of computer science at Christ University says, \"The architecture here is truly unique,\" he adds. \"These buildings were designed with eco-friendly features and sustainable practices long before such terms even existed. A century ago, they already understood how to build in harmony with the environment.\" High roofs, clever cross-ventilation systems and the use of local, sustainable materials, from lime mortar to egg whites, allowed these structures to stay cool and comfortable long before air conditioners existed. These choices reveal how deeply the builders understood their climate and how thoughtfully they responded to it.",
+      "question": "Which of the following best captures the significance of the project's multidisciplinary nature?",
+      "options": [
+        "It reflects the complexity of heritage as both cultural and technical knowledge.",
+        "It allows faster data collection across multiple sites.",
+        "It reduces dependence on traditional architectural methods.",
+        "It ensures wider public participation in conservation."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "On a still, sun-washed afternoon in Tamil Nadu's Chettinad region, light plays across Belgian stained glass, turmeric-and-sea-green Athangudi tiles (traditional handmade floor tiles) and pillared verandas of Burmese teak. Down narrow lanes of century-old mansions, dust swirls around crumbling facades, as if keeping the houses breathing one more day. It is here, among decaying courtyards, abandoned wedding halls and silent streets that a team from Bengaluru's Christ University is steadily building one of India's most ambitious digital heritage repositories.\nThey are racing against time, armed with 360° cameras, microphones, scanners and sketchbooks. Their aim is not to restore these grand homes but to preserve the knowledge locked inside them before it disappears forever. Over two years, they have recorded 1,042 heritage houses, collected 600 survey responses, conducted spatial and thermal studies, mapped water systems and digitally captured 360-degree walkthroughs. Every visit helps them understand a culture whose architectural brilliance is at serious risk of fading. The project, funded by the Indian Council of Social Science Research (ICSSR) and running from April 2024 to March 2026, brings together architecture, computer science and media studies in a rare multidisciplinary effort.\nThe common perception of Chettinad often begins and ends with its sprawling, ornate mansions. Dr Balakrishnan, project co-ordinator and associate professor in the department of computer science at Christ University says, \"The architecture here is truly unique,\" he adds. \"These buildings were designed with eco-friendly features and sustainable practices long before such terms even existed. A century ago, they already understood how to build in harmony with the environment.\" High roofs, clever cross-ventilation systems and the use of local, sustainable materials, from lime mortar to egg whites, allowed these structures to stay cool and comfortable long before air conditioners existed. These choices reveal how deeply the builders understood their climate and how thoughtfully they responded to it.",
+      "question": "According to the passage, what is the primary purpose of the Christ University team's work in Chettinad?",
+      "options": [
+        "To renovate old mansions for tourism.",
+        "To digitally preserve architectural knowledge before it is lost.",
+        "To convert heritage homes into museums.",
+        "To study modern housing patterns."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "On a still, sun-washed afternoon in Tamil Nadu's Chettinad region, light plays across Belgian stained glass, turmeric-and-sea-green Athangudi tiles (traditional handmade floor tiles) and pillared verandas of Burmese teak. Down narrow lanes of century-old mansions, dust swirls around crumbling facades, as if keeping the houses breathing one more day. It is here, among decaying courtyards, abandoned wedding halls and silent streets that a team from Bengaluru's Christ University is steadily building one of India's most ambitious digital heritage repositories.\nThey are racing against time, armed with 360° cameras, microphones, scanners and sketchbooks. Their aim is not to restore these grand homes but to preserve the knowledge locked inside them before it disappears forever. Over two years, they have recorded 1,042 heritage houses, collected 600 survey responses, conducted spatial and thermal studies, mapped water systems and digitally captured 360-degree walkthroughs. Every visit helps them understand a culture whose architectural brilliance is at serious risk of fading. The project, funded by the Indian Council of Social Science Research (ICSSR) and running from April 2024 to March 2026, brings together architecture, computer science and media studies in a rare multidisciplinary effort.\nThe common perception of Chettinad often begins and ends with its sprawling, ornate mansions. Dr Balakrishnan, project co-ordinator and associate professor in the department of computer science at Christ University says, \"The architecture here is truly unique,\" he adds. \"These buildings were designed with eco-friendly features and sustainable practices long before such terms even existed. A century ago, they already understood how to build in harmony with the environment.\" High roofs, clever cross-ventilation systems and the use of local, sustainable materials, from lime mortar to egg whites, allowed these structures to stay cool and comfortable long before air conditioners existed. These choices reveal how deeply the builders understood their climate and how thoughtfully they responded to it.",
+      "question": "According to the given passage, which of the following statements are false?\n(A) The Christ University team aims to physically restore Chettinad's heritage mansions.\n(B) The project relies exclusively on traditional architectural documentation methods.\n(C) Chettinad architecture incorporated climate-responsive design long before modern sustainability discourse.\n(D) The research project is funded by the Indian Council of Social Science Research (ICSSR).",
+      "options": [
+        "(A) and (D) only",
+        "(B) and (C) only",
+        "(A) and (B) only",
+        "(C) and (D) only"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "On a still, sun-washed afternoon in Tamil Nadu's Chettinad region, light plays across Belgian stained glass, turmeric-and-sea-green Athangudi tiles (traditional handmade floor tiles) and pillared verandas of Burmese teak. Down narrow lanes of century-old mansions, dust swirls around crumbling facades, as if keeping the houses breathing one more day. It is here, among decaying courtyards, abandoned wedding halls and silent streets that a team from Bengaluru's Christ University is steadily building one of India's most ambitious digital heritage repositories.\nThey are racing against time, armed with 360° cameras, microphones, scanners and sketchbooks. Their aim is not to restore these grand homes but to preserve the knowledge locked inside them before it disappears forever. Over two years, they have recorded 1,042 heritage houses, collected 600 survey responses, conducted spatial and thermal studies, mapped water systems and digitally captured 360-degree walkthroughs. Every visit helps them understand a culture whose architectural brilliance is at serious risk of fading. The project, funded by the Indian Council of Social Science Research (ICSSR) and running from April 2024 to March 2026, brings together architecture, computer science and media studies in a rare multidisciplinary effort.\nThe common perception of Chettinad often begins and ends with its sprawling, ornate mansions. Dr Balakrishnan, project co-ordinator and associate professor in the department of computer science at Christ University says, \"The architecture here is truly unique,\" he adds. \"These buildings were designed with eco-friendly features and sustainable practices long before such terms even existed. A century ago, they already understood how to build in harmony with the environment.\" High roofs, clever cross-ventilation systems and the use of local, sustainable materials, from lime mortar to egg whites, allowed these structures to stay cool and comfortable long before air conditioners existed. These choices reveal how deeply the builders understood their climate and how thoughtfully they responded to it.",
+      "question": "According to the given passage, how did Chettinad houses remain cool before air conditioners existed?",
+      "options": [
+        "By using underground cooling systems.",
+        "Through high roofs, cross-ventilation and local materials.",
+        "By thick concrete walls.",
+        "Through artificial water cooling device."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "The Mysore City Corporation building stood close to the palace and Janani and Vinod had been taken to the palace on the very day of their arrival, Sesha Uncle hurrying them along as if royalty itself were under threat and some fairy godmother had warned that come midnight, the palace would turn into a pumpkin. It was in the hope of tracing the official records of a writer's house that they had come to the corporation that morning. The corporation was housed in an ornate building with domes that resembled those of the palace. The exterior was painted the colour of egg yolk – pale yellow, with cornices in white. The crown molding was a cheery mix of red and maroon that matched the colour on the domes. It was hard to tell if the people who thronged the external corridors and the inner hallways were employees or members of the public.\nSesha Uncle and his entourage wandered around the labyrinthine hallways, peering into a honeycomb maze of dusty offices. Janani was glad Sesha Uncle and Rukmini Aunty had insisted on coming with her and Vinod. She was thrilled at the prospect of entering a den of intrigue. The reality was more banal: a cavernous room where sunlight filtered weakly through cracked glass, dust drifting lazily in the air. Clerks sat behind desks, some glued to their phones, others chatting. Files lay in precarious towers, abandoned mid-fall as though the building itself had given up on order.\nSesha Uncle found a clerk. Leaning in conspiratorially, he launched into a winding comparison between Mysore and Hannibal, Missouri. If Americans could preserve Mark Twain's house, he argued, surely Mysore could honour its greatest writer too. Sesha Uncle then asked about the ownership of R.K. Narayan's house, only to be redirected to another desk, empty because the responsible official was on personal leave for a festival. Mustering up whatever dignity he had left, Sesha Uncle hustled everyone out of the office. On the way home, he unleashed a torrent of abuse at the bureaucracy and its indifference to writers, and by the time they reached the house, Rukmini Aunty declared the subject finished and insisted on eating her lunch in peace.",
+      "question": "In the given passage, the primary purpose of visiting the Mysore City Corporation office was to:",
+      "options": [
+        "admire the architecture of a heritage building.",
+        "find information about the ownership of R.K. Narayan's house.",
+        "compare Mysore with American cities.",
+        "submit an application for heritage conservation."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "The Mysore City Corporation building stood close to the palace and Janani and Vinod had been taken to the palace on the very day of their arrival, Sesha Uncle hurrying them along as if royalty itself were under threat and some fairy godmother had warned that come midnight, the palace would turn into a pumpkin. It was in the hope of tracing the official records of a writer's house that they had come to the corporation that morning. The corporation was housed in an ornate building with domes that resembled those of the palace. The exterior was painted the colour of egg yolk – pale yellow, with cornices in white. The crown molding was a cheery mix of red and maroon that matched the colour on the domes. It was hard to tell if the people who thronged the external corridors and the inner hallways were employees or members of the public.\nSesha Uncle and his entourage wandered around the labyrinthine hallways, peering into a honeycomb maze of dusty offices. Janani was glad Sesha Uncle and Rukmini Aunty had insisted on coming with her and Vinod. She was thrilled at the prospect of entering a den of intrigue. The reality was more banal: a cavernous room where sunlight filtered weakly through cracked glass, dust drifting lazily in the air. Clerks sat behind desks, some glued to their phones, others chatting. Files lay in precarious towers, abandoned mid-fall as though the building itself had given up on order.\nSesha Uncle found a clerk. Leaning in conspiratorially, he launched into a winding comparison between Mysore and Hannibal, Missouri. If Americans could preserve Mark Twain's house, he argued, surely Mysore could honour its greatest writer too. Sesha Uncle then asked about the ownership of R.K. Narayan's house, only to be redirected to another desk, empty because the responsible official was on personal leave for a festival. Mustering up whatever dignity he had left, Sesha Uncle hustled everyone out of the office. On the way home, he unleashed a torrent of abuse at the bureaucracy and its indifference to writers, and by the time they reached the house, Rukmini Aunty declared the subject finished and insisted on eating her lunch in peace.",
+      "question": "According to the passage, what does the clerks' behaviour inside the office suggest about bureaucracy?",
+      "options": [
+        "They are efficient but understaffed.",
+        "They are overworked and sympathetic to visitors.",
+        "They are indifferent, casual and resistant to urgency.",
+        "They are intimidated by citizens seeking information."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "The Mysore City Corporation building stood close to the palace and Janani and Vinod had been taken to the palace on the very day of their arrival, Sesha Uncle hurrying them along as if royalty itself were under threat and some fairy godmother had warned that come midnight, the palace would turn into a pumpkin. It was in the hope of tracing the official records of a writer's house that they had come to the corporation that morning. The corporation was housed in an ornate building with domes that resembled those of the palace. The exterior was painted the colour of egg yolk – pale yellow, with cornices in white. The crown molding was a cheery mix of red and maroon that matched the colour on the domes. It was hard to tell if the people who thronged the external corridors and the inner hallways were employees or members of the public.\nSesha Uncle and his entourage wandered around the labyrinthine hallways, peering into a honeycomb maze of dusty offices. Janani was glad Sesha Uncle and Rukmini Aunty had insisted on coming with her and Vinod. She was thrilled at the prospect of entering a den of intrigue. The reality was more banal: a cavernous room where sunlight filtered weakly through cracked glass, dust drifting lazily in the air. Clerks sat behind desks, some glued to their phones, others chatting. Files lay in precarious towers, abandoned mid-fall as though the building itself had given up on order.\nSesha Uncle found a clerk. Leaning in conspiratorially, he launched into a winding comparison between Mysore and Hannibal, Missouri. If Americans could preserve Mark Twain's house, he argued, surely Mysore could honour its greatest writer too. Sesha Uncle then asked about the ownership of R.K. Narayan's house, only to be redirected to another desk, empty because the responsible official was on personal leave for a festival. Mustering up whatever dignity he had left, Sesha Uncle hustled everyone out of the office. On the way home, he unleashed a torrent of abuse at the bureaucracy and its indifference to writers, and by the time they reached the house, Rukmini Aunty declared the subject finished and insisted on eating her lunch in peace.",
+      "question": "In the given passage, the reference to Hannibal, Missouri primarily functions to:",
+      "options": [
+        "establish Sesha Uncle's familiarity with American geography.",
+        "contrast rural America with urban India.",
+        "elevate Mark Twain above R.K. Narayan.",
+        "critique of uneven cultural preservation across nations."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "The Mysore City Corporation building stood close to the palace and Janani and Vinod had been taken to the palace on the very day of their arrival, Sesha Uncle hurrying them along as if royalty itself were under threat and some fairy godmother had warned that come midnight, the palace would turn into a pumpkin. It was in the hope of tracing the official records of a writer's house that they had come to the corporation that morning. The corporation was housed in an ornate building with domes that resembled those of the palace. The exterior was painted the colour of egg yolk – pale yellow, with cornices in white. The crown molding was a cheery mix of red and maroon that matched the colour on the domes. It was hard to tell if the people who thronged the external corridors and the inner hallways were employees or members of the public.\nSesha Uncle and his entourage wandered around the labyrinthine hallways, peering into a honeycomb maze of dusty offices. Janani was glad Sesha Uncle and Rukmini Aunty had insisted on coming with her and Vinod. She was thrilled at the prospect of entering a den of intrigue. The reality was more banal: a cavernous room where sunlight filtered weakly through cracked glass, dust drifting lazily in the air. Clerks sat behind desks, some glued to their phones, others chatting. Files lay in precarious towers, abandoned mid-fall as though the building itself had given up on order.\nSesha Uncle found a clerk. Leaning in conspiratorially, he launched into a winding comparison between Mysore and Hannibal, Missouri. If Americans could preserve Mark Twain's house, he argued, surely Mysore could honour its greatest writer too. Sesha Uncle then asked about the ownership of R.K. Narayan's house, only to be redirected to another desk, empty because the responsible official was on personal leave for a festival. Mustering up whatever dignity he had left, Sesha Uncle hustled everyone out of the office. On the way home, he unleashed a torrent of abuse at the bureaucracy and its indifference to writers, and by the time they reached the house, Rukmini Aunty declared the subject finished and insisted on eating her lunch in peace.",
+      "question": "In the given passage, the comparison is made about a fairy godmother and the palace turning into a pumpkin. What does this suggest?",
+      "options": [
+        "Sesha Uncle believed strongly in fairy tales and magic.",
+        "Everybody feared that the palace would actually be destroyed.",
+        "The tone is that of exaggerated urgency and comic seriousness.",
+        "It was holiday season and the entire town would be at the Mysore city cooperation building."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "The Mysore City Corporation building stood close to the palace and Janani and Vinod had been taken to the palace on the very day of their arrival, Sesha Uncle hurrying them along as if royalty itself were under threat and some fairy godmother had warned that come midnight, the palace would turn into a pumpkin. It was in the hope of tracing the official records of a writer's house that they had come to the corporation that morning. The corporation was housed in an ornate building with domes that resembled those of the palace. The exterior was painted the colour of egg yolk – pale yellow, with cornices in white. The crown molding was a cheery mix of red and maroon that matched the colour on the domes. It was hard to tell if the people who thronged the external corridors and the inner hallways were employees or members of the public.\nSesha Uncle and his entourage wandered around the labyrinthine hallways, peering into a honeycomb maze of dusty offices. Janani was glad Sesha Uncle and Rukmini Aunty had insisted on coming with her and Vinod. She was thrilled at the prospect of entering a den of intrigue. The reality was more banal: a cavernous room where sunlight filtered weakly through cracked glass, dust drifting lazily in the air. Clerks sat behind desks, some glued to their phones, others chatting. Files lay in precarious towers, abandoned mid-fall as though the building itself had given up on order.\nSesha Uncle found a clerk. Leaning in conspiratorially, he launched into a winding comparison between Mysore and Hannibal, Missouri. If Americans could preserve Mark Twain's house, he argued, surely Mysore could honour its greatest writer too. Sesha Uncle then asked about the ownership of R.K. Narayan's house, only to be redirected to another desk, empty because the responsible official was on personal leave for a festival. Mustering up whatever dignity he had left, Sesha Uncle hustled everyone out of the office. On the way home, he unleashed a torrent of abuse at the bureaucracy and its indifference to writers, and by the time they reached the house, Rukmini Aunty declared the subject finished and insisted on eating her lunch in peace.",
+      "question": "The phrase \"as though the building itself had given up on order\" is an example of:",
+      "options": [
+        "metaphor used to heighten architectural detail",
+        "personification suggesting institutional fatigue",
+        "pun meant to highlight change",
+        "irony targeting public participation"
+      ],
+      "answer": [
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "year": 2025,
+  "dateAndShift": "20 May Shift 2",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "passage": "I do not claim to tell a story as it ought to be told, but I know how a story should be told, for I have been in the company of expert storytellers for years. There are several kinds of stories, but only one difficult kind-the humorous story. The humorous story depends for its effect upon the manner of telling; the comic and the witty story, upon the matter.\nA humorous story can be long and meander without arriving at a particular point, but comic and witty stories must be brief and end with a punch. The humorous story is a high and delicate art that requires an artist to tell, whereas the comic and witty stories do not need artistic skill. The humorous story is told gravely, with the teller attempting to conceal the humor. The comic storyteller, on the other hand, announces beforehand that the story is very funny and laughs at his own jokes.\nOften, a rambling, humorous story may finish with a point, but the storyteller drops it casually, with the pretense that he does not know it is a nub. In contrast, the comic storyteller does not slur the nub; he shouts it at you and when he prints it he emphasizes the punchline with italics and exclamation marks, which is very depressing, and makes one want to renounce joking and lead a better life.",
+      "question": "How is the humour in a humorous story typically conveyed?",
+      "options": [
+        "by announcing beforehand that the story is funny",
+        "by telling the story gravely and concealing the humour",
+        "by explicitly exaggerating the punchline",
+        "by shouting the punchline loudly through narrative markers"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 2,
+      "passage": "I do not claim to tell a story as it ought to be told, but I know how a story should be told, for I have been in the company of expert storytellers for years. There are several kinds of stories, but only one difficult kind-the humorous story. The humorous story depends for its effect upon the manner of telling; the comic and the witty story, upon the matter.\nA humorous story can be long and meander without arriving at a particular point, but comic and witty stories must be brief and end with a punch. The humorous story is a high and delicate art that requires an artist to tell, whereas the comic and witty stories do not need artistic skill. The humorous story is told gravely, with the teller attempting to conceal the humor. The comic storyteller, on the other hand, announces beforehand that the story is very funny and laughs at his own jokes.\nOften, a rambling, humorous story may finish with a point, but the storyteller drops it casually, with the pretense that he does not know it is a nub. In contrast, the comic storyteller does not slur the nub; he shouts it at you and when he prints it he emphasizes the punchline with italics and exclamation marks, which is very depressing, and makes one want to renounce joking and lead a better life.",
+      "question": "The expression \"In contrast, the comic storyteller does not slur the nub\" implies that the comic story teller_",
+      "options": [
+        "emphatically highlights the punchline of the story",
+        "deliberately avoids mentioning the punchline of the story",
+        "subtly hides the humour at the end of the story",
+        "is skillfully casual in his treatment of the punchline"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 3,
+      "passage": "I do not claim to tell a story as it ought to be told, but I know how a story should be told, for I have been in the company of expert storytellers for years. There are several kinds of stories, but only one difficult kind-the humorous story. The humorous story depends for its effect upon the manner of telling; the comic and the witty story, upon the matter.\nA humorous story can be long and meander without arriving at a particular point, but comic and witty stories must be brief and end with a punch. The humorous story is a high and delicate art that requires an artist to tell, whereas the comic and witty stories do not need artistic skill. The humorous story is told gravely, with the teller attempting to conceal the humor. The comic storyteller, on the other hand, announces beforehand that the story is very funny and laughs at his own jokes.\nOften, a rambling, humorous story may finish with a point, but the storyteller drops it casually, with the pretense that he does not know it is a nub. In contrast, the comic storyteller does not slur the nub; he shouts it at you and when he prints it he emphasizes the punchline with italics and exclamation marks, which is very depressing, and makes one want to renounce joking and lead a better life.",
+      "question": "Which of the following best describes the difference between a humorous story and a comic story?",
+      "options": [
+        "A humorous story is brief and succinct, while a comic story is long.",
+        "A humorous story depends on the matter, whereas a comic story depends on the manner of telling.",
+        "A humorous story relies on the manner of telling, while a comic story depends on the matter.",
+        "A humorous story requires no artistic skill, while a comic story does."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 4,
+      "passage": "I do not claim to tell a story as it ought to be told, but I know how a story should be told, for I have been in the company of expert storytellers for years. There are several kinds of stories, but only one difficult kind-the humorous story. The humorous story depends for its effect upon the manner of telling; the comic and the witty story, upon the matter.\nA humorous story can be long and meander without arriving at a particular point, but comic and witty stories must be brief and end with a punch. The humorous story is a high and delicate art that requires an artist to tell, whereas the comic and witty stories do not need artistic skill. The humorous story is told gravely, with the teller attempting to conceal the humor. The comic storyteller, on the other hand, announces beforehand that the story is very funny and laughs at his own jokes.\nOften, a rambling, humorous story may finish with a point, but the storyteller drops it casually, with the pretense that he does not know it is a nub. In contrast, the comic storyteller does not slur the nub; he shouts it at you and when he prints it he emphasizes the punchline with italics and exclamation marks, which is very depressing, and makes one want to renounce joking and lead a better life.",
+      "question": "The writer portrays humorous stories as being of a higher level than comic stories by emphasising that",
+      "options": [
+        "a humorous story is grave in spite of being humorous",
+        "a humorous story is difficult and superior due to its American descent",
+        "a humorous story is a great and delicate art that requires an artist to tell",
+        "unlike the comic and witty stories, humorous stories do not depress the reader"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 5,
+      "passage": "Microorganisms were discovered in tiny cracks within 2-billion-year-old rock in South Africa, making it the oldest rock known to host life. This finding offers insights into Earth's early life and the search for extraterrestrial life.\nDeep within Earth's crust, billions of resilient microbes survive in extreme isolation, far removed from sunlight, oxygen, and food sources, growing at a glacial pace over thousands or millions of years. Previously, the oldest microbial traces were found in 100-million-year-old seafloor sediments. However, Yohey Suzuki and his team at Tokyo University have pushed this record back by 2 billion years.\nThey extracted a 30-cm cylindrical rock core from the Bushveld Igneous Complex in South Africa, a 2-billion-year-old volcanic region. Upon slicing the core, they found microbial cells in tiny fractures. DNA staining and imaging with advanced microscopes confirmed the microbes were indigenous, with intact cell walls, suggesting they were active.\nThe researchers hypothesise that the microorganisms were carried into the rock via water shortly after its formation. Clay deposits in the fractures may have provided nutrients. These microbes, primitive in evolutionary terms, offer clues about Earth's earliest life forms and their evolution.\nThe study also has implications for Mars exploration. Suzuki notes similarities between the Bushveld rocks and Martian rocks, suggesting the same techniques could identify life on Mars.\n\"This underscores the deep subsurface as a crucial environment for microbial life,\" says Manuel Reinhardt from the University of Göttingen, while noting that microorganisms colonised the rocks after crack formation; the timing needs investigation.",
+      "question": "What implication does the study have for Mars exploration?",
+      "options": [
+        "Mars lacks geological structures similar to those on Earth",
+        "Life on Mars, if present, would only exist on its surface.",
+        "Techniques used on Earth's rocks can help detect life in Martian subsurface rocks",
+        "Microorganisms on Mars are likely much younger than those on Earth"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 6,
+      "passage": "Microorganisms were discovered in tiny cracks within 2-billion-year-old rock in South Africa, making it the oldest rock known to host life. This finding offers insights into Earth's early life and the search for extraterrestrial life.\nDeep within Earth's crust, billions of resilient microbes survive in extreme isolation, far removed from sunlight, oxygen, and food sources, growing at a glacial pace over thousands or millions of years. Previously, the oldest microbial traces were found in 100-million-year-old seafloor sediments. However, Yohey Suzuki and his team at Tokyo University have pushed this record back by 2 billion years.\nThey extracted a 30-cm cylindrical rock core from the Bushveld Igneous Complex in South Africa, a 2-billion-year-old volcanic region. Upon slicing the core, they found microbial cells in tiny fractures. DNA staining and imaging with advanced microscopes confirmed the microbes were indigenous, with intact cell walls, suggesting they were active.\nThe researchers hypothesise that the microorganisms were carried into the rock via water shortly after its formation. Clay deposits in the fractures may have provided nutrients. These microbes, primitive in evolutionary terms, offer clues about Earth's earliest life forms and their evolution.\nThe study also has implications for Mars exploration. Suzuki notes similarities between the Bushveld rocks and Martian rocks, suggesting the same techniques could identify life on Mars.\n\"This underscores the deep subsurface as a crucial environment for microbial life,\" says Manuel Reinhardt from the University of Göttingen, while noting that microorganisms colonised the rocks after crack formation; the timing needs investigation.",
+      "question": "What factor might have supported microbial survival in the rock fractures?",
+      "options": [
+        "The presence of volcanic ash",
+        "Nutrients from clay deposits in the fractures",
+        "High oxygen levels deep within the crust",
+        "Light reflected through the cracks"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 7,
+      "passage": "Microorganisms were discovered in tiny cracks within 2-billion-year-old rock in South Africa, making it the oldest rock known to host life. This finding offers insights into Earth's early life and the search for extraterrestrial life.\nDeep within Earth's crust, billions of resilient microbes survive in extreme isolation, far removed from sunlight, oxygen, and food sources, growing at a glacial pace over thousands or millions of years. Previously, the oldest microbial traces were found in 100-million-year-old seafloor sediments. However, Yohey Suzuki and his team at Tokyo University have pushed this record back by 2 billion years.\nThey extracted a 30-cm cylindrical rock core from the Bushveld Igneous Complex in South Africa, a 2-billion-year-old volcanic region. Upon slicing the core, they found microbial cells in tiny fractures. DNA staining and imaging with advanced microscopes confirmed the microbes were indigenous, with intact cell walls, suggesting they were active.\nThe researchers hypothesise that the microorganisms were carried into the rock via water shortly after its formation. Clay deposits in the fractures may have provided nutrients. These microbes, primitive in evolutionary terms, offer clues about Earth's earliest life forms and their evolution.\nThe study also has implications for Mars exploration. Suzuki notes similarities between the Bushveld rocks and Martian rocks, suggesting the same techniques could identify life on Mars.\n\"This underscores the deep subsurface as a crucial environment for microbial life,\" says Manuel Reinhardt from the University of Göttingen, while noting that microorganisms colonised the rocks after crack formation; the timing needs investigation.",
+      "question": "Why are the microbes described as \"primitive in evolutionary terms\"?",
+      "options": [
+        "They evolved from Martian microorganisms",
+        "They lack DNA and structural complexity",
+        "They resemble Earth's earliest life forms in terms of adaptation",
+        "They were found in relatively young volcanic sediments"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 8,
+      "passage": "Microorganisms were discovered in tiny cracks within 2-billion-year-old rock in South Africa, making it the oldest rock known to host life. This finding offers insights into Earth's early life and the search for extraterrestrial life.\nDeep within Earth's crust, billions of resilient microbes survive in extreme isolation, far removed from sunlight, oxygen, and food sources, growing at a glacial pace over thousands or millions of years. Previously, the oldest microbial traces were found in 100-million-year-old seafloor sediments. However, Yohey Suzuki and his team at Tokyo University have pushed this record back by 2 billion years.\nThey extracted a 30-cm cylindrical rock core from the Bushveld Igneous Complex in South Africa, a 2-billion-year-old volcanic region. Upon slicing the core, they found microbial cells in tiny fractures. DNA staining and imaging with advanced microscopes confirmed the microbes were indigenous, with intact cell walls, suggesting they were active.\nThe researchers hypothesise that the microorganisms were carried into the rock via water shortly after its formation. Clay deposits in the fractures may have provided nutrients. These microbes, primitive in evolutionary terms, offer clues about Earth's earliest life forms and their evolution.\nThe study also has implications for Mars exploration. Suzuki notes similarities between the Bushveld rocks and Martian rocks, suggesting the same techniques could identify life on Mars.\n\"This underscores the deep subsurface as a crucial environment for microbial life,\" says Manuel Reinhardt from the University of Göttingen, while noting that microorganisms colonised the rocks after crack formation; the timing needs investigation.",
+      "question": "How were the microbes in the rock confirmed to be indigenous?",
+      "options": [
+        "By testing their ability to grow in nutrient-rich environments",
+        "By comparing their DNA to modern microbes found on Earth's surface",
+        "By staining their DNA and using advanced microscopes to rule out contamination",
+        "By analysing clay deposits in the fractures of the rock"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 9,
+      "passage": "This is a story from long ago, when the last remaining traces of the British still lurked in their old haunts among the pristine Himalayan hills of Darjeeling. These were the early fifties, in other words.\nI would spend entire days at a small, dusty bookshop with a faded, green sign over it- a sign painted with gold letters that said: \"Mr Mun-Chee's Books.\" The paint was chipped at many places; you could barely see the second 's'. The shabby old shop was located in a cul-de-sac, a few hundred meters away from my own home. But inside, it was another world. On the floor stood staggering, towering piles of books, yellowed and aged, and the shelves lining all the walls were crammed with journals, lexicons and biographies, dramas, each laboriously cataloged and meticulously arranged. Mr Mun-Chee dealt mostly in antique books; first editions of books, long forgotten, books one hardly ever encountered anymore. There were sixteen editions of Jane Eyre, twenty-two of The Pickwick Papers, and fifty of The Pilgrim's Progress. It was not famous, but it was unique; customers barely ever walked in, as it was so hidden away in a run-down neighborhood. Tabby, the black Tom, my only possession, and I, were only disturbed five times that we spent there. And we spent nearly an entire year at the shop.\nThe shop was my sanctuary. After the daily ordeal of school, I invariably called out to Tabby and set out for the shop, to read, read, read, with Tabby curled up around my legs.",
+      "question": "The author was 'only disturbed five times' refers to the fact that_____",
+      "options": [
+        "very few customers walked in",
+        "the shop was 'another world'",
+        "too many books were piled up",
+        "it was in a run-down neighborhood"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 10,
+      "passage": "This is a story from long ago, when the last remaining traces of the British still lurked in their old haunts among the pristine Himalayan hills of Darjeeling. These were the early fifties, in other words.\nI would spend entire days at a small, dusty bookshop with a faded, green sign over it- a sign painted with gold letters that said: \"Mr Mun-Chee's Books.\" The paint was chipped at many places; you could barely see the second 's'. The shabby old shop was located in a cul-de-sac, a few hundred meters away from my own home. But inside, it was another world. On the floor stood staggering, towering piles of books, yellowed and aged, and the shelves lining all the walls were crammed with journals, lexicons and biographies, dramas, each laboriously cataloged and meticulously arranged. Mr Mun-Chee dealt mostly in antique books; first editions of books, long forgotten, books one hardly ever encountered anymore. There were sixteen editions of Jane Eyre, twenty-two of The Pickwick Papers, and fifty of The Pilgrim's Progress. It was not famous, but it was unique; customers barely ever walked in, as it was so hidden away in a run-down neighborhood. Tabby, the black Tom, my only possession, and I, were only disturbed five times that we spent there. And we spent nearly an entire year at the shop.\nThe shop was my sanctuary. After the daily ordeal of school, I invariably called out to Tabby and set out for the shop, to read, read, read, with Tabby curled up around my legs.",
+      "question": "The author felt 'at home' in the shop as it",
+      "options": [
+        "had all varieties of books",
+        "was unique",
+        "was situated near his house",
+        "was his sanctuary"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 11,
+      "passage": "This is a story from long ago, when the last remaining traces of the British still lurked in their old haunts among the pristine Himalayan hills of Darjeeling. These were the early fifties, in other words.\nI would spend entire days at a small, dusty bookshop with a faded, green sign over it- a sign painted with gold letters that said: \"Mr Mun-Chee's Books.\" The paint was chipped at many places; you could barely see the second 's'. The shabby old shop was located in a cul-de-sac, a few hundred meters away from my own home. But inside, it was another world. On the floor stood staggering, towering piles of books, yellowed and aged, and the shelves lining all the walls were crammed with journals, lexicons and biographies, dramas, each laboriously cataloged and meticulously arranged. Mr Mun-Chee dealt mostly in antique books; first editions of books, long forgotten, books one hardly ever encountered anymore. There were sixteen editions of Jane Eyre, twenty-two of The Pickwick Papers, and fifty of The Pilgrim's Progress. It was not famous, but it was unique; customers barely ever walked in, as it was so hidden away in a run-down neighborhood. Tabby, the black Tom, my only possession, and I, were only disturbed five times that we spent there. And we spent nearly an entire year at the shop.\nThe shop was my sanctuary. After the daily ordeal of school, I invariably called out to Tabby and set out for the shop, to read, read, read, with Tabby curled up around my legs.",
+      "question": "Mr Mun-Chee's shop was not a new shop as",
+      "options": [
+        "it was dusty",
+        "its paint was chipped",
+        "it was shabby",
+        "it had a green sign"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 12,
+      "passage": "This is a story from long ago, when the last remaining traces of the British still lurked in their old haunts among the pristine Himalayan hills of Darjeeling. These were the early fifties, in other words.\nI would spend entire days at a small, dusty bookshop with a faded, green sign over it- a sign painted with gold letters that said: \"Mr Mun-Chee's Books.\" The paint was chipped at many places; you could barely see the second 's'. The shabby old shop was located in a cul-de-sac, a few hundred meters away from my own home. But inside, it was another world. On the floor stood staggering, towering piles of books, yellowed and aged, and the shelves lining all the walls were crammed with journals, lexicons and biographies, dramas, each laboriously cataloged and meticulously arranged. Mr Mun-Chee dealt mostly in antique books; first editions of books, long forgotten, books one hardly ever encountered anymore. There were sixteen editions of Jane Eyre, twenty-two of The Pickwick Papers, and fifty of The Pilgrim's Progress. It was not famous, but it was unique; customers barely ever walked in, as it was so hidden away in a run-down neighborhood. Tabby, the black Tom, my only possession, and I, were only disturbed five times that we spent there. And we spent nearly an entire year at the shop.\nThe shop was my sanctuary. After the daily ordeal of school, I invariably called out to Tabby and set out for the shop, to read, read, read, with Tabby curled up around my legs.",
+      "question": "The word 'Lexicon' means: ---",
+      "options": [
+        "semantics",
+        "syntax",
+        "dictionary",
+        "phonetics"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Rearrange the following parts into a meaningful sentence:\n(A) narratives, often capturing royal, religious and nature scenes,\n(B) vibrant colours, offer a unique glimpse into historical and cultural\n(C) with a precision that makes each piece a work of art in itself\n(D) miniature paintings, known for their intricate details and\nChoose the correct answer from the options given below:",
+      "options": [
+        "(D), (B), (A), (C)",
+        "(D), (A), (B), (C)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Fill in the blank with the correct option:\nI asked many people the way to the station but ____ of them had any clue about it.",
+      "options": [
+        "none",
+        "some",
+        "few",
+        "everyone"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Select the option closest in meaning to the underlined word:\n'You can't enter the building without showing your identity card', said the officious little man at the reception door.",
+      "options": [
+        "Intrusive",
+        "Impetuous",
+        "Vicious",
+        "Respectful"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Fill in the blank with the correct word from the given options:\nResearch has proved the significance of leading a structured life with enormous evidence to prove that mental fatigue can actually ______ life.",
+      "options": [
+        "produce",
+        "curtail",
+        "prolong",
+        "procure"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Rearrange the following parts into a meaningful sentence:\n(A) proportions, due to the adoption of urban\n(B) vitamin D deficiency, driven to an epidemic\n(C) as stress fractures and neurological issues\n(D) lifestyles result in severe symptoms, such\nChoose the correct answer from the options given below:",
+      "options": [
+        "(C), (B), (A), (D)",
+        "(D), (B), (A), (C)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Rearrange the following parts to make a meaningful sentence:\n(A) role in scavenging dead organic materials and diseased\n(B) population as well as aquatic plants and weeds\n(C) according to environmentalists, the turtle plays a significant\n(D) fish in the river, thereby controlling the fish\nChoose the correct answer from the options given below:",
+      "options": [
+        "(B), (D), (A), (C)",
+        "(A), (B), (C), (D)",
+        "(C), (A), (D), (B)",
+        "(D), (B), (C), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Fill in the blanks in List-I with the appropriate phrasal verbs from List-II:\nList-I | List-II\n(Sentences) | (Phrasal verbs)\n--- | ---\n(A) It is possible to ______ any job interview by just talking about your interests. | (I) get down\n(B) It appears that the temperature will soon ______ to zero. | (II) get by\n(C) In some organisations you never ______ the position for which you were hired. | (III) get back\n(D) I have to ______ to London to complete my project that is now long overdue.. | (IV) get beyond\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) (II), (B) (I), (C) (IV), (D) - (III)",
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) (I), (B) (II), (C) - (IV), (D) - (III)",
+        "(A) (III), (B) - (IV), (C) (I), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Complete the sentences given in List-I with the appropriate expressions from List-II:\nList-I | List-II\n(Sentences) | (Expressions)\n--- | ---\n(A) Her replies to the questions put to him, ______ rudeness. | (I) resolved on\n(B) She had strong reservations about his plan but not wanting to discourage him, she ______ it. | (II) embarked on\n(C) They decided to think through the implications of their course of action before they ______ it. | (III) bordered on\n(D) He ______ making one more attempt at passing his final in Mathematics. | (IV) concurred with\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (III), (B) - (IV), (C) - (II), (D) - (I)",
+        "(A) - (III), (B) - (I), (C) - (II), (D) - (IV)",
+        "(A) - (IV), (B) - (II), (C) - (III), (D) - (I)",
+        "(A) - (I), (B) - (III), (C) - (IV), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Select the word closest in meaning to the word Narcissism-",
+      "options": [
+        "Meanness",
+        "Self-love",
+        "Modesty",
+        "Magnanimity"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Fill in the blank with the correct word from the options given below:\nThe king ________ the throne voluntarily.",
+      "options": [
+        "accessed",
+        "adopted",
+        "abdicated",
+        "abided"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Fill in the blanks in List-I with the appropriate homonyms from List-II :\nList-1 | List-II\n(Sentences) | (Homonyms)\n(A) The team was forced to _______ the machine for transportation. | (I) descent\n(B) Her attempts to _______ her true feelings were unsuccessful. | (II) dissent\n(C) The plane's _______ was delayed due to bad weather. | (III) disassemble\n(D) He was criticised for voicing his _______ during the debate. | (IV) dissemble\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Select the appropriate word from the given options to complete the following sentence:\nThe artist struggled with ________ the perfect shade of blue for the sky on his palette.",
+      "options": [
+        "affecting",
+        "creating",
+        "adjusting",
+        "extracting"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Rearrange the given parts to form a meaningful sentence:\n(A) and strengthens economic self-reliance\n(B) manufacturing, creates jobs, encourages\n(C) make in India promotes local\n(D) innovation, attracts global investments\nChoose the correct answer from the options given below:",
+      "options": [
+        "(D), (C), (B), (A)",
+        "(A), (D), (C), (B)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Choose the antonym for Loquacity from the options given below:",
+      "options": [
+        "Impetuosity",
+        "Frivolity",
+        "Taciturnity",
+        "Superfluity"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Select the synonym of the given word:\nSporadic",
+      "options": [
+        "Irregular",
+        "Consistent",
+        "Confident",
+        "Obscure"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Fill in the blank with the suitable word from the options given below:\nThe company's growth was _________ by the adverse change in the market regulations.",
+      "options": [
+        "augumented",
+        "facilitated",
+        "propelled",
+        "hindered"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Rearrange the following parts into a meaningful sentence:\n(A) of minds of contemporary times\n(B) this volume is a rich collection of the best\n(C) cutting across boundaries and gender\n(D) of insights and thoughts of the greatest\nChoose the correct answer from the options given below:",
+      "options": [
+        "(B), (A), (C), (D)",
+        "(B), (D), (A), (C)",
+        "(D), (B), (A), (C)",
+        "(D), (B), (C), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Rearrange the following parts into a meaningful sentence:\n(A) craftsmanship and profound spiritual depth, features\n(B) ancient Indian architecture, celebrated for its intricate\n(C) iconic temples, stupas, and forts that showcase\n(D) a blend of artistic brilliance and advanced engineering\nChoose the correct answer from the options given below:",
+      "options": [
+        "(C), (A), (B), (D)",
+        "(B), (A), (D), (C)",
+        "(B), (A), (C), (D)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Select the most appropriate option to fill in the blank in the following sentence:\nThe ______ rumble of the thunder hinted at the approaching danger, filling the air with a sense of unease.",
+      "options": [
+        "pretentious",
+        "contentious",
+        "tenuous",
+        "portentous"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Match the proverbs in List-I with their meanings in List-II:\nList-I | List-II\n(Proverbs) | (Meanings)\n--- | ---\n(A) It's an ill bird that fouls its own nest | (I) People often blame their equipments for their failure or incompetence\n(B) Never look a gift horse in the mouth | (II) People can have perfect intentions and still act wrongly or inappropriately\n(C) The bad workman blames his tools | (III) Only a bad person would do something to harm his family or friends\n(D) The road to hell is paved with good intentions | (IV) Never be ungrateful or critical of something that you have received as a gift or obtained by chance\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (IV), (B) - (I), (C) - (III), (D) - (II)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (II), (B) - (I), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (III), (C) - (IV), (D) - (II)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Choose the correct antonym for 'Infallible' from the options given below:",
+      "options": [
+        "Unerring",
+        "Flawed",
+        "Impeccable",
+        "Explicable"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Fill in the blank with the correct word from the options given below:\nDespite his best efforts, the team's failure was_____, given their lack of preparation.",
+      "options": [
+        "inevitable",
+        "avoidable",
+        "improbable",
+        "optional"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Select the word opposite in meaning to the given word:\nNovice",
+      "options": [
+        "Amateur",
+        "Expert",
+        "Artist",
+        "Priest"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Complete the sentences given in List-I with the appropriate Phrasal verbs from List-II:\nList-I | List-II\n(Sentences) | (Phrasal Verbs)\n(A) The evidence presented in the trial will certainly _____ his claims of innocence. | (I) beat out\n(B) The storm began to _____ on the city, leaving behind widespread damage and power outages. | (II) bear on\n(C) The small start-up managed to _____ its larger competitors by offering more innovative solutions and better customer service. | (III) bear out\n(D) The new research findings could _____ our understanding of the disease and lead to better treatment options. | (IV) beat down\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Choose the correct antonym for 'Acquittal' from the options given below:",
+      "options": [
+        "confession",
+        "conviction",
+        "consent",
+        "concord"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Identify the word closest in meaning to the word Plaintive-",
+      "options": [
+        "Joyful",
+        "Peaceful",
+        "Mournful",
+        "Triumphant"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Match the words given in List-I with the definitions from List-II:\nList-I | List-II\n(Words) | (Definitions)\n(A) Ophthalmologist | (I) A dentist who treats problems related to teeth and jaws\n(B) Cardiologist | (II) A doctor who studies and treats kidney diseases\n(C) Nephrologist | (III) A doctor who studies and treats diseases of the heart\n(D) Orthodontist | (IV) A doctor who studies and treats diseases of the eyes\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)",
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Fill in the blanks in the sentences given in List-I with the appropriate idioms from List-II:\nList-I(Sentences) | List-II(Idioms)\n(A) We had to seek the intervention of his wife to ______ after he got into an altercation with the neighbours. | (I) chew the fat\n(B) With so many apps launching every day, good mobile games have become ______. It's hard to find one that stands out. | (II) read the riot act\n(C) After a long week at work, we planned to ______ with old friends and reminisce about good times over the weekend. | (III) pour oil on troubled waters\n(D) The manager had to ______ to the team for their constant delay in submitting the reports warning them that it wouldn't be tolerated anymore. | (IV) a dime a dozen\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (IV), (B) - (II), (C) - (III), (D) - (I)",
+        "(A) - (I), (B) - (IV), (C) - (II), (D) - (III)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 41,
+      "question": "Select the verb form that most appropriately completes the following sentence:\nMy sister ___________ me once or twice since the time she moved to Athens.",
+      "options": [
+        "was messaging",
+        "has messaged",
+        "has been messaging",
+        "had messaged"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 42,
+      "question": "Identify the word closest in meaning to the underlined word: My boss is a fraudulent character.",
+      "options": [
+        "honest",
+        "innocent",
+        "transparent",
+        "deceptive"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 43,
+      "question": "Fill in the blanks in the sentences given in List-I with the appropriate words from List-II:\nList-I | List-II\n(Sentences) | (Words)\n(A) The word home often _______ warmth and security. | (I) denotes\n(B) Years of playing guitar gave her a large _______ on her fingers. | (II) callous\n(C) In grammar, an asterisk often _______ a footnote. | (III) connotes\n(D) Ignoring the beggar on the street was a _______ act. | (IV) callus\nChoose the correct answer from the options given below:\nFill in the blanks in the sentences given in List-I with the appropriate words from List-II:",
+      "options": [
+        "(A) - (II), (B) - (III), (C) - (I), (D) - (IV)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (III), (B) - (IV), (C) - (II), (D) - (I)",
+        "(A) - (I), (B) - (IV), (C) - (II), (D) - (III)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 44,
+      "question": "Rearrange the following parts into a meaningful sentence:\n(A) the writer lived and worked\n(B) lack of substantial evidence\n(C) the exact period in which\n(D) cannot be ascertained due to\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A), (C), (B), (D)",
+        "(C), (D), (B), (A)",
+        "(C), (A), (D), (B)",
+        "(A), (B), (D), (C)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 45,
+      "question": "Choose the most appropriate antonym for Vitiate from the options given below:",
+      "options": [
+        "Debase",
+        "Activate",
+        "Avenge",
+        "Offend"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 46,
+      "question": "Complete the sentences given in List-I with the appropriate prepositions from List-II:\nList-I | List-II\n(Sentences) | (Prepositions)\n(A) The case was put ______ the judge. | (I) across\n(B) She is suffering ______ fever. | (II) before\n(C) A jeep hit him while he was going ______ the main road. | (III) among\n(D) He is not popular ______ the students. | (IV) from\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (I), (B) - (IV), (C) - (III), (D) - (II)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)",
+        "(A) - (III), (B) - (II), (C) - (IV), (D) - (I)",
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 47,
+      "question": "Rearrange the following parts into a meaningful sentence:\n(A) share a common broad template, there are\n(B) someone is prone to certain diseases, or has a particular hair colour\n(C) although most of the letters in our DNA are identical, and\n(D) also a lot of person-specific changes in them, due to which\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A), (D), (C), (B)",
+        "(B), (D), (A), (C)",
+        "(B), (A), (C), (D)",
+        "(C), (A), (D), (B)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 48,
+      "question": "Fill in the blank with the correct word from the options given below:\nFilm stars and models are known for their ________ style.",
+      "options": [
+        "superior",
+        "frugal",
+        "taciturn",
+        "flamboyant"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 49,
+      "question": "Select the most appropriate option to fill in the blank in the following sentence:\nThe manager asked if they ______ complete the report by the end of the week.",
+      "options": [
+        "will",
+        "could",
+        "would",
+        "should"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 50,
+      "question": "Match the words given in List-I with their meanings given in List-II:\nList-I | List-II\n(Words) | (Meanings)\n--- | ---\n(A) Divergent | (I) used to describe differences when one might be deceived by similarities\n(B) Discrete | (II) often used for contrasting opinions or ideas\n(C) Diverse | (III) used of different types of something\n(D) Distinct | (IV) different and separate, not overlapping\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (I), (B) - (III), (C) - (IV), (D) - (II)",
+        "(A) - (II), (B) - (IV), (C) - (III), (D) - (I)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        2
+      ]
+    }
+  ]
+}

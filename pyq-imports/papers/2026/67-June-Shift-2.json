@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "67 June Shift 2",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Fill in the blank with the most appropriate word from the options given:\nThe _________ news dampened the wedding festivities.",
+      "options": [
+        "dismal",
+        "dilapidated",
+        "judicious",
+        "buoyant"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Rearrange the following parts of a sentence to complete the given prompt:\nIndia has been a land-----\n(A) but in the sense that learning has always been highly valued\n(B) not indeed in the sense that education has been universal\n(C) and the learned man has been held in high esteem\n(D) of learning throughout the ages",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(D), (B), (A), (C)",
+        "(B), (C), (D), (A)",
+        "(B), (D), (C), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Match the words given in List-I with their meanings in List-II.\nList-I | List-II\n(A) hold down | (I) to remain strong\n(B) hold against | (II) to prevent somebody from moving, using force\n(C) hold up | (III) to wait\n(D) hold on | (IV) past events to have a negative influence on one's present",
+      "options": [
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (III), (B) - (II), (C) - (IV), (D) - (I)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Identify the most appropriate figure of speech used in the given phrase:\n'Little sorrows sit and weep'",
+      "options": [
+        "Hyperbole",
+        "Metaphor",
+        "Irony",
+        "Personification"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Choose the correct antonym for the word INNOCUOUS from the options given",
+      "options": [
+        "Wholesome",
+        "Harmful",
+        "Salutary",
+        "Innocent"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Fill in the blanks given in List-I with the appropriate words given in List-II\nList-I | List-II\nSentences | Words\n(A) I aimed well but____ could not achieve a presentable goal. | (I) hardly\n(B) Our parents were ______overprotective towards us. | (II) unfortunately\n(C) My teenage daughter_____believes me when I tell her of the kind of sheltered life I lived in our times. | (III) always\n(D) She _____thinks I am making it up although she never openly says so. | (IV) probably",
+      "options": [
+        "(A) - (III), (B) - (II), (C) - (IV), (D) - (I)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (II), (B) - (III), (C) - (I), (D) - (IV)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Complete the sentences given in List-I with appropriate words given in List-II\nList-I | List-II\nSentences | Words\n(A) The edited version of her article is indistinguishable________her first version. | (I) with\n(B) I just don't feel any affinity _________ his prose. | (II) to\n(C) Her ideas are not all that dissimilar _____ mine. | (III) for\n(D) It would be wrong to mistake his diffidence _________ his arrogance. | (IV) from",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Fill in the blank with the correctly spelled word from the options given:\nTo alter the original markings of the music composer would be a _________act.",
+      "options": [
+        "sacrilegious",
+        "sacreligious",
+        "sacriligious",
+        "sacrilegeous"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Fill in the blank with the appropriate word :\nYou have played a great role, for_____your help I possibly would have landed myself in a problem.",
+      "options": [
+        "unless",
+        "after",
+        "without",
+        "despite"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Choose the correct reported construction of the given sentence:\nRohit said to me, \"Where were you last night ? I had to keep awake till midnight for you!\"\n(A) Rohit asked me where had I been the previous night and complained that he had been kept awake till midnight for me.\n(B) Rohit questioned me about my whereabouts of the night before and shouted that he was awake till midnight for him.\n(C) Rohit enquired where I was the last night and exclaimed that he kept awake till midnight for me.\n(D) Rohit asked me where I am going for the night and if he should keep awake for him tim till midnight.",
+      "options": [
+        "(A) only",
+        "(A), and (B) only",
+        "(A), and (C) only",
+        "(C) and (D) only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Choose the most appropriate word from the options to complete the following sentence:\nHis _________skills could electrify an audience and bring them cheering to their feet.",
+      "options": [
+        "writing",
+        "sculpting",
+        "oratorical",
+        "organisational"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Choose the correct option to complete the statement given below:\nThe new education policy provides a useful_____for the planners to remove illiteracy.",
+      "options": [
+        "break in",
+        "break away",
+        "break up",
+        "break through"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Identify the correct one word for the following expression:\nOne who speaks many languages-",
+      "options": [
+        "Philistine",
+        "Polyglot",
+        "Recluse",
+        "Gourmet"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Choose the correct option to complete the given sentence:\nThe workers _________to keep the factory running.",
+      "options": [
+        "lived like fighting cocks",
+        "became tough nuts",
+        "put their shoulder to the wheel",
+        "faced the music"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Fill in the blank with the most appropriate word from the options:\nHer concern for the poor and homeless is truly_______.",
+      "options": [
+        "desirable",
+        "laudable",
+        "honourable",
+        "horrible"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Rearrange the following phrases in the correct sequence to make a meaningful sentence:\n(A) provide opportunities and increase possibilities to\n(B) telemedicine is one way\n(C) efectively use available human and material resources\n(D) of practising medicine which may",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(A), (D), (C), (B)",
+        "(B), (D), (A), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Choose the most appropriate word which conveys the meaning of the given phrase:\nOne who is greedy-",
+      "options": [
+        "Vulturine",
+        "Avaricious",
+        "Carnivorous",
+        "Omnivorous"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Choose a word that best replaces the underlined expression in the following sentence:\nMost students find it difficult to work with Rivaan as he is too fastidious about minor details or rules.",
+      "options": [
+        "pedantic",
+        "peddler",
+        "preposterous",
+        "precinct"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Choose the correct antonym for the word -UNCOUTH from the given options:",
+      "options": [
+        "Awkward",
+        "Vulgar",
+        "Distinguished",
+        "Inelegant"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Choose the most appropriate passive construction of the given sentence:\nI expected him to give us financial aid.\n(A) It may be expected by me that he will give us finacial aid.\n(B) He may be expected to give us financial aid.\n(C) It was expected of him to give us financial aid.\n(D) Let it be expected that he would give me financial aid.",
+      "options": [
+        "(A) only",
+        "(B) only",
+        "(C) only",
+        "(D) only"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Fill in the blank with the most appropriate word from the options :\nThe music teacher _________ appreciated the students' performance even though they practised a lot.",
+      "options": [
+        "rather",
+        "greatly",
+        "seldom",
+        "later"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Choose the word from the options which is closest in meaning to the given word: BLITHELY",
+      "options": [
+        "Grimly",
+        "Hopefully",
+        "Cheerfully",
+        "Lazily"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Rearrange the phrases in the correct sequence to complete the prompt into a meaningful sentence:\nBiotechnology describes---\n(A) basic level so that they develop some specific properties\n(B) by means of which life-forms can be manipulated and altered at the most\n(C) a number of powerful techniques,\n(D) which include many recently developed ones",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(A), (C), (B), (D)",
+        "(B), (C), (A), (D)",
+        "(C), (D), (B), (A)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Complete the sentences given in List-I by choosing the correct option given in List-II.\nList-I | List-II\nSentences | Phrasal Verbs\n(A) After the rain, the weather ____and the sun came out. | (I) cleared away\n(B) It's time your toys were______ for the night. | (II) clung to\n(C) He _____with all the money and left her with the kids. | (III) cleared up\n(D) He _________ the belief that Raman was totally innocent. | (IV) cleared out",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)",
+        "(A) - (IV), (B) - (II), (C) - (I), (D) - (III)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Fill in the blank with the most appropriate option to complete the sentence:\nHe used to pray everyday, believing that as long as he_____ so he would be safe.",
+      "options": [
+        "is doing",
+        "does",
+        "did",
+        "will do"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Fill in the blanks given in List-I by choosing the appropriate options given in List-II\nList-I | List-II\nSentences | Options\n(A) Everyday Naresh__ home for the morning walk at 5am. | (I) being left\n(B)Yesterday Naresh___ at 5pm so as not to miss the office bus . | (II) has been leaving\n(C) The manager noticed that Naresh___ the office early for almost a month now. | (III) leaves\n(D) Naresh panicked on _____alone in the office to manage the affairs for an hour. | (IV) left",
+      "options": [
+        "(A) - (II), (B) - (I), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (IV), (C) - (II), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (II), (D) - (I)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Choose the most appropriate word to complete the following sentence.\nThe management was kind enough to _________ to some of the demands of the workers.",
+      "options": [
+        "adapt",
+        "adopt",
+        "accede",
+        "exceed"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Match the idioms given in List-I with the most appropriate meanings given in List-II\nList-I | List-II\nIdioms | Meanings\n(A) With flying colours | (I) To be openly at variance with what is usual or accepted\n(B) Fly off the handle | (II) To achieve something with distinction\n(C) Fly a kite | (III) To lose one's temper suddenly\n(D) Fly in the face of | (IV) To try something to test public opinion",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (III), (B) - (II), (C) - (I), (D) - (IV)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Fill in the blanks in the sentences given in List-I with the correct words given in List-II\nList-I | List-II\nSentences | Words\n(A) Do not hanker _____worldly pleasures. | (I) off\n(B) The police got into action and cordoned____the area. | (II) of\n(C) He is being accused ___ theft. | (III) after\n(D) If you persist in telling lies to me, I shall sue you___slander. | (IV) for",
+      "options": [
+        "(A) - (IV), (B) - (II), (C) - (I), (D) - (III)",
+        "(A) - (III), (B) - (I), (C) - (II), (D) - (IV)",
+        "(A) - (I), (B) - (III (C) - (IV), (D) - (II)",
+        "(A) - (II), (B) - (IV), (C) - (III), (D) - (I)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Choose the meaning of the idiom used in the following sentence:\nThe boy had a nice holiday, but the landlord's rebuke took the gilt off the gingerbread.",
+      "options": [
+        "upset the mood",
+        "spoilt the taste of the ginger bread",
+        "rendered it more charming",
+        "made it brown in colour"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Choose the correct option to complete the following sentence:\nThe higher you go, the more difficult it_____ to breathe.",
+      "options": [
+        "has become",
+        "becomes",
+        "was becoming",
+        "became"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Choose the correctly spelled word from the options given:",
+      "options": [
+        "Exagerate",
+        "Exadgerate",
+        "Exaggerate",
+        "Exeggerate"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Identify the figure of speech used in the following sentence:\nRohini has made all of us so proud with her accomplishments that she is the star of our family in a true sense.",
+      "options": [
+        "Hyperbole",
+        "Simile",
+        "Metaphor",
+        "Irony"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Choose the correct synonym of GARRULOUS from the options given below -",
+      "options": [
+        "Talkative",
+        "Reserved",
+        "Reticent",
+        "Tactiturn"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Complete the sentence with the most appropriate option from the given phrases:\nAlthough Ram finished the task well before time___________to anyone.",
+      "options": [
+        "and he didn't disclose it",
+        "so he didn't disclose it",
+        "still he didn't disclose it",
+        "yet he didn't disclose it"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Choose the most appropriate opposite of the underlined word from the options given below:\nBeing contrite is not enough to spare you from detention if you are caught skipping class.",
+      "options": [
+        "appealing",
+        "unapologetic",
+        "concise",
+        "lugubrious"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Rearrange the following phrases in the correct sequence to make a meaningful sentence:\n(A) the largest known rodent have determined that\n(B) bite was as strong as a tiger's\n(C) the prehistoric herbivore's front\n(D) scientists analysing the skull of",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(D), (A), (C), (B)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Rearrange the following phrases in the correct sequence to make a meaningful sentence:\n(A) and had to remain content with\n(B) inspite of the boom in the market the paper\n(C) dealer could not push up his sales\n(D) the volume of sale lower than the previous year",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(A), (C), (D) (B)",
+        "(B), (C) (A), (D)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Choose the sentences where the bold word is used correctly:\n(A)They use mercury lamps to lighten the streets\n(B)The sudden lighting was followed by a loud rumble of thunder.\n(C) You must be careful while lightening the match.\n(D) Everyone praised the extravagant lighting arrangements at the function.",
+      "options": [
+        "(A) and (D) only",
+        "(B) and (D) only",
+        "((B) and (C) only",
+        "(A) and (C) only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Choose the word that is nearest in meaning to the underlined word:\nThe umpires who defer the judgement are not very popular with the cricket fans.",
+      "options": [
+        "stimulate",
+        "hasten",
+        "protract",
+        "expedite"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "The rainbow lizard is a common and conspicous lizard. The mature male has an orange head and a brown, blue or black body. The middle section of the tail is also orange but ends in a black tip.The female is less brightly coloured; she has a brown head with green markings, a fawn body with brown patches down the back and yellow markings on the flanks, The male, about 30 cm long including 17 cm long tail, is longer than the female and often twice as heavy. Young males, not yet in possession of territory are indistiguishable by their colour from females. In both sexes rapid colour change, can take place, by redistribution of black pigment in special cells, the chromatophores, in the skin. When the male is captured or handled or when he is fighting in defence of his territory, the orange colour in his head and tail turns to brown in 30 seconds and may revert to its original state after 3 to 4 minutes. The outer layer of the skin is shed two or three times a year.\nAt sunrise the lizards emerge from their roosting areas: they lie motionless on the vertical walls and bask in the sun. After 10-20 minutes of basking, the lizards move, one by one, down the wall and disappear into vegetation to catch insects, though they emerge from time to time and remain motionless in the sun. The intermittent basking is very important for their activities; the rate of chemical reaction in the body is increased with a rise in temperature, which enables muscle contraction, nervous conduction, enzyme secretion etc. to proceed more rapidly so that the lizard is more active in catching insects or escaping from predators. By basking, the lizard can raise its body temperature to about 38 degree centigrade, 10-18 degree above that of the surrounding air. Body temperature of above 40 degree is liable to kill the lizard.",
+      "question": "Identify the word from the passage which means sporadic :",
+      "options": [
+        "intermittent",
+        "conspicuous",
+        "basking",
+        "revert"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "The rainbow lizard is a common and conspicous lizard. The mature male has an orange head and a brown, blue or black body. The middle section of the tail is also orange but ends in a black tip.The female is less brightly coloured; she has a brown head with green markings, a fawn body with brown patches down the back and yellow markings on the flanks, The male, about 30 cm long including 17 cm long tail, is longer than the female and often twice as heavy. Young males, not yet in possession of territory are indistiguishable by their colour from females. In both sexes rapid colour change, can take place, by redistribution of black pigment in special cells, the chromatophores, in the skin. When the male is captured or handled or when he is fighting in defence of his territory, the orange colour in his head and tail turns to brown in 30 seconds and may revert to its original state after 3 to 4 minutes. The outer layer of the skin is shed two or three times a year.\nAt sunrise the lizards emerge from their roosting areas: they lie motionless on the vertical walls and bask in the sun. After 10-20 minutes of basking, the lizards move, one by one, down the wall and disappear into vegetation to catch insects, though they emerge from time to time and remain motionless in the sun. The intermittent basking is very important for their activities; the rate of chemical reaction in the body is increased with a rise in temperature, which enables muscle contraction, nervous conduction, enzyme secretion etc. to proceed more rapidly so that the lizard is more active in catching insects or escaping from predators. By basking, the lizard can raise its body temperature to about 38 degree centigrade, 10-18 degree above that of the surrounding air. Body temperature of above 40 degree is liable to kill the lizard.",
+      "question": "Why do lizards spend so much time in the sun?",
+      "options": [
+        "To suddenly spring upon the insects",
+        "The heat stimulates the chemical reaction making them agile.",
+        "The heat helps them to change colours rapidly.",
+        "The heat lulls them to remain motionless attracting insects towards them."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "The rainbow lizard is a common and conspicous lizard. The mature male has an orange head and a brown, blue or black body. The middle section of the tail is also orange but ends in a black tip.The female is less brightly coloured; she has a brown head with green markings, a fawn body with brown patches down the back and yellow markings on the flanks, The male, about 30 cm long including 17 cm long tail, is longer than the female and often twice as heavy. Young males, not yet in possession of territory are indistiguishable by their colour from females. In both sexes rapid colour change, can take place, by redistribution of black pigment in special cells, the chromatophores, in the skin. When the male is captured or handled or when he is fighting in defence of his territory, the orange colour in his head and tail turns to brown in 30 seconds and may revert to its original state after 3 to 4 minutes. The outer layer of the skin is shed two or three times a year.\nAt sunrise the lizards emerge from their roosting areas: they lie motionless on the vertical walls and bask in the sun. After 10-20 minutes of basking, the lizards move, one by one, down the wall and disappear into vegetation to catch insects, though they emerge from time to time and remain motionless in the sun. The intermittent basking is very important for their activities; the rate of chemical reaction in the body is increased with a rise in temperature, which enables muscle contraction, nervous conduction, enzyme secretion etc. to proceed more rapidly so that the lizard is more active in catching insects or escaping from predators. By basking, the lizard can raise its body temperature to about 38 degree centigrade, 10-18 degree above that of the surrounding air. Body temperature of above 40 degree is liable to kill the lizard.",
+      "question": "The young male lizards are difficult to identify-",
+      "options": [
+        "as they have yet to mark their territory.",
+        "as they remain attached to their counterpart.",
+        "as they are yet to develop the colour cells in their outer skin.",
+        "as the young male and female lizard weigh the same."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "The rainbow lizard is a common and conspicous lizard. The mature male has an orange head and a brown, blue or black body. The middle section of the tail is also orange but ends in a black tip.The female is less brightly coloured; she has a brown head with green markings, a fawn body with brown patches down the back and yellow markings on the flanks, The male, about 30 cm long including 17 cm long tail, is longer than the female and often twice as heavy. Young males, not yet in possession of territory are indistiguishable by their colour from females. In both sexes rapid colour change, can take place, by redistribution of black pigment in special cells, the chromatophores, in the skin. When the male is captured or handled or when he is fighting in defence of his territory, the orange colour in his head and tail turns to brown in 30 seconds and may revert to its original state after 3 to 4 minutes. The outer layer of the skin is shed two or three times a year.\nAt sunrise the lizards emerge from their roosting areas: they lie motionless on the vertical walls and bask in the sun. After 10-20 minutes of basking, the lizards move, one by one, down the wall and disappear into vegetation to catch insects, though they emerge from time to time and remain motionless in the sun. The intermittent basking is very important for their activities; the rate of chemical reaction in the body is increased with a rise in temperature, which enables muscle contraction, nervous conduction, enzyme secretion etc. to proceed more rapidly so that the lizard is more active in catching insects or escaping from predators. By basking, the lizard can raise its body temperature to about 38 degree centigrade, 10-18 degree above that of the surrounding air. Body temperature of above 40 degree is liable to kill the lizard.",
+      "question": "The rapid colour change in the rainbow lizard can be attributed to-",
+      "options": [
+        "marking of the territory",
+        "redistribution of chromatophores",
+        "redistribution of black pigment in chromatophores",
+        "redistribution of orange pigment to brown pigment"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "The rainbow lizard is a common and conspicous lizard. The mature male has an orange head and a brown, blue or black body. The middle section of the tail is also orange but ends in a black tip.The female is less brightly coloured; she has a brown head with green markings, a fawn body with brown patches down the back and yellow markings on the flanks, The male, about 30 cm long including 17 cm long tail, is longer than the female and often twice as heavy. Young males, not yet in possession of territory are indistiguishable by their colour from females. In both sexes rapid colour change, can take place, by redistribution of black pigment in special cells, the chromatophores, in the skin. When the male is captured or handled or when he is fighting in defence of his territory, the orange colour in his head and tail turns to brown in 30 seconds and may revert to its original state after 3 to 4 minutes. The outer layer of the skin is shed two or three times a year.\nAt sunrise the lizards emerge from their roosting areas: they lie motionless on the vertical walls and bask in the sun. After 10-20 minutes of basking, the lizards move, one by one, down the wall and disappear into vegetation to catch insects, though they emerge from time to time and remain motionless in the sun. The intermittent basking is very important for their activities; the rate of chemical reaction in the body is increased with a rise in temperature, which enables muscle contraction, nervous conduction, enzyme secretion etc. to proceed more rapidly so that the lizard is more active in catching insects or escaping from predators. By basking, the lizard can raise its body temperature to about 38 degree centigrade, 10-18 degree above that of the surrounding air. Body temperature of above 40 degree is liable to kill the lizard.",
+      "question": "Why do rainbow lizards follow an intermittent basking routine during the day?",
+      "options": [
+        "They keep storing the food in the shade.",
+        "To monitor their roosting areas.",
+        "To monitor their body temperature.",
+        "To activate their chromatophores cells."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "For my own part, I have ever gained the most profit, and the most pleasure also, from the books which have made me think the most; and, when the difficulties have once been overcome, these are the books which have stuck the deepest root, not only in my memory and understanding but likewise in my affections. For this point too should be taken into account. We won't think slightly of that which it costs us a slight effort to win. The more a book makes us think over, the more satisfaction we get from that. When a maiden is too forward, her admirer deems it time to draw back.\nIf you would fertilise the mind, the plough must be driven over and through it. The gliding of wheels is easier and faster, but only makes it harder and more barren. Above all, in the present age of light reading, that is, of reading hastily, thoughtlessly, indiscriminately, unfruitfully, when most books are forgotten as soon as they are finished, and very many sooner, it is well if something heavier is cast now and then into the midst of the literary public. This may scare and repel the weak; it will rouse and attract the stronger and increase their strength by making them exert it. In the sweat of the brow, it is the mind as well as the body to eat its bread.",
+      "question": "What does the last sentence, 'In the sweat of the brow, it is the mind as well as the body to eat its bread.' mean?",
+      "options": [
+        "Sweating is important for shaping the brow.",
+        "The perfection of physical and mental faculties is achieved through exercise.",
+        "Eating bread is essential for maintaining physical and mental well-being.",
+        "Sweating kills the appetite and dulls the brain."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "For my own part, I have ever gained the most profit, and the most pleasure also, from the books which have made me think the most; and, when the difficulties have once been overcome, these are the books which have stuck the deepest root, not only in my memory and understanding but likewise in my affections. For this point too should be taken into account. We won't think slightly of that which it costs us a slight effort to win. The more a book makes us think over, the more satisfaction we get from that. When a maiden is too forward, her admirer deems it time to draw back.\nIf you would fertilise the mind, the plough must be driven over and through it. The gliding of wheels is easier and faster, but only makes it harder and more barren. Above all, in the present age of light reading, that is, of reading hastily, thoughtlessly, indiscriminately, unfruitfully, when most books are forgotten as soon as they are finished, and very many sooner, it is well if something heavier is cast now and then into the midst of the literary public. This may scare and repel the weak; it will rouse and attract the stronger and increase their strength by making them exert it. In the sweat of the brow, it is the mind as well as the body to eat its bread.",
+      "question": "What does the author mean by this, \"We won't think slightly of that which it costs us a slight effort to win.\"",
+      "options": [
+        "What is easily available loses its value.",
+        "What requires effort to win is slighted by us.",
+        "What costs us pushes us back.",
+        "What is difficult to get makes us think slightly."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "For my own part, I have ever gained the most profit, and the most pleasure also, from the books which have made me think the most; and, when the difficulties have once been overcome, these are the books which have stuck the deepest root, not only in my memory and understanding but likewise in my affections. For this point too should be taken into account. We won't think slightly of that which it costs us a slight effort to win. The more a book makes us think over, the more satisfaction we get from that. When a maiden is too forward, her admirer deems it time to draw back.\nIf you would fertilise the mind, the plough must be driven over and through it. The gliding of wheels is easier and faster, but only makes it harder and more barren. Above all, in the present age of light reading, that is, of reading hastily, thoughtlessly, indiscriminately, unfruitfully, when most books are forgotten as soon as they are finished, and very many sooner, it is well if something heavier is cast now and then into the midst of the literary public. This may scare and repel the weak; it will rouse and attract the stronger and increase their strength by making them exert it. In the sweat of the brow, it is the mind as well as the body to eat its bread.",
+      "question": "The author seems to like and remember the books-",
+      "options": [
+        "which help in gaining profit",
+        "which bring a lot of happiness",
+        "which made him ponder",
+        "which lulled him to sleep"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "For my own part, I have ever gained the most profit, and the most pleasure also, from the books which have made me think the most; and, when the difficulties have once been overcome, these are the books which have stuck the deepest root, not only in my memory and understanding but likewise in my affections. For this point too should be taken into account. We won't think slightly of that which it costs us a slight effort to win. The more a book makes us think over, the more satisfaction we get from that. When a maiden is too forward, her admirer deems it time to draw back.\nIf you would fertilise the mind, the plough must be driven over and through it. The gliding of wheels is easier and faster, but only makes it harder and more barren. Above all, in the present age of light reading, that is, of reading hastily, thoughtlessly, indiscriminately, unfruitfully, when most books are forgotten as soon as they are finished, and very many sooner, it is well if something heavier is cast now and then into the midst of the literary public. This may scare and repel the weak; it will rouse and attract the stronger and increase their strength by making them exert it. In the sweat of the brow, it is the mind as well as the body to eat its bread.",
+      "question": "What kind of reading does the author subscribe to?",
+      "options": [
+        "Superficial reading",
+        "Random reading",
+        "Indiscriminate reading",
+        "Reflective reading"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "For my own part, I have ever gained the most profit, and the most pleasure also, from the books which have made me think the most; and, when the difficulties have once been overcome, these are the books which have stuck the deepest root, not only in my memory and understanding but likewise in my affections. For this point too should be taken into account. We won't think slightly of that which it costs us a slight effort to win. The more a book makes us think over, the more satisfaction we get from that. When a maiden is too forward, her admirer deems it time to draw back.\nIf you would fertilise the mind, the plough must be driven over and through it. The gliding of wheels is easier and faster, but only makes it harder and more barren. Above all, in the present age of light reading, that is, of reading hastily, thoughtlessly, indiscriminately, unfruitfully, when most books are forgotten as soon as they are finished, and very many sooner, it is well if something heavier is cast now and then into the midst of the literary public. This may scare and repel the weak; it will rouse and attract the stronger and increase their strength by making them exert it. In the sweat of the brow, it is the mind as well as the body to eat its bread.",
+      "question": "According to the author the mind can be fertilised-",
+      "options": [
+        "by skimming through books.",
+        "by cursorily going through books.",
+        "by intensively going through books.",
+        "by sailing through a book."
+      ],
+      "answer": [
+        3
+      ]
+    }
+  ]
+}

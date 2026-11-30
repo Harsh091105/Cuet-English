@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "22 May Shift 2",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Which of the following options does not use the idiom/proverb appropriately?\nShe thought deeply about a possible solution since she believed that where there's a will, there's a way.\n\"A stitch in time saves nine\", chimed the mother when she saw her daughter mend a hole in the sweater.\nHe carried a chip off the old block ever since the argument.\nThey broke the ice by warmly introducing the delegates attending the meeting.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Choose the option that does not use personification in the sentence.\nThe sun peeped into his room through the window.\nThe trees danced in the rain adding to the beauty of the moment.\nThe cat stealthily came out from the darkness.\nThe diary begged to be picked up and read.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Choose the correct option that carries the appropriate meaning of the underlined words.\nShe was completely taken in by his sob story.",
+      "options": [
+        "deceived",
+        "encouraged",
+        "uplifted",
+        "devoted"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Choose the options where the underlined words are used correctly.\n(A) To cease, to strive not, is my new motto.\n(B) A popular phrase exhorts us to be active and seize the day!\n(C) I was so angry, I wanted to cease him by his collar.\n(D) He wanted to seize the opportunity at the earliest.",
+      "options": [
+        "(A), (B) and (D) only",
+        "(A), (B) and (C) only",
+        "(A), (B), (C) and (D)",
+        "(B), (C) and (D) only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Fill in the blanks of the sentences given in List-I with the appropriate words given in List-II.\nList-I: Sentences | List-II: Words\n(A) He gripped his brother's arm___he be trampled by the mob. | (I) unless\n(B) You cannot savour success ______ you pull up your socks. | (II) lest\n(C) She is formidable _________ gentle. | (III) yet\n(D) Gold is precious _________ crystals are commonplace. | (IV) while",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (II), (B) - (I), (C) - (III), (D) - (IV)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Fill in the blanks in List-I with the correct words given in List-II.\nList-I: Sentences | List-II: Words\n(A) The ________ performance won everyone's appreciation. | (I) bottomless\n(B) People expect _________ network connectivity while travelling. | (II) flawless\n(C) There are still _____________ mysteries in the universe. | (III) seamless\n(D) The child looked into the ___________ well. | (IV) fathomless",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (II), (B) - (I), (C) - (III), (D) - (IV)",
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Rearrange the following parts in the correct sequence to form a meaningful sentence.\n(A) after exhausting all processes of appeals\n(B) capital punishment awarded by the courts\n(C) was to decide on the issue of confirming\n(D) one of the most difficult tasks for me as President",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(A), (B), (D), (C)",
+        "(D), (C), (B), (A)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Choose the words that are spelled correctly:\n(A) vituperative\n(B) conscientious\n(C) gourmend\n(D) penury",
+      "options": [
+        "(A), (B) and (C) only",
+        "(A), (B) and (D) only",
+        "((B), (C) and (D) only",
+        "(A), (C) and (D) only"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Rearrange the following parts in the correct sequence to form a meaningful sentence.\n(A) and presenting my way of thinking about God\n(B) I consider it a rare honour to have had a writer\n(C) like him spend so much time analysing my work\n(D) religion, spirituality and humanity",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(B), (C), (A), (D)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Choose the most appropriate indirect construction of the given sentence:\n\"I shouldn't have said that,\" she whispered.",
+      "options": [
+        "She whined that she shouldn't have said so.",
+        "She whispered that she shouldn't have said that.",
+        "She regretted having said this earlier.",
+        "She whispered that she shouldn't have been saying that."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Choose the option with the correct combination that is similar in meaning to the given word.\nAbdicate\n(A) revoke\n(B) surrender\n(C) relinquish\n(D) yield",
+      "options": [
+        "(A), (B) and (D) only",
+        "(A), (B) and (C) only",
+        "(A), (C) and (D) only",
+        "(B), (C) and (D) only"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Choose the option that best carries the meaning of the underlined idiom.\nHe decided to throw in the towel after several failed attempts.",
+      "options": [
+        "to begin afresh",
+        "to ignore and move on",
+        "to give up after trying",
+        "to become careless"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Choose the idiom that conveys the sense that someone is deliberately creating trouble.",
+      "options": [
+        "hitting the jackpot",
+        "stirring the pot",
+        "hitting the hammer on its head",
+        "being on a sticky wicket"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Choose the option that is similar in meaning to the underlined word.\nThe lassitude of the attendees in the morning session was quite disheartening.",
+      "options": [
+        "effectiveness",
+        "promptness",
+        "weariness",
+        "worthiness"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Choose the option which is correctly spelled:\ninsentivise\nincesant\ninnuendo\nincarcarte",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Choose the most appropriate passive construction for the sentence given below.\nEveryone knows the facts of the case very well.",
+      "options": [
+        "The facts of the case are very well known.",
+        "Everyone knows very well the facts of the case.",
+        "Very well are known the facts of the case.",
+        "The facts of the case is very well known by everyone."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Match the phrasal verbs given in List-I with their meanings given in List-II.\nList-I | List-II\n(A) brush off | (I) express anger aggressively\n(B) iron out | (II) take severe measures against\n(C) crack down on | (III) settle differences\n(D) lash out | (IV) dismiss",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (II), (B) - (I), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Choose the most appropriate option that is opposite in meaning to the underlined word in the following sentence.\nTheir smiles looked contrived inspite of their efforts to be effusive on our arrival.",
+      "options": [
+        "imperfect",
+        "sincere",
+        "genitive",
+        "concocted"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Choose the option that is similar in meaning to the underlined word.\nThe uncouth behaviour of the participants was reported to the organisers.",
+      "options": [
+        "rude",
+        "prompt",
+        "social",
+        "cultured"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Choose the sentence that does not correctly use the mentioned phrasal verbs.\nShe finally had to give in after hours of debate.\nMy mother regularly gave away the old clothes to poor children.\nThe volunteers inadvertently gave the game away by announcing the names of the winners.\nI was given up understand that she had resigned.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Rearrange the following parts in the correct sequence to make a meaningful sentence.\n(A) how to swim can only sit by the\n(B) someone who doesn't know\n(C) steps, scoop up the water and pour\n(D) it over himself again and again",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(A), (B), (D), (C)",
+        "(B), (A), (C), (D)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Choose the most appropriate option to complete the given sentence.\nThe priest _________ the loss of spirituality among the younger generation.",
+      "options": [
+        "commented",
+        "lamented",
+        "cajoled",
+        "regaled"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Choose the grammatically incorrect sentence from the following:\nI always encourage everyone to listen to the advice of their elders.\nHe closely resembles with his father on facial features.\nThere is no cause for anxiety right now.\nShe was overwhelmed with grief upon hearing the sad news.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Choose the sentence where the word \"meticulously\" has been used most appropriately.\nThe audience meticulously spoke loudly during the play.\nHe meticulously rushed through her project work.\nHe meticulously checked every detail of the report.\nThe team meticulously played but lost the match.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Choose the incorrect pair from the following:\nNumismatist : One who collects coins\nPhilatelist : One who collects photographs\nSomniloquist : One who talks in sleep\nNarcissist : One who loves himself excessively",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Choose the most appropriate option to complete the following sentence.\nShe tried to keep the children away from the ____eyes of the world's media.",
+      "options": [
+        "preying",
+        "praying",
+        "prying",
+        "accusing"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Select the antonym of the underlined word.\nThe succinct explanation by the professor summed up the topic for the learners.",
+      "options": [
+        "crisp",
+        "brief",
+        "moderate",
+        "verbose"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Choose the most appropriate option that is an antonym of the word COMPLIANT as used in the given sentence.\nHe gained widespread appreciation for his compliant nature.",
+      "options": [
+        "obedient",
+        "servile",
+        "defiant",
+        "amiable"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Rearrange the following parts in the correct sequence to form a meaningful sentence.\n(A) some of my childhood friends in the village\n(B) as they whizzed past on their two-wheelers\n(C) had morphed into either married dolts expected to be\n(D) home by six or small-time businessmen who waved",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(A), (C), (D), (B)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Choose the correct figure of speech used in the underlined part.\nDespite the valiant efforts, Germany lost by two goals.",
+      "options": [
+        "simile",
+        "metaphor",
+        "metonymy",
+        "imagery"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Choose the most appropriate pair of words to fill in the blanks in the following sentence.\nThe new policy will come ___ effect ____ January 1, 2030.",
+      "options": [
+        "into, from",
+        "be, from",
+        "in, for",
+        "from, to"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Choose the correct word from the options to complete the given sentence.\nThe _________ of all the goodies in front of her filled her with pleasure.",
+      "options": [
+        "sight",
+        "cite",
+        "site",
+        "seat"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Fill in the blanks in List-I with the most appropriate words given in List-II.\nList-I | List-II\n(A) I don't agree with you although you are _____ right. | (I) adequately\n(B) After many hectic rounds of parleys, the treaty was _____ signed by the governing bodies. | (II) partly\n(C) The city was devastated _____ by the enemy soldiers. | (III) ruthlessly\n(D) Please come _______ dressed for the interview session. | (IV) eventually",
+      "options": [
+        "(A) - (II), (B) - (IV), (C) - (III), (D) - (I)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (II), (D) - (I)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Fill in the blanks given in List-I with the appropriate words given in List-II.\nList-I: Sentences | List-II: Words\n(A) She _______ to work harder to achieve her goal. | (I) shoved\n(B) He _______ out at the employee for being late to the office. | (II) resolved\n(C) The children _________ the grapes in the shade in a bid to make raisins. | (III) lashed\n(D) The crowd _________ him aside despite his best efforts. | (IV) dried",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (IV), (B) - (II), (C) - (I), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Choose the correct word for the following expression from the given options:\nThe art of speaking without moving your lips and making it look as if your voice is coming from a puppet or another person is-",
+      "options": [
+        "vehiculation",
+        "ventriloquism",
+        "vilification",
+        "verification"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Rearrange the following parts in the correct sequence to form a meaningful sentence.\n(A) land nimbly upon their\n(B) cats are agile creatures which\n(C) four legs upon fall, the impact\n(D) absorbed by their well-padded paws",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(D), (C), (B), (A)",
+        "(B), (A), (D), (C)",
+        "(B), (A), (C), (D)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Fill in the blanks in List-I with the appropriate words given in List-II.\nList-I: Sentences | List-II: Words\n(A) The _____ mother managed to save enough to send her son abroad for higher studies. | (I) abrasive\n(B) His continuous_____ talk of loss and death has robbed him of nearly all his friends. | (II) frabjous\n(C) The sudden and _____ lashing by the teacher stunned the students. | (III) frugal\n(D) Everyone complimented the host for the _____ time they had at the party. | (IV) morbid",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Choose the option that best fits the given statement.\nPreeti agreed to help her, ____________ she wasn't entirely convinced.",
+      "options": [
+        "if",
+        "though",
+        "for",
+        "since"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Fill in the blanks given in List-I with the appropriate words given in List-II.\nList-I: Sentences | List-II: Words\n(A) Kanika _________ him for his wrongdoing. | (I) confessed\n(B) Mrinank was deeply _______ by the personal remarks thrown at him. | (II) elated\n(C) Hitesh was ___________ to hear the news of the team's triumph. | (III) offended\n(D) Punita ________ that she had forgotten to return the book. | (IV) castigated",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Choose the correct word to complete the following sentence:\nA person who studies birds is callled an_______.",
+      "options": [
+        "auxotrophologist",
+        "aerialogist",
+        "omnithologist",
+        "ornithologist"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "Over the last decade, psychologists and cognitive scientists have observed a striking shift in the way young adults engage with information. One of the most frequently studied phenomena is digital distraction—the continuous fragmentation of attention due to notifications, multi-tasking and high-frequency screen engagement. Research from various cognitive labs indicates that task-switching, a behaviour commonly mistaken for multi-tasking, results in what is called a \"switch cost\": a measurable decline in accuracy and processing speed whenever the brain toggles between competing inputs.\nYoung adults are particularly susceptible because their academic, social and professional spheres increasingly depend on digital platforms. Studies tracking screen-use patterns show that people aged 18–25 check their phones an average of 120–150 times a day, often without conscious awareness. Neuroimaging research suggests that such habitual checking stimulates the brain's dopaminergic reward system, creating an anticipatory loop that reinforces the behaviour even when the content provides little value.\nA less-discussed consequence is cognitive thinning—a term researchers use to describe the gradual reduction in deep-focus capacity. This does not imply long-term cognitive damage, but rather a reallocation of attentional habits. Individuals accustomed to rapid, low-effort information tend to experience greater difficulty sustaining concentration during tasks requiring extended reasoning, such as reading complex texts or solving multi-step problems.\nDespite these concerns, experts emphasise that digital engagement itself is not harmful; rather its unregulated use is. Interventions such as timed screen breaks, structured \"focus blocks,\" and switching devices to grayscale mode have been shown to reduce compulsive checking by altering reward expectations. Ultimately, the challenge for young adults is not the presence of technology but the cultivation of deliberate, self-regulated attention in an environment designed to compete for every second of cognitive bandwidth.",
+      "question": "In the passage, the phrase \"reallocation of attentional habits\" implies-",
+      "options": [
+        "a decline of pathways used in memory",
+        "a new focus due to social stress",
+        "attention-pattern shaped by punishment",
+        "a conscious restructuring of daily routines for efficiency"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "Over the last decade, psychologists and cognitive scientists have observed a striking shift in the way young adults engage with information. One of the most frequently studied phenomena is digital distraction—the continuous fragmentation of attention due to notifications, multi-tasking and high-frequency screen engagement. Research from various cognitive labs indicates that task-switching, a behaviour commonly mistaken for multi-tasking, results in what is called a \"switch cost\": a measurable decline in accuracy and processing speed whenever the brain toggles between competing inputs.\nYoung adults are particularly susceptible because their academic, social and professional spheres increasingly depend on digital platforms. Studies tracking screen-use patterns show that people aged 18–25 check their phones an average of 120–150 times a day, often without conscious awareness. Neuroimaging research suggests that such habitual checking stimulates the brain's dopaminergic reward system, creating an anticipatory loop that reinforces the behaviour even when the content provides little value.\nA less-discussed consequence is cognitive thinning—a term researchers use to describe the gradual reduction in deep-focus capacity. This does not imply long-term cognitive damage, but rather a reallocation of attentional habits. Individuals accustomed to rapid, low-effort information tend to experience greater difficulty sustaining concentration during tasks requiring extended reasoning, such as reading complex texts or solving multi-step problems.\nDespite these concerns, experts emphasise that digital engagement itself is not harmful; rather its unregulated use is. Interventions such as timed screen breaks, structured \"focus blocks,\" and switching devices to grayscale mode have been shown to reduce compulsive checking by altering reward expectations. Ultimately, the challenge for young adults is not the presence of technology but the cultivation of deliberate, self-regulated attention in an environment designed to compete for every second of cognitive bandwidth.",
+      "question": "Which inference is best supported by the passage?",
+      "options": [
+        "Young adults check their devices frequently because of cognitive thinning.",
+        "Notifications are harmful only when connected to academic responsibilities.",
+        "Deep-focus tasks are increasingly difficult due to attentional fragmentation.",
+        "Grayscale mode enhances attention by improving visual contrast."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "Over the last decade, psychologists and cognitive scientists have observed a striking shift in the way young adults engage with information. One of the most frequently studied phenomena is digital distraction—the continuous fragmentation of attention due to notifications, multi-tasking and high-frequency screen engagement. Research from various cognitive labs indicates that task-switching, a behaviour commonly mistaken for multi-tasking, results in what is called a \"switch cost\": a measurable decline in accuracy and processing speed whenever the brain toggles between competing inputs.\nYoung adults are particularly susceptible because their academic, social and professional spheres increasingly depend on digital platforms. Studies tracking screen-use patterns show that people aged 18–25 check their phones an average of 120–150 times a day, often without conscious awareness. Neuroimaging research suggests that such habitual checking stimulates the brain's dopaminergic reward system, creating an anticipatory loop that reinforces the behaviour even when the content provides little value.\nA less-discussed consequence is cognitive thinning—a term researchers use to describe the gradual reduction in deep-focus capacity. This does not imply long-term cognitive damage, but rather a reallocation of attentional habits. Individuals accustomed to rapid, low-effort information tend to experience greater difficulty sustaining concentration during tasks requiring extended reasoning, such as reading complex texts or solving multi-step problems.\nDespite these concerns, experts emphasise that digital engagement itself is not harmful; rather its unregulated use is. Interventions such as timed screen breaks, structured \"focus blocks,\" and switching devices to grayscale mode have been shown to reduce compulsive checking by altering reward expectations. Ultimately, the challenge for young adults is not the presence of technology but the cultivation of deliberate, self-regulated attention in an environment designed to compete for every second of cognitive bandwidth.",
+      "question": "With reference to the passage, the word \"anticipatory\" (in \"anticipatory loop\") means-",
+      "options": [
+        "without conscious awareness",
+        "triggered by expectations of rewards",
+        "based on physical response",
+        "deliberate decision-making"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "Over the last decade, psychologists and cognitive scientists have observed a striking shift in the way young adults engage with information. One of the most frequently studied phenomena is digital distraction—the continuous fragmentation of attention due to notifications, multi-tasking and high-frequency screen engagement. Research from various cognitive labs indicates that task-switching, a behaviour commonly mistaken for multi-tasking, results in what is called a \"switch cost\": a measurable decline in accuracy and processing speed whenever the brain toggles between competing inputs.\nYoung adults are particularly susceptible because their academic, social and professional spheres increasingly depend on digital platforms. Studies tracking screen-use patterns show that people aged 18–25 check their phones an average of 120–150 times a day, often without conscious awareness. Neuroimaging research suggests that such habitual checking stimulates the brain's dopaminergic reward system, creating an anticipatory loop that reinforces the behaviour even when the content provides little value.\nA less-discussed consequence is cognitive thinning—a term researchers use to describe the gradual reduction in deep-focus capacity. This does not imply long-term cognitive damage, but rather a reallocation of attentional habits. Individuals accustomed to rapid, low-effort information tend to experience greater difficulty sustaining concentration during tasks requiring extended reasoning, such as reading complex texts or solving multi-step problems.\nDespite these concerns, experts emphasise that digital engagement itself is not harmful; rather its unregulated use is. Interventions such as timed screen breaks, structured \"focus blocks,\" and switching devices to grayscale mode have been shown to reduce compulsive checking by altering reward expectations. Ultimately, the challenge for young adults is not the presence of technology but the cultivation of deliberate, self-regulated attention in an environment designed to compete for every second of cognitive bandwidth.",
+      "question": "Which option best reflects the author's stance on digital technology?",
+      "options": [
+        "It is totally damaging unless medically regulated.",
+        "It is harmless, its impact dependent on self-regulation.",
+        "It is beneficial only when used outdoors.",
+        "It always causes irreversible damage to all."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "Over the last decade, psychologists and cognitive scientists have observed a striking shift in the way young adults engage with information. One of the most frequently studied phenomena is digital distraction—the continuous fragmentation of attention due to notifications, multi-tasking and high-frequency screen engagement. Research from various cognitive labs indicates that task-switching, a behaviour commonly mistaken for multi-tasking, results in what is called a \"switch cost\": a measurable decline in accuracy and processing speed whenever the brain toggles between competing inputs.\nYoung adults are particularly susceptible because their academic, social and professional spheres increasingly depend on digital platforms. Studies tracking screen-use patterns show that people aged 18–25 check their phones an average of 120–150 times a day, often without conscious awareness. Neuroimaging research suggests that such habitual checking stimulates the brain's dopaminergic reward system, creating an anticipatory loop that reinforces the behaviour even when the content provides little value.\nA less-discussed consequence is cognitive thinning—a term researchers use to describe the gradual reduction in deep-focus capacity. This does not imply long-term cognitive damage, but rather a reallocation of attentional habits. Individuals accustomed to rapid, low-effort information tend to experience greater difficulty sustaining concentration during tasks requiring extended reasoning, such as reading complex texts or solving multi-step problems.\nDespite these concerns, experts emphasise that digital engagement itself is not harmful; rather its unregulated use is. Interventions such as timed screen breaks, structured \"focus blocks,\" and switching devices to grayscale mode have been shown to reduce compulsive checking by altering reward expectations. Ultimately, the challenge for young adults is not the presence of technology but the cultivation of deliberate, self-regulated attention in an environment designed to compete for every second of cognitive bandwidth.",
+      "question": "The term \"switch cost\" in the passage implies that-",
+      "options": [
+        "multi-tasking improves efficiency",
+        "it causes measurable cognitive decline",
+        "accuracy declines due to emotions",
+        "thinking speed increases"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "Jo's face was sturdy when she came into the room that evening. There was stormy displeasure in every line of it; her lips were set, her eyes unusually bright and she brought a gust of icy air with her, as if she had swept through a whirlwind of her own making.\n\"I've made a dreadful mistake and I don't know how I ever shall forgive myself,\" she said grimly, flinging down her bonnet. Meg looked up in alarm. \"Jo! What is it?\"\n\"I've lost the story—my only copy! I dashed out in such a hurry that the wind carried it straight from my hands. I chased it halfway down the street, but it flew faster than I could run. A boy caught one page and waved it at me as if mocking my idiocy. And then—then it vanished round the corner.\"\nShe threw herself into a chair, shaking with anger and humiliation. \"But surely,\" Meg ventured softly, \"another copy—?\" \"There isn't another!\" Jo cried. \"You know how long I worked on it. Every spare moment for months. And now it's gone through my foolish carelessness.\" A silence followed—heavy, sympathetic.\n\"Perhaps,\" Meg offered, \"there is a reason things happen so. Maybe losing it will make the next one better?\" Jo gave a short, almost bitter laugh. \"Reason? I see none. Only that my temper ruins more than it mends. I stampede through life like a runaway horse and blame the stones for tripping me. But this time—this time—I alone am to blame.\"\nMeg placed a gentle hand on her shoulder, but Jo did not lift her head. She sat rigid, as though the weight of her own expectation had finally fallen upon her.",
+      "question": "The 'weight' in \"the weight of her own expectation,\" means-",
+      "options": [
+        "the physical exhaustion caused by creative work",
+        "Meg's severe judgment of Jo's guilt",
+        "internal standards whose failure feels heavy",
+        "societal pressure that Jo feels dutybound to uphold"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "Jo's face was sturdy when she came into the room that evening. There was stormy displeasure in every line of it; her lips were set, her eyes unusually bright and she brought a gust of icy air with her, as if she had swept through a whirlwind of her own making.\n\"I've made a dreadful mistake and I don't know how I ever shall forgive myself,\" she said grimly, flinging down her bonnet. Meg looked up in alarm. \"Jo! What is it?\"\n\"I've lost the story—my only copy! I dashed out in such a hurry that the wind carried it straight from my hands. I chased it halfway down the street, but it flew faster than I could run. A boy caught one page and waved it at me as if mocking my idiocy. And then—then it vanished round the corner.\"\nShe threw herself into a chair, shaking with anger and humiliation. \"But surely,\" Meg ventured softly, \"another copy—?\" \"There isn't another!\" Jo cried. \"You know how long I worked on it. Every spare moment for months. And now it's gone through my foolish carelessness.\" A silence followed—heavy, sympathetic.\n\"Perhaps,\" Meg offered, \"there is a reason things happen so. Maybe losing it will make the next one better?\" Jo gave a short, almost bitter laugh. \"Reason? I see none. Only that my temper ruins more than it mends. I stampede through life like a runaway horse and blame the stones for tripping me. But this time—this time—I alone am to blame.\"\nMeg placed a gentle hand on her shoulder, but Jo did not lift her head. She sat rigid, as though the weight of her own expectation had finally fallen upon her.",
+      "question": "Meg says \"there is a reason things happen so\" to -",
+      "options": [
+        "suggest that Jo secretly wished to destroy the story.",
+        "make Jo realise her mistake.",
+        "belittle Jo for her misery.",
+        "gently nudge Jo to be more accepting of nature's plan."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "Jo's face was sturdy when she came into the room that evening. There was stormy displeasure in every line of it; her lips were set, her eyes unusually bright and she brought a gust of icy air with her, as if she had swept through a whirlwind of her own making.\n\"I've made a dreadful mistake and I don't know how I ever shall forgive myself,\" she said grimly, flinging down her bonnet. Meg looked up in alarm. \"Jo! What is it?\"\n\"I've lost the story—my only copy! I dashed out in such a hurry that the wind carried it straight from my hands. I chased it halfway down the street, but it flew faster than I could run. A boy caught one page and waved it at me as if mocking my idiocy. And then—then it vanished round the corner.\"\nShe threw herself into a chair, shaking with anger and humiliation. \"But surely,\" Meg ventured softly, \"another copy—?\" \"There isn't another!\" Jo cried. \"You know how long I worked on it. Every spare moment for months. And now it's gone through my foolish carelessness.\" A silence followed—heavy, sympathetic.\n\"Perhaps,\" Meg offered, \"there is a reason things happen so. Maybe losing it will make the next one better?\" Jo gave a short, almost bitter laugh. \"Reason? I see none. Only that my temper ruins more than it mends. I stampede through life like a runaway horse and blame the stones for tripping me. But this time—this time—I alone am to blame.\"\nMeg placed a gentle hand on her shoulder, but Jo did not lift her head. She sat rigid, as though the weight of her own expectation had finally fallen upon her.",
+      "question": "Which option is closest to Jo's view of herself?",
+      "options": [
+        "agent of chaos whose temper amplifies missteps",
+        "unrecognised genius longing for recognition",
+        "passive victim of fate",
+        "creator who doesn't appreciate feelings"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "Jo's face was sturdy when she came into the room that evening. There was stormy displeasure in every line of it; her lips were set, her eyes unusually bright and she brought a gust of icy air with her, as if she had swept through a whirlwind of her own making.\n\"I've made a dreadful mistake and I don't know how I ever shall forgive myself,\" she said grimly, flinging down her bonnet. Meg looked up in alarm. \"Jo! What is it?\"\n\"I've lost the story—my only copy! I dashed out in such a hurry that the wind carried it straight from my hands. I chased it halfway down the street, but it flew faster than I could run. A boy caught one page and waved it at me as if mocking my idiocy. And then—then it vanished round the corner.\"\nShe threw herself into a chair, shaking with anger and humiliation. \"But surely,\" Meg ventured softly, \"another copy—?\" \"There isn't another!\" Jo cried. \"You know how long I worked on it. Every spare moment for months. And now it's gone through my foolish carelessness.\" A silence followed—heavy, sympathetic.\n\"Perhaps,\" Meg offered, \"there is a reason things happen so. Maybe losing it will make the next one better?\" Jo gave a short, almost bitter laugh. \"Reason? I see none. Only that my temper ruins more than it mends. I stampede through life like a runaway horse and blame the stones for tripping me. But this time—this time—I alone am to blame.\"\nMeg placed a gentle hand on her shoulder, but Jo did not lift her head. She sat rigid, as though the weight of her own expectation had finally fallen upon her.",
+      "question": "In the passage Jo is angry with-",
+      "options": [
+        "Meg",
+        "the boy",
+        "herself",
+        "a runaway horse"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "Jo's face was sturdy when she came into the room that evening. There was stormy displeasure in every line of it; her lips were set, her eyes unusually bright and she brought a gust of icy air with her, as if she had swept through a whirlwind of her own making.\n\"I've made a dreadful mistake and I don't know how I ever shall forgive myself,\" she said grimly, flinging down her bonnet. Meg looked up in alarm. \"Jo! What is it?\"\n\"I've lost the story—my only copy! I dashed out in such a hurry that the wind carried it straight from my hands. I chased it halfway down the street, but it flew faster than I could run. A boy caught one page and waved it at me as if mocking my idiocy. And then—then it vanished round the corner.\"\nShe threw herself into a chair, shaking with anger and humiliation. \"But surely,\" Meg ventured softly, \"another copy—?\" \"There isn't another!\" Jo cried. \"You know how long I worked on it. Every spare moment for months. And now it's gone through my foolish carelessness.\" A silence followed—heavy, sympathetic.\n\"Perhaps,\" Meg offered, \"there is a reason things happen so. Maybe losing it will make the next one better?\" Jo gave a short, almost bitter laugh. \"Reason? I see none. Only that my temper ruins more than it mends. I stampede through life like a runaway horse and blame the stones for tripping me. But this time—this time—I alone am to blame.\"\nMeg placed a gentle hand on her shoulder, but Jo did not lift her head. She sat rigid, as though the weight of her own expectation had finally fallen upon her.",
+      "question": "In the passage, Jo's emotional conflict is mainly due to -",
+      "options": [
+        "resentment toward Meg's calmness.",
+        "suspicion that the story was stolen on purpose.",
+        "putting the blame on the reckless wind",
+        "realistion of her impulsiveness as self-sabotage."
+      ],
+      "answer": [
+        4
+      ]
+    }
+  ]
+}

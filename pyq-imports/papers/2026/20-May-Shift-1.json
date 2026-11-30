@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "20 May Shift 1",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Select the word that is the exact opposite of the word Antagonism in meaning from the given options:-",
+      "options": [
+        "Hostility",
+        "Cordiality",
+        "Animosity",
+        "Enmity"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Choose the most appropriate option to complete the given sentence:\nHe is very able and proficient;___ he works hard.",
+      "options": [
+        "moreover",
+        "nevertheless",
+        "otherwise",
+        "however"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Choose the correct antonym of the underlined word in the following sentence from the given options:-\nThe boy's illness enervated the whole community.",
+      "options": [
+        "worried",
+        "enhanced",
+        "energised",
+        "weakened"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Choose the correct passive construction for the given sentence.\nPeople were telling me all the time what to do and I didn't enjoy it.",
+      "options": [
+        "All the time people were telling me what to do and I didn't like it.",
+        "I didn't enjoy being told all the time what to do.",
+        "I was told by people all the time what to do and I don't enjoy it.",
+        "I didn't enjoy people telling me what to do."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Select the grammatically correct sentences from the options given below:-\n(A) Please stop making so much noise or I report you to the supervisor.\n(B) I work hard so that I may become financially independent.\n(C) An imminent event is one that will happen soon.\n(D) I'm not certain, but I guess it's raining later this afternoon.",
+      "options": [
+        "(B) and (D) only",
+        "(A) and (C) only",
+        "(C) and (D) only",
+        "(B) and (C) only"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Rearrange the following phrases to form a meaningful sentence:-\n(A) valuable and timeless in our ancient tradition\n(B) with what is good and valuable in modern thought\n(C) one of the biggest responsibilities of the educated\n(D) women today is to synthesise what has been",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(B), (A), (C), (D)",
+        "(C), (D), (B), (A)",
+        "(C), (D), (A), (B)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Select the correct word that best conveys the meaning of the following sentence from the options given below:-\nOne who feeds on human flesh.",
+      "options": [
+        "Cannibal",
+        "Carnivorous",
+        "Omnivorous",
+        "Herbivorous"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Fill in the blank with the correctly spelled word from the options given below:-\nHe dreams of becoming a successful _____ and starting his own venture.",
+      "options": [
+        "entrepreneur",
+        "enterprenor",
+        "enterpreneur",
+        "entreprenior"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Match the same sounding words given in List-I with their meanings in List-II:-\nList-I (Words) | List-II (Meanings)\n(A) Wither | (I) the condition of the atmosphere at a particular time\n(B) Whither | (II) fade away\n(C) Weather | (III) if\n(D) Whether | (IV) direction",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)",
+        "(A) - (I), (B) - (III), (C) - (IV), (D) - (II)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Choose the option that best describes the meaning of the underlined phrase from the options given below:-\nThough it was his maiden speech, he brought down the house with his dry humour.",
+      "options": [
+        "received overwhelming applause",
+        "received criticism",
+        "was embarrassed",
+        "was thanked profusely"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Fill in the blank with the most appropriate word from the options given below:-\nWhen he alighted ____ the car, he was welcomed with open arms by his friends.",
+      "options": [
+        "about",
+        "on",
+        "from",
+        "of"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Choose the option that is the opposite of the given word - Rescind.",
+      "options": [
+        "Abrogate",
+        "Delimit",
+        "Continue",
+        "Reschedule"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Choose the correct option as the meaning of the given proverb:-\nHandsome is as handsome does.",
+      "options": [
+        "Man's goodness lies in his good deeds and not in the good looks.",
+        "Handsome looks are good indeed.",
+        "Good looks are very important.",
+        "Good looks are as important as good work."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Fill in the blank with the most appropriate word from the options given below:-\n____ the task seemed daunting at first, the team managed to complete it within the stipulated time.",
+      "options": [
+        "Although",
+        "Inspite of",
+        "Since",
+        "Nonetheless"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Fill in the blanks in given in List-I with the most appropriate words from List-II:-\nList-I | List-II\n(A) Ritu did not get involved in the scandal on account of her friend's ____. | (I) suite\n(B) He filed a civil ____ against his siblings. | (II) counsel\n(C) Some of the members of the ____ walked out in protest during the session. | (III) suit\n(D) He surprised his wife by booking a special ____ on their anniversary. | (IV) council",
+      "options": [
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (III), (B) - (II), (C) - (IV), (D) - (I)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Select the word from the given options that is most similar to the meaning of the underlined word.\nWe face the arduous days that lie before us in the warm courage of national unity.",
+      "options": [
+        "promising",
+        "hopeful",
+        "difficult",
+        "smooth"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Fill in the blank with the most appropriate word from the options given below:-\nDespite the conflicting circumstances, she continued to speak ________, keeping her thoughts steady and grounded.",
+      "options": [
+        "furtively",
+        "falteringly",
+        "composedly",
+        "conspicuously"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Fill in the blank with the most appropriate word from the options given below:-\nThe council zeroed down on the _______________ proposal after hours of serious deliberations.",
+      "options": [
+        "most promising",
+        "promised",
+        "promise",
+        "most best"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Choose the grammatically correct sentences from the options below:-\n(A) He reached the office when the manager spoke to the client.\n(B) He reached the office when the manager was speaking to the client.\n(C) He reached the office when the manager had been speaking to the client.\n(D) He reached the office when the manager had just finished speaking to the client.",
+      "options": [
+        "(B) and (D) only",
+        "(A) and (D) only",
+        "(B) and (C) only",
+        "(A) and (C) only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Fill in the blank with the most appropriate word from the options given below:-\n_________, there is a snake under the bush.",
+      "options": [
+        "Look for",
+        "Look upto",
+        "Look out",
+        "Look into"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Choose the correct word to complete the following sentence.\nThe doctor who particularly looks at ailing infants/children is referred to as_______.",
+      "options": [
+        "Paediatrician",
+        "Pedantic",
+        "Philologist",
+        "Paedophile"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Select the word from the given options that is most similar in meaning to the word:- Gregarious",
+      "options": [
+        "Introvert",
+        "Serious",
+        "Social",
+        "Sarcastic"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Rearrange the following phrases to form a meaningful sentence:-\n(A) next to our own in a gesture of expansive relaxation\n(B) in a motion that imitated exactly the way you or I\n(C) would bring out an arm and place it on the back of the chair\n(D) she turned and brought her arm onto the tarpaulin",
+      "options": [
+        "(B), (A), (C), (D)",
+        "(D), (B), (C), (A)",
+        "(B), (A), (D), (C)",
+        "(A), (B), (D), (C)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Select the word that best conveys the meaning of the following sentence:-\nA political or philosophical theory that advocates the elimination of all forms of government.",
+      "options": [
+        "Existentialism",
+        "Totalitarianism",
+        "Anarchism",
+        "Utilitarianism"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Fill in the blank with the most appropriate word from the options given below:-\nDid you meet your friends ___ the party in the clubhouse?",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Match the idioms/proverbs given in List-I with their meanings in List-II\nList-I | List-II\n(A) Lost in the clouds | (I) Ruined\n(B) Go to the dogs | (II) Confused\n(C) A fly in the ointment | (III) Share the cost\n(D) To go Dutch | (IV) Something trifling that mars the whole",
+      "options": [
+        "(A) - (IV), (B) - (II), (C) - (I), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Match the phrases given in List-I with their meanings in List-II:-\nList-I | List-II\n(A) Pull up | (I) to succeed\n(B) Pull through | (II) to stop or scold someone\n(C) Pull off | (III) to demolish\n(D) Pull down | (IV) to recover from something",
+      "options": [
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (IV), (B) - (II), (C) - (I), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Identify the examples of the correct use of Metaphor from the following options:-\n(A) He is the vulture of the state.\n(B) She behaved like a child.\n(C) To err is human, to forgive divine.\n(D) The waves thundered on the shore",
+      "options": [
+        "(A) and (B) only",
+        "(C) and (D) only",
+        "(B), and (C) only",
+        "(A) and (D) only"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Match the expressions given in List-I with the correct figures of speech they illustrate given in List-II\nList-I | List-II\n(A) Visible darkness | (I) simile\n(B) She is the star of our family | (II) metaphor\n(C) I spent a sleepless night. | (III) oxymoron\n(D) That baby boy is like a teddy bear. | (IV) transferred epithet",
+      "options": [
+        "(A) - (III), (B) - (II), (C) - (IV), (D) - (I)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Select the word from the given options that is most similar to the meaning of the word:- OFFSPRING",
+      "options": [
+        "Forefather",
+        "Progenitor",
+        "Progeny",
+        "Ancestor"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Fill in the blanks given in List I with the appropriate words given in List II :-\nList-I | List-II\n(A) She maintained a ___ attitude even in the face of repeated failures. | (I) fragile\n(B) Her ___ tone conveyed genuine concern rather than mere formality. | (II) resilient\n(C) She suffers as her ___ ego gets broken easily enough. | (III) perfunctory\n(D) Their efforts for sustainable living were too ___ to make any difference | (IV) heartfelt",
+      "options": [
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (IV), (B) - (II), (C) - (III), (D) - (I)",
+        "(A) - (III), (B) - (II), (C) - (IV), (D) - (I)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Complete the sentences given in List-I with the correct phrasal verbs given in List-II.\nList-I (Sentences) | List-II (Phrasal verbs)\n(A) The Police asked the people to ___ from the injured man. | (I) stand by\n(B) Rahul always used to ___ for his younger brother in the playground. | (II) stand down\n(C) The CEO of the company decided to ___ from his post because of the scandal. | (III) stand back\n(D) I always knew that Juhi would ___ me, come what may. | (IV) stand up",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (III), (B) - (IV), (C) - (II), (D) - (I)",
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (IV), (B) - (I), (C) - (III), (D) - (II)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Fill in the blank with the correct option from the ones given below:-\nThe scientist proposed _________ theory that challenged everything we knew.",
+      "options": [
+        "an uppity",
+        "an upright",
+        "an uproarious",
+        "a groundbreaking"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Rearrange the following phrases to form a meaningful sentence:-\n(A) to foreign universities is that only inferior\n(B) to make quick money by imparting sub-standard education\n(C) universities may enter into the Indian education system\n(D) the common objection to the opening up",
+      "options": [
+        "(C), (A), (B), (D)",
+        "(D), (A), (C), (B)",
+        "(C), (B), (A), (D)",
+        "(D), (B), (A), (C)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Choose the correct reported construction of the given sentence:\nIt surprised us that he said, \"I won't do it.\"",
+      "options": [
+        "It surprised us that he said that he would not do it.",
+        "We were surprised that he said he will not do it.",
+        "He exclaimed with a surprise that he will not do it.",
+        "We looked with a surprise when he said he won't do it."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Fill in the blank with the most appropriate word from the options given below:-\nShe agreed to mentor the team despite her ________ taxing schedule.",
+      "options": [
+        "scantily",
+        "extremely",
+        "hardly",
+        "extravagantly"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Rearrange the following phrases to make a meaningful sentence:-\n(A) old ones, it also destroys some old truths and\n(B) the way of men's thinking and their lives\n(C) discovers new truths that thereby upsets\n(D) science does not merely add new truths to",
+      "options": [
+        "(B), (C), (A), (D)",
+        "(D), (A), (C), (B)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Fill in the blank with the most appropriate option in the given sentence :-\nMy sister____ me only once or twice since the time she has been living in Cherapunji.",
+      "options": [
+        "was messaging",
+        "has messaged",
+        "has been messaging",
+        "messages"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Choose the correctly spelled word from the options given below:-",
+      "options": [
+        "Mischivious",
+        "Mischeivious",
+        "Mischevious",
+        "Mischievous"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Rearrange the following phrases to form a meaningful sentence:-\n(A) the conclusion of the\n(B) we have not come to\n(C) immutability of this principle\n(D) simply through good motives",
+      "options": [
+        "(A), (C), (B), (D)",
+        "(D), (B), (A), (C)",
+        "(B), (A), (C), (D)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "In the ancient city of Varanasi, Arjun found his world transformed one monsoon afternoon. Born into a family of hardworking labourers, he was expected to follow in his father's footsteps, yet, Arjun harboured an unspoken passion for art that no one knew about. As dark clouds gathered and the first raindrops fell, he wandered through the narrow lanes of the old city, seeking solace from the predictable rhythm of life.\nThat day, as he took refuge under a vibrant awning in a bustling market, Arjun encountered an old painter named Raghav. With paint splattered hands and eyes that shimmered with decades of experience, Raghav noticed a spark in Arjun's eyes. He invited Arjun into his humble studio where canvases whispered stories of love, loss and hope. Inspired by Raghav's gentle mentorship, Arjun discovered his own unique style, blending tradition with innovation.\nOver the time, his artwork became a mirror reflecting the emotions of the city and his reputation grew. Arjun's journey from a reluctant son to an emerging artist was not without hardship. Yet every challenge became a brushstroke in the masterpiece of his life. Eventually, his creations graced galleries beyond Varanasi, uniting cultures and hearts. In every piece, Arjun celebrated the resilience of the human spirit, provng that passion and perseverance can transform even the most ordinary life into a vibrant work of art.\nHis journey filled with unexpected lessons and creative breakthroughs taught him that every struggle offered a chance to begin anew, inspiring his art with hope and transformation.",
+      "question": "Deduce the message the author conveys about overcoming obstacles:",
+      "options": [
+        "Struggles are insurmountable barriers that only worsen one's chance of success.",
+        "Every challenge offers an opportunity to grow and transform one's life with resilience.",
+        "Only those with privileged background can successfully overcome life's obstacles.",
+        "Obstacles invariably lead to failure, regradless of personal determination or passion."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "In the ancient city of Varanasi, Arjun found his world transformed one monsoon afternoon. Born into a family of hardworking labourers, he was expected to follow in his father's footsteps, yet, Arjun harboured an unspoken passion for art that no one knew about. As dark clouds gathered and the first raindrops fell, he wandered through the narrow lanes of the old city, seeking solace from the predictable rhythm of life.\nThat day, as he took refuge under a vibrant awning in a bustling market, Arjun encountered an old painter named Raghav. With paint splattered hands and eyes that shimmered with decades of experience, Raghav noticed a spark in Arjun's eyes. He invited Arjun into his humble studio where canvases whispered stories of love, loss and hope. Inspired by Raghav's gentle mentorship, Arjun discovered his own unique style, blending tradition with innovation.\nOver the time, his artwork became a mirror reflecting the emotions of the city and his reputation grew. Arjun's journey from a reluctant son to an emerging artist was not without hardship. Yet every challenge became a brushstroke in the masterpiece of his life. Eventually, his creations graced galleries beyond Varanasi, uniting cultures and hearts. In every piece, Arjun celebrated the resilience of the human spirit, provng that passion and perseverance can transform even the most ordinary life into a vibrant work of art.\nHis journey filled with unexpected lessons and creative breakthroughs taught him that every struggle offered a chance to begin anew, inspiring his art with hope and transformation.",
+      "question": "Which word in the passage means- lively",
+      "options": [
+        "Resilience",
+        "Shimmer",
+        "Humble",
+        "Vibrant"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "In the ancient city of Varanasi, Arjun found his world transformed one monsoon afternoon. Born into a family of hardworking labourers, he was expected to follow in his father's footsteps, yet, Arjun harboured an unspoken passion for art that no one knew about. As dark clouds gathered and the first raindrops fell, he wandered through the narrow lanes of the old city, seeking solace from the predictable rhythm of life.\nThat day, as he took refuge under a vibrant awning in a bustling market, Arjun encountered an old painter named Raghav. With paint splattered hands and eyes that shimmered with decades of experience, Raghav noticed a spark in Arjun's eyes. He invited Arjun into his humble studio where canvases whispered stories of love, loss and hope. Inspired by Raghav's gentle mentorship, Arjun discovered his own unique style, blending tradition with innovation.\nOver the time, his artwork became a mirror reflecting the emotions of the city and his reputation grew. Arjun's journey from a reluctant son to an emerging artist was not without hardship. Yet every challenge became a brushstroke in the masterpiece of his life. Eventually, his creations graced galleries beyond Varanasi, uniting cultures and hearts. In every piece, Arjun celebrated the resilience of the human spirit, provng that passion and perseverance can transform even the most ordinary life into a vibrant work of art.\nHis journey filled with unexpected lessons and creative breakthroughs taught him that every struggle offered a chance to begin anew, inspiring his art with hope and transformation.",
+      "question": "Determine the primary theme illustrated in the narrative:",
+      "options": [
+        "The inevitablity of hardship for those who choose artistic paths for fulfilling their dreams.",
+        "The conflict between urban modernity and ancient traditions in daily life that acts as a hindrance in one's path.",
+        "The fleeting beauty of monsoon afternoons in ancient cities encourage people to follow their passion.",
+        "The transformative influence of mentorship and following one's passion despite adversity."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "In the ancient city of Varanasi, Arjun found his world transformed one monsoon afternoon. Born into a family of hardworking labourers, he was expected to follow in his father's footsteps, yet, Arjun harboured an unspoken passion for art that no one knew about. As dark clouds gathered and the first raindrops fell, he wandered through the narrow lanes of the old city, seeking solace from the predictable rhythm of life.\nThat day, as he took refuge under a vibrant awning in a bustling market, Arjun encountered an old painter named Raghav. With paint splattered hands and eyes that shimmered with decades of experience, Raghav noticed a spark in Arjun's eyes. He invited Arjun into his humble studio where canvases whispered stories of love, loss and hope. Inspired by Raghav's gentle mentorship, Arjun discovered his own unique style, blending tradition with innovation.\nOver the time, his artwork became a mirror reflecting the emotions of the city and his reputation grew. Arjun's journey from a reluctant son to an emerging artist was not without hardship. Yet every challenge became a brushstroke in the masterpiece of his life. Eventually, his creations graced galleries beyond Varanasi, uniting cultures and hearts. In every piece, Arjun celebrated the resilience of the human spirit, provng that passion and perseverance can transform even the most ordinary life into a vibrant work of art.\nHis journey filled with unexpected lessons and creative breakthroughs taught him that every struggle offered a chance to begin anew, inspiring his art with hope and transformation.",
+      "question": "Interpret the change in Arjun's outlook on life through the passage:",
+      "options": [
+        "He learned to view every hardship as an essential element in his personal masterpiece.",
+        "He became indifferent to challenges and avoided confronting any obstacles whatsoever.",
+        "He rejected the essential idea of change and chose to adhere strictly to his old routine.",
+        "He focussed solely on attaining commercial success, disregarding personal growth and art."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "In the ancient city of Varanasi, Arjun found his world transformed one monsoon afternoon. Born into a family of hardworking labourers, he was expected to follow in his father's footsteps, yet, Arjun harboured an unspoken passion for art that no one knew about. As dark clouds gathered and the first raindrops fell, he wandered through the narrow lanes of the old city, seeking solace from the predictable rhythm of life.\nThat day, as he took refuge under a vibrant awning in a bustling market, Arjun encountered an old painter named Raghav. With paint splattered hands and eyes that shimmered with decades of experience, Raghav noticed a spark in Arjun's eyes. He invited Arjun into his humble studio where canvases whispered stories of love, loss and hope. Inspired by Raghav's gentle mentorship, Arjun discovered his own unique style, blending tradition with innovation.\nOver the time, his artwork became a mirror reflecting the emotions of the city and his reputation grew. Arjun's journey from a reluctant son to an emerging artist was not without hardship. Yet every challenge became a brushstroke in the masterpiece of his life. Eventually, his creations graced galleries beyond Varanasi, uniting cultures and hearts. In every piece, Arjun celebrated the resilience of the human spirit, provng that passion and perseverance can transform even the most ordinary life into a vibrant work of art.\nHis journey filled with unexpected lessons and creative breakthroughs taught him that every struggle offered a chance to begin anew, inspiring his art with hope and transformation.",
+      "question": "Evaluate the impact of Arjun's artwork as described in the passage:",
+      "options": [
+        "His art remained confined within the narrow lanes of Varanasi with little recognition.",
+        "His work was not received well leading to further isolation from society.",
+        "His creations resonated deeply, uniting diverse cultures and inspiring many people.",
+        "His art was solely a personal hobby that never gained any public attention though it gave him a lot of satisfaction."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "I wept like a child. It was not because I was overcome at having survived my ordeal, though I was. Nor was it the presence of my brothers and sisters, though that too was very moving. I was weeping because Richard Parker had left me so unceremoniously. What a terrible thing it is to botch a farewell. I am a person who believes in form, in the harmony of order. Where we can, we must give a meaningful shape. For example--I wonder--could you tell my jumbled story in exactly one hundred chapters, not one more, not one less? I'll tell you, that's one thing I hate about my nickname, the way that number runs on forever. It's important in life to conclude things properly. Only then you can let go. Otherwise you are left with words you should have said but never did, and your heart is heavy with remorse. That bungled goodbye hurts me to this day. I wish so much that I'd had one last look at him in the lifeboat, that I'd provoked him a little, so that I was on his mind. I wish I had said to him then-- yes, I know, to a tiger, but still-- I wish I had said, \"Richard Parker, it's over. We have survived. Can you believe it? I owe you more gratitude than I can express. I couldn't have done it without you. I would like to say it formally: Richard Parker, thank you. Thank you for saving my life. And now go where you must. You have known the confined freedom of a zoo most of your life; now you will know the free confinement of a jungle. I wish you all the best with it. Watch out for Man. He is not your friend. But I hope you remember me as a friend.\"\n(An excerpt from 'Life of Pi')",
+      "question": "The narrator experiences_______when he recalls how Richard Parker was instrumental in saving his life multiple times in that arduous adventure.",
+      "options": [
+        "pain",
+        "gratitude",
+        "revitality",
+        "enervation"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "I wept like a child. It was not because I was overcome at having survived my ordeal, though I was. Nor was it the presence of my brothers and sisters, though that too was very moving. I was weeping because Richard Parker had left me so unceremoniously. What a terrible thing it is to botch a farewell. I am a person who believes in form, in the harmony of order. Where we can, we must give a meaningful shape. For example--I wonder--could you tell my jumbled story in exactly one hundred chapters, not one more, not one less? I'll tell you, that's one thing I hate about my nickname, the way that number runs on forever. It's important in life to conclude things properly. Only then you can let go. Otherwise you are left with words you should have said but never did, and your heart is heavy with remorse. That bungled goodbye hurts me to this day. I wish so much that I'd had one last look at him in the lifeboat, that I'd provoked him a little, so that I was on his mind. I wish I had said to him then-- yes, I know, to a tiger, but still-- I wish I had said, \"Richard Parker, it's over. We have survived. Can you believe it? I owe you more gratitude than I can express. I couldn't have done it without you. I would like to say it formally: Richard Parker, thank you. Thank you for saving my life. And now go where you must. You have known the confined freedom of a zoo most of your life; now you will know the free confinement of a jungle. I wish you all the best with it. Watch out for Man. He is not your friend. But I hope you remember me as a friend.\"\n(An excerpt from 'Life of Pi')",
+      "question": "What does the narrator dislike about his nickname?",
+      "options": [
+        "It's difficult to pronounce",
+        "His friends bullied him for this",
+        "The number in it goes on forever",
+        "Richard Parker didn't like it"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "I wept like a child. It was not because I was overcome at having survived my ordeal, though I was. Nor was it the presence of my brothers and sisters, though that too was very moving. I was weeping because Richard Parker had left me so unceremoniously. What a terrible thing it is to botch a farewell. I am a person who believes in form, in the harmony of order. Where we can, we must give a meaningful shape. For example--I wonder--could you tell my jumbled story in exactly one hundred chapters, not one more, not one less? I'll tell you, that's one thing I hate about my nickname, the way that number runs on forever. It's important in life to conclude things properly. Only then you can let go. Otherwise you are left with words you should have said but never did, and your heart is heavy with remorse. That bungled goodbye hurts me to this day. I wish so much that I'd had one last look at him in the lifeboat, that I'd provoked him a little, so that I was on his mind. I wish I had said to him then-- yes, I know, to a tiger, but still-- I wish I had said, \"Richard Parker, it's over. We have survived. Can you believe it? I owe you more gratitude than I can express. I couldn't have done it without you. I would like to say it formally: Richard Parker, thank you. Thank you for saving my life. And now go where you must. You have known the confined freedom of a zoo most of your life; now you will know the free confinement of a jungle. I wish you all the best with it. Watch out for Man. He is not your friend. But I hope you remember me as a friend.\"\n(An excerpt from 'Life of Pi')",
+      "question": "The protagonist broke into tears-",
+      "options": [
+        "as he had accomplished his goal",
+        "when he saw his siblings",
+        "when Richard Parker left abruptly",
+        "as Richard Parker wanted a ceremonial exit"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "I wept like a child. It was not because I was overcome at having survived my ordeal, though I was. Nor was it the presence of my brothers and sisters, though that too was very moving. I was weeping because Richard Parker had left me so unceremoniously. What a terrible thing it is to botch a farewell. I am a person who believes in form, in the harmony of order. Where we can, we must give a meaningful shape. For example--I wonder--could you tell my jumbled story in exactly one hundred chapters, not one more, not one less? I'll tell you, that's one thing I hate about my nickname, the way that number runs on forever. It's important in life to conclude things properly. Only then you can let go. Otherwise you are left with words you should have said but never did, and your heart is heavy with remorse. That bungled goodbye hurts me to this day. I wish so much that I'd had one last look at him in the lifeboat, that I'd provoked him a little, so that I was on his mind. I wish I had said to him then-- yes, I know, to a tiger, but still-- I wish I had said, \"Richard Parker, it's over. We have survived. Can you believe it? I owe you more gratitude than I can express. I couldn't have done it without you. I would like to say it formally: Richard Parker, thank you. Thank you for saving my life. And now go where you must. You have known the confined freedom of a zoo most of your life; now you will know the free confinement of a jungle. I wish you all the best with it. Watch out for Man. He is not your friend. But I hope you remember me as a friend.\"\n(An excerpt from 'Life of Pi')",
+      "question": "Who do you think Richard Parker is in the passage?",
+      "options": [
+        "A celebrity",
+        "An elder brother",
+        "an imaginary friend",
+        "A wild animal"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "I wept like a child. It was not because I was overcome at having survived my ordeal, though I was. Nor was it the presence of my brothers and sisters, though that too was very moving. I was weeping because Richard Parker had left me so unceremoniously. What a terrible thing it is to botch a farewell. I am a person who believes in form, in the harmony of order. Where we can, we must give a meaningful shape. For example--I wonder--could you tell my jumbled story in exactly one hundred chapters, not one more, not one less? I'll tell you, that's one thing I hate about my nickname, the way that number runs on forever. It's important in life to conclude things properly. Only then you can let go. Otherwise you are left with words you should have said but never did, and your heart is heavy with remorse. That bungled goodbye hurts me to this day. I wish so much that I'd had one last look at him in the lifeboat, that I'd provoked him a little, so that I was on his mind. I wish I had said to him then-- yes, I know, to a tiger, but still-- I wish I had said, \"Richard Parker, it's over. We have survived. Can you believe it? I owe you more gratitude than I can express. I couldn't have done it without you. I would like to say it formally: Richard Parker, thank you. Thank you for saving my life. And now go where you must. You have known the confined freedom of a zoo most of your life; now you will know the free confinement of a jungle. I wish you all the best with it. Watch out for Man. He is not your friend. But I hope you remember me as a friend.\"\n(An excerpt from 'Life of Pi')",
+      "question": "According to the passage, the narrator's pain for the 'bungled goodbye' is symbolic of the universal human tendency to:",
+      "options": [
+        "overthink the past relationships",
+        "seek validation from others even from animals",
+        "attach deep meaning to goodbyes",
+        "avoid confronting difficult situations"
+      ],
+      "answer": [
+        3
+      ]
+    }
+  ]
+}

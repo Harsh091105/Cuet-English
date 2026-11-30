@@ -1,0 +1,356 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                String               @id @default(cuid())
+  name              String
+  email             String               @unique
+  passwordHash      String
+  role              String               @default("STUDENT") // STUDENT | ADMIN
+  targetCollege     String               @default("SRCC, University of Delhi")
+  classLevel        String               @default("Class 12 CBSE")
+  baselinePercent   Float                @default(50)
+  targetScore       Float                @default(240)
+  targetMaxScore    Float                @default(250)
+  dailyStudyMinutes Int                  @default(45)
+  streakDays        Int                  @default(0)
+  lastStudyDate     String?
+  createdAt         DateTime             @default(now())
+  updatedAt         DateTime             @updatedAt
+
+  testAttempts      TestAttempt[]
+  mistakes          MistakeEntry[]
+  bookmarks         Bookmark[]
+  vocabProgress     VocabularyProgress[]
+  studyPlanItems    StudyPlanItem[]
+  activityLogs      StudyActivityLog[]
+  tutorMessages     TutorMessage[]
+  importedSources   PyqSource[]
+}
+
+model EnglishChapter {
+  id                     String     @id @default(cuid())
+  slug                   String     @unique
+  orderIndex             Int
+  title                  String
+  sectionPart            String
+  category               String
+  isOfficialCoreSyllabus Boolean    @default(true)
+  syllabusTag            String
+  summary                String
+  conceptsMarkdown       String
+  rulesJson              String
+  commonMistakesJson     String
+  cuetPatternNotes       String
+  createdAt              DateTime   @default(now())
+  updatedAt              DateTime   @updatedAt
+
+  questions              Question[]
+  testAttempts           TestAttempt[]
+  mistakes               MistakeEntry[]
+  mockConfigs            MockTestConfig[]
+
+  @@index([category, orderIndex])
+}
+
+model PyqSource {
+  id                String     @id @default(cuid())
+  examName          String     @default("CUET (UG) English (101)")
+  examYear          Int
+  examDate          String?
+  shiftName         String?
+  sourceType        String     @default("OFFICIAL_PYQ")
+  sourceReference   String
+  answerKeyVerified Boolean    @default(true)
+  importedById      String?
+  importedBy        User?      @relation(fields: [importedById], references: [id], onDelete: SetNull)
+  notes             String?
+  importedAt        DateTime   @default(now())
+
+  questions         Question[]
+
+  @@index([examYear])
+}
+
+model RcPassage {
+  id              String     @id @default(cuid())
+  title           String
+  passageText     String
+  passageType     String
+  lengthCategory  String
+  wordCount       Int
+  difficulty      String     @default("CUET_LEVEL")
+  examYear        Int
+  shiftName       String?
+  sourceType      String     @default("OFFICIAL_PYQ")
+  sourceReference String
+  isVerified      Boolean    @default(true)
+  createdAt       DateTime   @default(now())
+
+  questions       Question[]
+  bookmarks       Bookmark[]
+
+  @@index([examYear, passageType])
+}
+
+model Question {
+  id                  String                    @id @default(cuid())
+  ntaQuestionId       String?
+  qNo                 Int?
+  normalizedHash      String                    @unique
+  chapterId           String
+  chapter             EnglishChapter            @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+  rcPassageId         String?
+  rcPassage           RcPassage?                @relation(fields: [rcPassageId], references: [id], onDelete: SetNull)
+  pyqSourceId         String
+  pyqSource           PyqSource                 @relation(fields: [pyqSourceId], references: [id], onDelete: Cascade)
+  questionType        String
+  difficulty          String                    @default("CUET_LEVEL")
+  questionText        String
+  subStatementsJson   String?
+  optionA             String
+  optionB             String
+  optionC             String
+  optionD             String
+  correctOption       String
+  acceptedOptionsJson String?
+  isDropped           Boolean                   @default(false)
+  explanation         String
+  grammarRuleTested   String?
+  hindiHint           String?
+  examYear            Int
+  shiftName           String?
+  sourceType          String                    @default("OFFICIAL_PYQ")
+  sourceReference     String
+  isVerified          Boolean                   @default(true)
+  conceptKey          String?
+  createdAt           DateTime                  @default(now())
+  updatedAt           DateTime                  @updatedAt
+
+  attemptItems        TestAttemptItem[]
+  mistakes            MistakeEntry[]
+  bookmarks           Bookmark[]
+  vocabAppearances    VocabularyPyqAppearance[]
+
+  @@index([chapterId, examYear])
+  @@index([pyqSourceId, qNo])
+  @@index([examYear, sourceType, isVerified])
+  @@index([ntaQuestionId])
+  @@index([conceptKey])
+}
+
+model VocabularyEntry {
+  id                       String                    @id @default(cuid())
+  word                     String                    @unique
+  category                 String
+  meaningSimple            String
+  hindiMeaning             String?
+  synonymsJson             String                    @default("[]")
+  antonymsJson             String                    @default("[]")
+  exampleSentence          String
+  contextualUsage          String?
+  difficulty               String                    @default("CUET_LEVEL")
+  relatedWordsJson         String                    @default("[]")
+  memoryTrick              String?
+  isVerifiedPyq            Boolean                   @default(false)
+  verifiedAppearancesCount Int                       @default(0)
+  appearedYearsJson        String                    @default("[]")
+  createdAt                DateTime                  @default(now())
+  updatedAt                DateTime                  @updatedAt
+
+  appearances              VocabularyPyqAppearance[]
+  progress                 VocabularyProgress[]
+  bookmarks                Bookmark[]
+
+  @@index([category, isVerifiedPyq])
+}
+
+model VocabularyPyqAppearance {
+  id              String          @id @default(cuid())
+  vocabularyId    String
+  vocabulary      VocabularyEntry @relation(fields: [vocabularyId], references: [id], onDelete: Cascade)
+  questionId      String
+  question        Question        @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  examYear        Int
+  shiftName       String?
+  testedAs        String
+  sourceReference String
+
+  @@unique([vocabularyId, questionId])
+  @@index([examYear])
+}
+
+model VocabularyProgress {
+  id             String          @id @default(cuid())
+  userId         String
+  user           User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  vocabularyId   String
+  vocabulary     VocabularyEntry @relation(fields: [vocabularyId], references: [id], onDelete: Cascade)
+  status         String          @default("NEW")
+  repetitions    Int             @default(0)
+  easeFactor     Float           @default(2.5)
+  intervalDays   Int             @default(1)
+  correctCount   Int             @default(0)
+  incorrectCount Int             @default(0)
+  lastReviewedAt DateTime?
+  nextReviewAt   DateTime        @default(now())
+
+  @@unique([userId, vocabularyId])
+  @@index([userId, nextReviewAt])
+}
+
+model MockTestConfig {
+  id              String          @id @default(cuid())
+  title           String
+  description     String
+  mode            String
+  totalQuestions  Int
+  durationMinutes Int
+  marksCorrect    Float           @default(5)
+  marksIncorrect  Float           @default(-1)
+  chapterId       String?
+  chapter         EnglishChapter? @relation(fields: [chapterId], references: [id], onDelete: SetNull)
+  examYear        Int?
+  isActive        Boolean         @default(true)
+  createdAt       DateTime        @default(now())
+}
+
+model TestAttempt {
+  id                   String            @id @default(cuid())
+  userId               String
+  user                 User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title                String
+  mode                 String
+  chapterId            String?
+  chapter              EnglishChapter?   @relation(fields: [chapterId], references: [id], onDelete: SetNull)
+  examYear             Int?
+  totalQuestions       Int
+  durationSeconds      Int
+  remainingSeconds     Int
+  marksCorrect         Float             @default(5)
+  marksIncorrect       Float             @default(-1)
+  isTimed              Boolean           @default(true)
+  status               String            @default("IN_PROGRESS")
+  currentQuestionIndex Int               @default(0)
+  scoreObtained        Float             @default(0)
+  maxPossibleScore     Float             @default(0)
+  correctCount         Int               @default(0)
+  incorrectCount       Int               @default(0)
+  unattemptedCount     Int               @default(0)
+  accuracyPercent      Float             @default(0)
+  timeTakenSeconds     Int               @default(0)
+  startedAt            DateTime          @default(now())
+  lastActivityAt       DateTime          @default(now())
+  submittedAt          DateTime?
+
+  items                TestAttemptItem[]
+
+  @@index([userId, status])
+  @@index([userId, startedAt])
+}
+
+model TestAttemptItem {
+  id               String      @id @default(cuid())
+  attemptId        String
+  attempt          TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  questionId       String
+  question         Question    @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  orderIndex       Int
+  selectedOption   String?
+  paletteStatus    String      @default("NOT_VISITED")
+  isFlagged        Boolean     @default(false)
+  isStarred        Boolean     @default(false)
+  isCorrect        Boolean?
+  marksAwarded     Float       @default(0)
+  timeSpentSeconds Int         @default(0)
+  updatedAt        DateTime    @updatedAt
+
+  @@unique([attemptId, orderIndex])
+  @@index([attemptId])
+}
+
+model MistakeEntry {
+  id                             String         @id @default(cuid())
+  userId                         String
+  user                           User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  questionId                     String
+  question                       Question       @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  chapterId                      String
+  chapter                        EnglishChapter @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+  lastWrongOption                String
+  mistakeCount                   Int            @default(1)
+  consecutiveCorrectSinceMistake Int            @default(0)
+  isMastered                     Boolean        @default(false)
+  firstMistakeAt                 DateTime       @default(now())
+  lastMistakeAt                  DateTime       @default(now())
+  lastReviewedAt                 DateTime?
+
+  @@unique([userId, questionId])
+  @@index([userId, isMastered])
+}
+
+model Bookmark {
+  id           String           @id @default(cuid())
+  userId       String
+  user         User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  questionId   String?
+  question     Question?        @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  rcPassageId  String?
+  rcPassage    RcPassage?       @relation(fields: [rcPassageId], references: [id], onDelete: Cascade)
+  vocabularyId String?
+  vocabulary   VocabularyEntry? @relation(fields: [vocabularyId], references: [id], onDelete: Cascade)
+  note         String?
+  createdAt    DateTime         @default(now())
+
+  @@index([userId])
+}
+
+model StudyPlanItem {
+  id             String   @id @default(cuid())
+  userId         String
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  planDate       String
+  taskType       String
+  title          String
+  description    String
+  targetCount    Int
+  completedCount Int      @default(0)
+  isCompleted    Boolean  @default(false)
+  chapterSlug    String?
+  priorityReason String
+  createdAt      DateTime @default(now())
+
+  @@index([userId, planDate])
+}
+
+model StudyActivityLog {
+  id              String @id @default(cuid())
+  userId          String
+  user            User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  activityDate    String
+  questionsSolved Int    @default(0)
+  correctCount    Int    @default(0)
+  minutesSpent    Int    @default(0)
+  vocabReviewed   Int    @default(0)
+
+  @@unique([userId, activityDate])
+}
+
+model TutorMessage {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  role         String
+  content      String
+  providerUsed String   @default("OFFLINE_RULE_TUTOR")
+  questionId   String?
+  createdAt    DateTime @default(now())
+
+  @@index([userId, createdAt])
+}

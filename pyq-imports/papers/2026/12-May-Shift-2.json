@@ -1,0 +1,668 @@
+{
+  "year": 2026,
+  "dateAndShift": "12 May Shift 2",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Match the words in List-I with their antonyms in List-II\nList-I | List-II\n(A) covetous | (I) spruce\n(B) peevish | (II) stable\n(C) squalid | (III) magnanimous\n(D) vagrant | (IV) amiable",
+      "options": [
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (IV), (B) - (II), (C) - (III), (D) - (I)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Fill in the blank with the correct word from the given options:-\nJust______is necessary for handling chemicals in the lab.",
+      "options": [
+        "The little",
+        "few",
+        "a little",
+        "Less"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Select the word that is the exact opposite of the underlined word given below :\nBENEVOLENCE",
+      "options": [
+        "Generosity",
+        "Politeness",
+        "Rudeness",
+        "Unkindness"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Rearrange the following phrases in the correct sequence to form a meaningful sentence-\n(A) as the old woman and the little girl passed\n(B) he stood speechless\n(C) and humbled by the experience\n(D) out of sight together",
+      "options": [
+        "(B), (A), (C), (D)",
+        "(A), (B), (C), (D)",
+        "(B), (A), (D), (C)",
+        "(B), (C), (A), (D)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Match the idioms in List-I with their meanings in List-II\nList-I | List-II\n(A) The road to hell is paved with good intentions | (I) doing many things at a time\n(B) Even Homer sometimes nods | (II) being optimistic is man's nature\n(C) Have too many irons in the fire | (III) the most gifted ones are also not at their best all the time\n(D) Hope springs eternal in the human breast | (IV) to be counted, good thoughts require meaningful action",
+      "options": [
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (III), (B) - (IV), (C) - (II), (D) - (I)",
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Fill in the blank with the appropriate option to complete the sentence.\nToday the market is flooded with the state of art equipment for the most melodious ______ effects.",
+      "options": [
+        "aural",
+        "oral",
+        "auricle",
+        "oracle"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Select one word to substitute the following phrase from the options given below :-\nA short piece of music, especially an introduction to a longer piece.",
+      "options": [
+        "Epilogue",
+        "Epitome",
+        "Prologue",
+        "Prelude"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Choose the correct word from the given options to complete the sentence:-\nIf you do something you don't really want to do, you do it ________.",
+      "options": [
+        "fervently",
+        "valiantly",
+        "reluctantly",
+        "zealously"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Choose the appropriate word similar in meaning to the underlined word in the sentence given below:-\nThe newly initiated monk is a neophyte who is learning meditative techniques at the Yoga center.",
+      "options": [
+        "Sage",
+        "Veteran",
+        "Master",
+        "Novice"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Choose the most appropriate word from the given options to fill in the blank in the following sentence:-\n_____ there is life, there is hope.",
+      "options": [
+        "While",
+        "When",
+        "If",
+        "Where"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Match the phrasal verbs given in List-I with their meanings in List-II :-\nList-I | List-II\n(A) Run out | (I) Overflow\n(B) Run over | (II) Accumulate\n(C) Run through | (III) Expire\n(D) Run up | (IV) Discuss",
+      "options": [
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)",
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Choose the correct word from the options given below to fill in the blank:-\nHad she _______ the importance of this conference, she would have made sure to attend.",
+      "options": [
+        "knew",
+        "known",
+        "knows",
+        "been knowing"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Choose the correct option to complete the given sentence:\nThough I was in Mumbai for a week I could meet him____ only.",
+      "options": [
+        "regularly",
+        "lately",
+        "briefly",
+        "frequently"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Select the sentence(s) in which the highlighted word is used correctly.\n(A) I fancy reading romantic poetry because it is enchanting.\n(B) Students of English Literature are encouraged to read poems else they will not be able to appreciate the language.\n(C) My cat jumped wildly so it heard the word treat.\n(D) That is the resort where we are planning to stay this summer vacation.",
+      "options": [
+        "(A), (B) and (D) only",
+        "(A), (B) and (C) only",
+        "(B), (C) and (D) only",
+        "(A), (C) and (D) only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Choose the correctly spelled word from the given options.",
+      "options": [
+        "entrepreneurship",
+        "entreprneurship",
+        "entreprenership",
+        "entreprunership"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Choose the correct pair from the given options to fill in the blanks.\nWhile she __________ the answer sheets, she found that one paper __________ from the room.",
+      "options": [
+        "was evaluating, had disappeared",
+        "had evaluated, disappeared",
+        "evaluated, disappeared",
+        "had been evaluating, disappeared"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Choose the most suitable synonyms to replace the underlined word:-\nAmit leads a simple and minimalist life, avoiding any extravagant activities.\n(A) Spendthrift\n(B) Prodigal\n(C) Thrifty\n(D) Miserly",
+      "options": [
+        "(A) and (B) only",
+        "(B) and (D) only",
+        "(A), and (C) only",
+        "(B) and (D) only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Fill in the blank with the correct word from the options given below to make a meaningful sentence:-\nBeing a true _________Anna remained poised and calm despite hardships.",
+      "options": [
+        "cynic",
+        "nihilist",
+        "fatalist",
+        "optimist"
+      ],
+      "answer": [
+        3,
+        4
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Fill in the blank with the suitable word from the options given below.\nThe marriage was performed according to the Christian ______.",
+      "options": [
+        "rights",
+        "rites",
+        "writes",
+        "wright"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Select the correct option that is similar in meaning to the word given below:-\nAlfresco",
+      "options": [
+        "Outdoor",
+        "Outsource",
+        "Output",
+        "Outcome"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Match the phrases given in List-I with the figure of speech given in List-II\nList-I | List-II\n(A) An ambassador is an honest man who lies abroad for the welfare of his country. | (I) Antithesis\n(B) Death lays his icy hands on kings | (II) Metaphor\n(C) Give every man thy ear, but few thy voice. | (III) Personification\n(D) The painter has left his imprints on the sands of time. | (IV) Pun",
+      "options": [
+        "(A) - (II), (B) - (III), (C) - (I), (D) - (IV)",
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)",
+        "(A) - (I), (B) - (IV), (C) - (II), (D) - (III)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Select the sentence from the given options that has used the correct idiomatic expressions of color :-",
+      "options": [
+        "The boss sees everything in black and white.",
+        "Her mistakes left her pink faced.",
+        "We saw her turning yellow when her competitor walked the ramp with aplomb.",
+        "My new car is like a gray elephant."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Rearrange the following phrases in the correct sequence to form a meaningful sentence.\n(A) is no longer a privilege\n(B) that only the elite enjoy\n(C) quality education\n(D) in the modern day world",
+      "options": [
+        "(C), (B), (A), (D)",
+        "(D), (C), (A), (B)",
+        "(A), (C), (D), (B)",
+        "(A), (C), (D), (B)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Choose the indirect form of the following sentence from the option given:\nHe said to the guest, \"Would you mind taking off your shoes before entering the house?\"",
+      "options": [
+        "He requested the guest to take off his shoes before entering the house.",
+        "He told the guest that he must take off his shoes before entering the house.",
+        "He insisted to the guests that the shoes were to be taken off before entering the house.",
+        "He commanded the guest to take off his shoes if he wished to enter the house."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Rearrange the following phrases into a meaningful sentence. The beginning of the sentence has been given below:-\nA unique feature_________\n(A) anywhere else in the world\n(B) lies in its immense variety\n(C) and diversity that is not found\n(D) of India's greatness",
+      "options": [
+        "(B), (C), (A), (D)",
+        "(D), (B), (C), (A)",
+        "(D), (A), (B), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Fill in the blank with the correct word from the options given below :-\nThe graffiti artist took inspiration __________ Pinterest for the new installation project.",
+      "options": [
+        "by",
+        "from",
+        "in",
+        "for"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Choose the most appropriate word to fill in the blank.\nThe automobile industry suddenly ________ the prices of premium segment cars.",
+      "options": [
+        "rise",
+        "rose",
+        "raised",
+        "risen"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Choose a grammatically correct sentence from the given options:",
+      "options": [
+        "Sophia bought a cotton beautiful blue dress.",
+        "Sophia bought a blue cotton beautiful dress.",
+        "Sophia bought a beautiful blue cotton dress.",
+        "Sophia bought a cotton blue beautiful dress."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Fill in the blanks in List-I with the correct words given in List-II\nList-I | List-II\n(A) He _________ the offer for setting up a new venture by the well known builder. | (I) worked up\n(B) He was advised to _________ on his sugar intake. | (II) jumped at\n(C) The thief _________ with all the cash and jewellery. | (III) cut down\n(D) She has a habit of getting _________ when the issue concerns her children. | (IV) made off",
+      "options": [
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)",
+        "(A) - (III), (B) - (IV), (C) - (II), (D) - (I)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Match the words given in List-I with their expanded forms given in List-II:-\nList-I (Words) | List-II (Expanded forms)\n(A) agorophobia | (I) fear of heights\n(B) altiphobia | (II) fear of public/open spaces\n(C) aerophobia | (III) fear of pain\n(D) algophobia | (IV) fear of air",
+      "options": [
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (II), (C) - (IV), (D) - (I)",
+        "(A) - (I), (B) - (IV), (C) - (III), (D) - (II)",
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Choose the appropriate word to fill in the blank in the given sentence:-\nThe South of Oman is the cradle _______ frankincense, the aromatic 'white gold'.",
+      "options": [
+        "for",
+        "of",
+        "in",
+        "by"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Rearrange the following phrases in the correct sequence to form a meaningful sentence:-\n(A) is revealed by what you choose to do\n(B) when no one is watching\n(C) and how you behave in moments of solitude\n(D) the true measure of your character",
+      "options": [
+        "(D), (B), (C), (A)",
+        "(D), (A), (B), (C)",
+        "(B), (D), (A), (C)",
+        "(B), (C), (A), (D)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Select one word for the following sentence from the given options :-\nA place where birds are kept",
+      "options": [
+        "Apiary",
+        "Aviary",
+        "Dairy",
+        "Eyrie"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Rearrange the following phrases in the correct sequence to form a meaningful sentence:-\n(A) he claimed was a lucky plant\n(B) three pencil-sized stalks braided together\n(C) my friend Manish gave me a bamboo plant with\n(D) in a deep-green pottery bowl which",
+      "options": [
+        "(C), (A), (D), (B)",
+        "(A), (C), (D), (B)",
+        "(C), (B), (D), (A)",
+        "(A), (D), (B), (C)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Choose the correct figure of speech used in the sentence from the options given below:-\nThe daffodils bade the fly goodbye.",
+      "options": [
+        "Personification",
+        "Metaphor",
+        "Transferred Epithet",
+        "Metonymy"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Choose the correct passive construction of the given sentence :-\nThe jury will announce the verdict in the evening.",
+      "options": [
+        "The verdict will be announced by the jury in the evening.",
+        "The verdict will be announced by the jury by the evening.",
+        "The verdict had been announced by the jury by the evening.",
+        "The verdict must be announced by the jury by the evening."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Choose the correctly spelled word from the given options:",
+      "options": [
+        "Dansuese",
+        "Danseuse",
+        "Danseus",
+        "Dansuace"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Match the words given in List-I with the Antonyms given in List-II :-\nList-I (Words) | List-II (Antonyms)\n(A) Vivid | (I) Buoyant\n(B) Mythical | (II) Flexible\n(C) Obstinate | (III) Vague\n(D) Morbid | (IV) Real",
+      "options": [
+        "(A-III), (B-IV), (C-II), (D-I)",
+        "(A-II), (B-I), (C-III), (D-IV)",
+        "(A-I), (B-II), (C-III), (D-IV)",
+        "(A-IV), (B-III), (C-II), (D-I)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Fill in the blank with the appropriate option to make a meaningful sentence.\nThe abstract storyline will not ______ with the masses.",
+      "options": [
+        "go by",
+        "go into",
+        "go down",
+        "go through"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Match the idioms given in List-I with the correct meanings given in List-II :-\nList-I (Idioms) | List-II (Meanings)\n(A) On pins and needles | (I) To apologize\n(B) Fabian policy | (II) To ignore\n(C) To eat a humble pie | (III) Very anxious and tense\n(D) To give a cold shoulder | (IV) Strategy of deliberate delay",
+      "options": [
+        "(A)-I, (B)-II, (C)-III, (D)-IV",
+        "(A)-IV, (B)-I, (C)-II, (D)-III",
+        "(A)-II, (B)-III, (C)-IV, (D)-I",
+        "(A)-III, (B)-IV, (C)-I, (D)-II"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "My father and I stood atop a lofty church tower overlooking a quaint Italian town not far from our home in Rome. I remember wondering what purpose had prompted this sudden expedition.\n\"Look down, Elsa\", he instructed softly. Summoning my courage, I gazed at the intricate labyrinth below- a cluster of winding, serpentine streets converging upon a modest central square. \"See, carisimma\", Father continued with gentle conviction, \"there is always more than one path that leads to the square. Life mirrors that very truth-if a single road does not take you to your destination, you must have the wisdom and courage to seek another.\"\nAt that instant, I began to discern the quiet intent behind his lesson. Earlier that morning, I had implored my mother to intervene about the dreadful school lunches my sister and I were compelled to endure, but she had dismissed my complaint as trivial. When I turned to Father for help, he, too, had declined to act directly. Instead, he had brought me to this tower---- not to lecture, but to impart, through vision and reflection, the art of thinking differently. By the time we descended, my mind had conceived a plan.\nThe next day at school, I discreetly poured my unappetizing soup into a bottle, smuggled it home, and persuaded our cook to serve it to Mother at dinner. The scheme unfolded flawlessly. After the first spoonful, she spluttered indignantly, \"The cook must have lost her senses!\" My sister and I quickly confessed, and Mother, now convinced, promised to take up our case at school the following day.\nIn the years that followed, that singular lesson revealed its profound depth. I learned that passive acceptance of an apparent impasse often paves the way to defeat, whereas an imaginative and tenacious pursuit of alternatives can transform barriers into opportunities.\nIndeed, it was this very belief in alternate routes-this refusal to concede to dead ends-that later illuminated my path toward my first modest triumph as a designer.",
+      "question": "How does the author's recollection of this childhood episode symbolically mirror her later career as a designer?",
+      "options": [
+        "Both reveal her preference for avoiding challenges.",
+        "Both show her reluctance to take risks.",
+        "Both demonstrate her inclination to defy convention and innovate solutions.",
+        "Both reflect her dependence on other's opinions."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "My father and I stood atop a lofty church tower overlooking a quaint Italian town not far from our home in Rome. I remember wondering what purpose had prompted this sudden expedition.\n\"Look down, Elsa\", he instructed softly. Summoning my courage, I gazed at the intricate labyrinth below- a cluster of winding, serpentine streets converging upon a modest central square. \"See, carisimma\", Father continued with gentle conviction, \"there is always more than one path that leads to the square. Life mirrors that very truth-if a single road does not take you to your destination, you must have the wisdom and courage to seek another.\"\nAt that instant, I began to discern the quiet intent behind his lesson. Earlier that morning, I had implored my mother to intervene about the dreadful school lunches my sister and I were compelled to endure, but she had dismissed my complaint as trivial. When I turned to Father for help, he, too, had declined to act directly. Instead, he had brought me to this tower---- not to lecture, but to impart, through vision and reflection, the art of thinking differently. By the time we descended, my mind had conceived a plan.\nThe next day at school, I discreetly poured my unappetizing soup into a bottle, smuggled it home, and persuaded our cook to serve it to Mother at dinner. The scheme unfolded flawlessly. After the first spoonful, she spluttered indignantly, \"The cook must have lost her senses!\" My sister and I quickly confessed, and Mother, now convinced, promised to take up our case at school the following day.\nIn the years that followed, that singular lesson revealed its profound depth. I learned that passive acceptance of an apparent impasse often paves the way to defeat, whereas an imaginative and tenacious pursuit of alternatives can transform barriers into opportunities.\nIndeed, it was this very belief in alternate routes-this refusal to concede to dead ends-that later illuminated my path toward my first modest triumph as a designer.",
+      "question": "Which of the following sentences best captures the shift in tone between the beginning and end of the passage?",
+      "options": [
+        "From frustration to enlightenment.",
+        "From confidence to confusion.",
+        "From despair to detachment.",
+        "From anger to sarcasm."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "My father and I stood atop a lofty church tower overlooking a quaint Italian town not far from our home in Rome. I remember wondering what purpose had prompted this sudden expedition.\n\"Look down, Elsa\", he instructed softly. Summoning my courage, I gazed at the intricate labyrinth below- a cluster of winding, serpentine streets converging upon a modest central square. \"See, carisimma\", Father continued with gentle conviction, \"there is always more than one path that leads to the square. Life mirrors that very truth-if a single road does not take you to your destination, you must have the wisdom and courage to seek another.\"\nAt that instant, I began to discern the quiet intent behind his lesson. Earlier that morning, I had implored my mother to intervene about the dreadful school lunches my sister and I were compelled to endure, but she had dismissed my complaint as trivial. When I turned to Father for help, he, too, had declined to act directly. Instead, he had brought me to this tower---- not to lecture, but to impart, through vision and reflection, the art of thinking differently. By the time we descended, my mind had conceived a plan.\nThe next day at school, I discreetly poured my unappetizing soup into a bottle, smuggled it home, and persuaded our cook to serve it to Mother at dinner. The scheme unfolded flawlessly. After the first spoonful, she spluttered indignantly, \"The cook must have lost her senses!\" My sister and I quickly confessed, and Mother, now convinced, promised to take up our case at school the following day.\nIn the years that followed, that singular lesson revealed its profound depth. I learned that passive acceptance of an apparent impasse often paves the way to defeat, whereas an imaginative and tenacious pursuit of alternatives can transform barriers into opportunities.\nIndeed, it was this very belief in alternate routes-this refusal to concede to dead ends-that later illuminated my path toward my first modest triumph as a designer.",
+      "question": "What can be deduced about father's method of teaching an important life lesson to Elsa?",
+      "options": [
+        "He believed in silent observation rather than verbal instruction.",
+        "He preferred symbolic and experiential learning to direct teaching.",
+        "He thought children should find their own way without any guidance.",
+        "He wanted to discourage Elsa from questioning her mother's authority."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "My father and I stood atop a lofty church tower overlooking a quaint Italian town not far from our home in Rome. I remember wondering what purpose had prompted this sudden expedition.\n\"Look down, Elsa\", he instructed softly. Summoning my courage, I gazed at the intricate labyrinth below- a cluster of winding, serpentine streets converging upon a modest central square. \"See, carisimma\", Father continued with gentle conviction, \"there is always more than one path that leads to the square. Life mirrors that very truth-if a single road does not take you to your destination, you must have the wisdom and courage to seek another.\"\nAt that instant, I began to discern the quiet intent behind his lesson. Earlier that morning, I had implored my mother to intervene about the dreadful school lunches my sister and I were compelled to endure, but she had dismissed my complaint as trivial. When I turned to Father for help, he, too, had declined to act directly. Instead, he had brought me to this tower---- not to lecture, but to impart, through vision and reflection, the art of thinking differently. By the time we descended, my mind had conceived a plan.\nThe next day at school, I discreetly poured my unappetizing soup into a bottle, smuggled it home, and persuaded our cook to serve it to Mother at dinner. The scheme unfolded flawlessly. After the first spoonful, she spluttered indignantly, \"The cook must have lost her senses!\" My sister and I quickly confessed, and Mother, now convinced, promised to take up our case at school the following day.\nIn the years that followed, that singular lesson revealed its profound depth. I learned that passive acceptance of an apparent impasse often paves the way to defeat, whereas an imaginative and tenacious pursuit of alternatives can transform barriers into opportunities.\nIndeed, it was this very belief in alternate routes-this refusal to concede to dead ends-that later illuminated my path toward my first modest triumph as a designer.",
+      "question": "What can you infer about Elsa's personality from her response to the situation at the school lunches?",
+      "options": [
+        "She was passive and accepted authority without question.",
+        "She was obedient but lacked imagination.",
+        "She was resourceful and capable of turning frustration into creative action.",
+        "She relied completely on her parents to solve her problems."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "My father and I stood atop a lofty church tower overlooking a quaint Italian town not far from our home in Rome. I remember wondering what purpose had prompted this sudden expedition.\n\"Look down, Elsa\", he instructed softly. Summoning my courage, I gazed at the intricate labyrinth below- a cluster of winding, serpentine streets converging upon a modest central square. \"See, carisimma\", Father continued with gentle conviction, \"there is always more than one path that leads to the square. Life mirrors that very truth-if a single road does not take you to your destination, you must have the wisdom and courage to seek another.\"\nAt that instant, I began to discern the quiet intent behind his lesson. Earlier that morning, I had implored my mother to intervene about the dreadful school lunches my sister and I were compelled to endure, but she had dismissed my complaint as trivial. When I turned to Father for help, he, too, had declined to act directly. Instead, he had brought me to this tower---- not to lecture, but to impart, through vision and reflection, the art of thinking differently. By the time we descended, my mind had conceived a plan.\nThe next day at school, I discreetly poured my unappetizing soup into a bottle, smuggled it home, and persuaded our cook to serve it to Mother at dinner. The scheme unfolded flawlessly. After the first spoonful, she spluttered indignantly, \"The cook must have lost her senses!\" My sister and I quickly confessed, and Mother, now convinced, promised to take up our case at school the following day.\nIn the years that followed, that singular lesson revealed its profound depth. I learned that passive acceptance of an apparent impasse often paves the way to defeat, whereas an imaginative and tenacious pursuit of alternatives can transform barriers into opportunities.\nIndeed, it was this very belief in alternate routes-this refusal to concede to dead ends-that later illuminated my path toward my first modest triumph as a designer.",
+      "question": "The expression \"See carisimma\" used by the father, serves to convey--------",
+      "options": [
+        "rebuke",
+        "affection",
+        "disgust",
+        "indifference"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "It is twilight. A thick wet snow is slowly twirling around the newly lighted street lamps and lying in soft thin layers on roofs, on horses' backs, on people's shoulders and hats. The cab driver, Iona Potapov, is quite white and looks like a phantom: he is bent double as far as a human body can bend double; he is seated on his box; he never makes a move. If a whole snowdrift fell on him, it seems as if he would not find it necessary to shake it off. His little horse is also quite white, and remains motionless; its immobility, its angularity and its straight wooden-looking legs, even close by, give it the appearance of a gingerbread horse worth a kopek. It is, no doubt, plunged in deep thought. If you were snatched from the plough, from your usual gray surroundings, and were thrown into this slough full of monstrous lights, unceasing noise and hurrying people, you too would find it difficult not to think.\nIona and his little horse have not moved from their place for a long while. They left their yard before dinner and, up to now, not a fare. The evening mist is descending over the town, the white lights of the lamps are replacing brighter rays, and the hubbub of the street is getting louder. 'Cabby for Viborg Way!' suddenly hears Iona. 'Cabby!'\nIona jumps and, through his snow-covered eyelashes, sees an officer in a greatcoat, with his hood over his head. 'Viborg Way!' the officer repeats. 'Are you asleep, eh? Viborg Way!'\nWith a nod of assent Iona picks up the reins, in consequence of which layers of snow slip off the horse's back and neck. The officer seats himself in the sleigh, the cabdriver smacks his lips to encourage his horse, stretches out his neck like a swan, sits up and, more from habit than necessity, brandishes his whip.",
+      "question": "The horse is lost in deep thought because____.",
+      "options": [
+        "he was feeling cold",
+        "he was hungry",
+        "he had been pushed into an alien environment",
+        "city lights were hurting his eyes"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "It is twilight. A thick wet snow is slowly twirling around the newly lighted street lamps and lying in soft thin layers on roofs, on horses' backs, on people's shoulders and hats. The cab driver, Iona Potapov, is quite white and looks like a phantom: he is bent double as far as a human body can bend double; he is seated on his box; he never makes a move. If a whole snowdrift fell on him, it seems as if he would not find it necessary to shake it off. His little horse is also quite white, and remains motionless; its immobility, its angularity and its straight wooden-looking legs, even close by, give it the appearance of a gingerbread horse worth a kopek. It is, no doubt, plunged in deep thought. If you were snatched from the plough, from your usual gray surroundings, and were thrown into this slough full of monstrous lights, unceasing noise and hurrying people, you too would find it difficult not to think.\nIona and his little horse have not moved from their place for a long while. They left their yard before dinner and, up to now, not a fare. The evening mist is descending over the town, the white lights of the lamps are replacing brighter rays, and the hubbub of the street is getting louder. 'Cabby for Viborg Way!' suddenly hears Iona. 'Cabby!'\nIona jumps and, through his snow-covered eyelashes, sees an officer in a greatcoat, with his hood over his head. 'Viborg Way!' the officer repeats. 'Are you asleep, eh? Viborg Way!'\nWith a nod of assent Iona picks up the reins, in consequence of which layers of snow slip off the horse's back and neck. The officer seats himself in the sleigh, the cabdriver smacks his lips to encourage his horse, stretches out his neck like a swan, sits up and, more from habit than necessity, brandishes his whip.",
+      "question": "The figure of speech used in 'stretches out his neck like a swan' is:",
+      "options": [
+        "Simile",
+        "Hyperbole",
+        "Synedoche",
+        "Personification"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "It is twilight. A thick wet snow is slowly twirling around the newly lighted street lamps and lying in soft thin layers on roofs, on horses' backs, on people's shoulders and hats. The cab driver, Iona Potapov, is quite white and looks like a phantom: he is bent double as far as a human body can bend double; he is seated on his box; he never makes a move. If a whole snowdrift fell on him, it seems as if he would not find it necessary to shake it off. His little horse is also quite white, and remains motionless; its immobility, its angularity and its straight wooden-looking legs, even close by, give it the appearance of a gingerbread horse worth a kopek. It is, no doubt, plunged in deep thought. If you were snatched from the plough, from your usual gray surroundings, and were thrown into this slough full of monstrous lights, unceasing noise and hurrying people, you too would find it difficult not to think.\nIona and his little horse have not moved from their place for a long while. They left their yard before dinner and, up to now, not a fare. The evening mist is descending over the town, the white lights of the lamps are replacing brighter rays, and the hubbub of the street is getting louder. 'Cabby for Viborg Way!' suddenly hears Iona. 'Cabby!'\nIona jumps and, through his snow-covered eyelashes, sees an officer in a greatcoat, with his hood over his head. 'Viborg Way!' the officer repeats. 'Are you asleep, eh? Viborg Way!'\nWith a nod of assent Iona picks up the reins, in consequence of which layers of snow slip off the horse's back and neck. The officer seats himself in the sleigh, the cabdriver smacks his lips to encourage his horse, stretches out his neck like a swan, sits up and, more from habit than necessity, brandishes his whip.",
+      "question": "The opening lines suggest that Iona is:",
+      "options": [
+        "old and tranquil",
+        "old and dejected",
+        "old but energetic",
+        "old but spirited"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "It is twilight. A thick wet snow is slowly twirling around the newly lighted street lamps and lying in soft thin layers on roofs, on horses' backs, on people's shoulders and hats. The cab driver, Iona Potapov, is quite white and looks like a phantom: he is bent double as far as a human body can bend double; he is seated on his box; he never makes a move. If a whole snowdrift fell on him, it seems as if he would not find it necessary to shake it off. His little horse is also quite white, and remains motionless; its immobility, its angularity and its straight wooden-looking legs, even close by, give it the appearance of a gingerbread horse worth a kopek. It is, no doubt, plunged in deep thought. If you were snatched from the plough, from your usual gray surroundings, and were thrown into this slough full of monstrous lights, unceasing noise and hurrying people, you too would find it difficult not to think.\nIona and his little horse have not moved from their place for a long while. They left their yard before dinner and, up to now, not a fare. The evening mist is descending over the town, the white lights of the lamps are replacing brighter rays, and the hubbub of the street is getting louder. 'Cabby for Viborg Way!' suddenly hears Iona. 'Cabby!'\nIona jumps and, through his snow-covered eyelashes, sees an officer in a greatcoat, with his hood over his head. 'Viborg Way!' the officer repeats. 'Are you asleep, eh? Viborg Way!'\nWith a nod of assent Iona picks up the reins, in consequence of which layers of snow slip off the horse's back and neck. The officer seats himself in the sleigh, the cabdriver smacks his lips to encourage his horse, stretches out his neck like a swan, sits up and, more from habit than necessity, brandishes his whip.",
+      "question": "Select the synonym of the word phantom.",
+      "options": [
+        "a comic character",
+        "ghost",
+        "dwarf",
+        "goblin"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "It is twilight. A thick wet snow is slowly twirling around the newly lighted street lamps and lying in soft thin layers on roofs, on horses' backs, on people's shoulders and hats. The cab driver, Iona Potapov, is quite white and looks like a phantom: he is bent double as far as a human body can bend double; he is seated on his box; he never makes a move. If a whole snowdrift fell on him, it seems as if he would not find it necessary to shake it off. His little horse is also quite white, and remains motionless; its immobility, its angularity and its straight wooden-looking legs, even close by, give it the appearance of a gingerbread horse worth a kopek. It is, no doubt, plunged in deep thought. If you were snatched from the plough, from your usual gray surroundings, and were thrown into this slough full of monstrous lights, unceasing noise and hurrying people, you too would find it difficult not to think.\nIona and his little horse have not moved from their place for a long while. They left their yard before dinner and, up to now, not a fare. The evening mist is descending over the town, the white lights of the lamps are replacing brighter rays, and the hubbub of the street is getting louder. 'Cabby for Viborg Way!' suddenly hears Iona. 'Cabby!'\nIona jumps and, through his snow-covered eyelashes, sees an officer in a greatcoat, with his hood over his head. 'Viborg Way!' the officer repeats. 'Are you asleep, eh? Viborg Way!'\nWith a nod of assent Iona picks up the reins, in consequence of which layers of snow slip off the horse's back and neck. The officer seats himself in the sleigh, the cabdriver smacks his lips to encourage his horse, stretches out his neck like a swan, sits up and, more from habit than necessity, brandishes his whip.",
+      "question": "What do 'monstrous lights, unceasing noise and hurrying people' indicate?",
+      "options": [
+        "Suburbian attitude",
+        "Lonely in a crowd",
+        "Glitter of busy city",
+        "Soul-less city life"
+      ],
+      "answer": [
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "26 May Shift 1",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Choose the correctly spelt word from the options given below:",
+      "options": [
+        "Crystelise",
+        "Cristallise",
+        "Crystallise",
+        "Cristalise"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Choose the most apporpriate passive construction/s from the options given for the following sentence.\nMr. Parashar teaches us grammar.\n(A) Grammar is taught to us by Mr. Parashar.\n(B) Grammar has been taught to us by Mr. Parashar.\n(C) We are taught grammar by Mr. Parashar.\n(D) We have taught grammar by Mr. Parashar.",
+      "options": [
+        "(A) and (C) only",
+        "(A) only",
+        "(D) only",
+        "(B) and (C) only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Choose the most appropriate synonym for benediction from the given options:",
+      "options": [
+        "Curse",
+        "Resistance",
+        "Blessing",
+        "Apprehension"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Which of the following sentences are grammatically correct?\n(A) Rama is her eldest daughter.\n(B) The Sun Temple is the eldest temple in Odisha.\n(C) Rama is elder than Adyasha.\n(D) Kailashnath is the oldest monolithic temple in India.",
+      "options": [
+        "(B) and (D) only",
+        "(A), (B) and (D) only",
+        "(A) and (D) only",
+        "(B), (C) and (D) only"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Choose the most appropriate antonym from the given options for the word Tumultuous :",
+      "options": [
+        "Violent",
+        "Harmonious",
+        "Significant",
+        "Riotous"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Choose the appropriate word which can replace the given group of words.\nA person who attacks cherished beliefs or institutions.",
+      "options": [
+        "Mercenary",
+        "Epicureanist",
+        "Iconoclast",
+        "Misogynist"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Fill in the blanks in the sentences given in List-I with phrasal verbs given in List-II:-\nList-I (Sentences) | List-II (Phrasal verbs)\n(A) There is no hope of any___ in the murder case. | (I) broke down\n(B) The robbers _____ his house last night. | (II) breakthrough\n(C) The talk between two countries_____suddenly. | (III) broke into\n(D) While giving evidence in the court, she_____. | (IV) broke off",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (III), (C) - (IV), (D) - (II)",
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Choose the most appropriate antonym from the given options for the word Misanthropic:",
+      "options": [
+        "Ambivalent",
+        "Antagonistic",
+        "Evanescent",
+        "Philanthropic"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Select the most appropriate indirect transformation of the following sentence.\n\"How steep the hill is!\" they said, \"we are quite tired.\"",
+      "options": [
+        "They told that the hill was very steep and they were quite tired.",
+        "They said that the hill is very steep and they were quite tired.",
+        "They exclaimed that the hill was very steep and they were quite tired.",
+        "They exclaimed that the hill is very steep and they were quite tired."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Which of the following idioms are correct in meaning?\n(A). Pay off old scores means to pay the amount back.\n(B). Pass the buck means shirk responsibility.\n(C). Plough the sands means to work hard.\n(D). Play ducks and drakes means to squander money.",
+      "options": [
+        "(A) and (B) only",
+        "(B) and (D) only",
+        "(B) and (C) only",
+        "(A), (B) and (D) only"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Choose the most appropriate option to fill in the blank.\nNo nation can progress _____ it adopts a fair and just approach towards the welfare of its citizens.",
+      "options": [
+        "though",
+        "until",
+        "since",
+        "when"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Choose the most appropriate option to fill in the blank in the given sentence :-\nPoets often_____to great heights of imagination.",
+      "options": [
+        "soar",
+        "sore",
+        "soer",
+        "sure"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Choose the most appropriate synonym for the underlined word from the given options:-\nTreacherous",
+      "options": [
+        "Peaceful",
+        "Deceitful",
+        "Faithful",
+        "Forceful"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Match the Idioms given in List-I with their meanings given in List-II:-\nList-I (Idioms) | List-II (Meanings)\n(A) Off and on | (I) A close relative\n(B) Hand in glove | (II) Intermittenly\n(C) Flesh and blood | (III) Accept humiliation\n(D) To eat humble pie | (IV) In close collusion",
+      "options": [
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Rearrange the following phrases in the correct sequence to form a meaningful sentence:-\n(A) left the platform\n(B) before Meera entered\n(C) the Vande Bharat train had\n(D) the crowded station",
+      "options": [
+        "(C), (D), (B), (A)",
+        "(A), (C), (B), (D)",
+        "(C), (A), (B), (D)",
+        "(B), (A), (C), (D)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Choose the correct word to fill in the blank.\nThe eighteenth century British comedies raised a lot of laughter as they highlighted the _____ attitude of the royal ladies.",
+      "options": [
+        "wane",
+        "vein",
+        "vain",
+        "vane"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Fill in the blank in the following sentence with the most appropriate word from the given options:-\nMy sister had hoped that I _______send her the money.",
+      "options": [
+        "can",
+        "should",
+        "would",
+        "may"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Choose the most appropriate word to complete the following sentence.\n_____ he was sitting in the garden, a scorpion stung him.",
+      "options": [
+        "After",
+        "While",
+        "Before",
+        "Till"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Choose the option which is grammatically correct.",
+      "options": [
+        "Which is easier - Botany, Mathematics or Chemistry?",
+        "He is the most strongest of all.",
+        "I don't like such type of stories.",
+        "The weather of Delhi is more hotter than Chennai."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Choose the most appropriate synonym for BURLESQUE out of the given options:",
+      "options": [
+        "Parody",
+        "Tragedy",
+        "Didactic",
+        "Morbid"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Choose the most appropriate option to fill in the blank .\nMeera plays the flute___ than Rishita.",
+      "options": [
+        "much skillfully",
+        "skillfully",
+        "most skillfully",
+        "more skillfully"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Choose the most appropriate option for the correct meaning of the following phrase:\nDon't upset the apple cart by opting out of the project.",
+      "options": [
+        "put the cart in front of the horse",
+        "throw the apples in anger",
+        "spoil a well organised plan",
+        "get frivolous"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Choose the most appropriate word to fill in the blank.\nThere are _____________ rooms in the new guest house than in the older one.",
+      "options": [
+        "less",
+        "lesser",
+        "few",
+        "fewer"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Choose the most appropriate option to fill in the blanks in the following sentence:-\nSudha__watches the cookery shows on TV,___cooks delicious food.",
+      "options": [
+        "not only, but also",
+        "and, as",
+        "neither, but",
+        "whether, or"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Match the phrases given in List-I with the words given in List-II:-\nList-I (Phrases) | List-II (Words)\n(A) Informal expression used in conversation | (I) Taciturnity\n(B) The art of making one's voice coming from elsewhere without moving lips | (II) Colloquialism\n(C) The method of talking indirectly or in a roundabout way | (III) Circumlocution\n(D) Unwillingness to engage in conversation | (IV) Ventriloquism",
+      "options": [
+        "(A) - (III), (B) - (IV), (C) - (II), (D) - (I)",
+        "(A) - (IV), (B) - (II), (C) - (I), (D) - (III)",
+        "(A) - (II), (B) - (IV), (C) - (III), (D) - (I)",
+        "(A) - (IV), (B) - (II), (C) - (III), (D) - (I)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Rearrange the following phrases in the correct sequence to form a meaningful sentence:-\n(A) a vision of free India\n(B) our last generation, the glorious generation\n(C) and many others set for the nation\n(D) of freedom fighters led by Mahatma Gandhi",
+      "options": [
+        "(B), (A), (C), (D)",
+        "(A), (B), (C), (D)",
+        "(B), (A), (D), (C)",
+        "(B), (D), (C), (A)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Match the phrases given in List-I with the words given in List-II:-\nList-I (Phrases) | List-II (One-word Substitution)\n(A) Not appropriate for the present time | (I) Synchronous\n(B) Occurring at the same time or rate | (II) Anachronism\n(C) A strong sense of dislike | (III) Incongruous\n(D) Not appropriate in a particular situation | (IV) Antipathy",
+      "options": [
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Choose the correctly spelt word from the options given below:",
+      "options": [
+        "Cathastrophe",
+        "Catastrophe",
+        "Catasthrophe",
+        "Catashtrophe"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Choose the most appropriate option to fill in the blank.\nCongratulations, the judgement of the court__________your stand on this important issue.",
+      "options": [
+        "fraternises",
+        "renounces",
+        "traverses",
+        "validates"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Match the figures of speech given in List-I with the sentences given in List-II:-\nList-I (Figure of Speech) | List-II (Sentence)\n(A) Simile | (I) Life is a dream.\n(B) Metaphor | (II) The righteous shall flourish as the palm tree.\n(C) Personification | (III) She has many mouths to feed.\n(D) Synecdoche | (IV) Death lays his icy hand on kings.",
+      "options": [
+        "(A) - (II), (B) - (IV), (C) - (III), (D) - (I)",
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Fill in the blanks in the sentences given in List-I with the appropriate options given in List-II:-\nList-I (Sentences) | List-II (Options)\n(A) We stayed_Chennai for five days. | (I) on\n(B) The dog is lying_the floor. | (II) by\n(C) Our plane stopped_the Chennai Airport on the way to Indonesia. | (III) at\n(D) We travelled_train. | (IV) in",
+      "options": [
+        "(A) - (III), (B) - (II), (C) - (IV), (D) - (I)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (IV), (B) - (I), (C) - (III), (D) - (II)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Rearrange the following phrases in the correct sequence to form a meaningful sentence:-\n(A) the history and experience of\n(B) is commonly used to describe\n(C) the term 'black diaspora'\n(D) black people living outside Africa",
+      "options": [
+        "(A), (C), (B), (D)",
+        "(C), (B), (A), (D)",
+        "(D), (B), (A), (C)",
+        "(A), (D), (C), (B)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Choose the most appropriate option to fill in the blank in the following sentence:-\nAfter taking all the cash the thief left the flat _______.",
+      "options": [
+        "dreadfully",
+        "already",
+        "resplendently",
+        "stealthily"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Choose the most appropriate option to complete the sentence:-\nDoctor has advised you to _________ your salt intake.",
+      "options": [
+        "cut for",
+        "cut up",
+        "cut down",
+        "cut of"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Choose the most appropriate antonym of GRAVITY from the options given below:",
+      "options": [
+        "Gaiety",
+        "Assertion",
+        "Mendacity",
+        "Solemnity"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Rearrange the following phrases in the correct sequence to form a meaningful sentence:-\n(A) was one of the greatest\n(B) Bulla Shah\n(C) Punjabi Sufi poets\n(D) of the early eighteenth century.",
+      "options": [
+        "(C), (D), (B), (A)",
+        "(B), (D), (C), (A)",
+        "(C), (B), (A), (D)",
+        "(B), (A), (C), (D)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Which one of the following sentences is an example of Apostrophe?",
+      "options": [
+        "Man proposes, God disposes.",
+        "Such an innocent arch, so cunningly simple.",
+        "He has fallen asleep.",
+        "Milton! Thou should'st be living at this hour."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Fill in the blanks in List-I with the most appropriate phrasal verbs given in List-II.\nList-I | List-II\n(A) Some students were _________ after school hours. | (I) kept on\n(B) The player _______ hitting one sixer after another. | (II) pulled off\n(C) The trapeze artist_______ a brilliant feat. | (III) pull through\n(D) The family is confident that their son will _____ the exam. | (IV) kept in",
+      "options": [
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (II), (B) - (I), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (III), (C) - (IV), (D) - (II)",
+        "(A) - (III), (B) - (IV), (C) - (II), (D) - (I)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Choose the most appropriate option to fill in the blank.\nThe fusion band from Assam___since 9 o'clock in the morning.",
+      "options": [
+        "has been playing",
+        "have been playing",
+        "is playing",
+        "has played"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Rearrange the following phrases in the correct sequence to form a meaningful sentence:-\n(A) used for the cosmic dance of Siva\n(B) Tandava is a generic term\n(C) based on the concept of cosmic energy and\n(D) exhibited through strong hand and foot movements",
+      "options": [
+        "(A), (C), (B), (D)",
+        "(B), (D), (A), (C)",
+        "(C), (B), (A), (D)",
+        "(B), (A), (C), (D)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "One of the main characteristics of tribal arts is their distinct manner of constructing space and imagery, which might be described as 'hallucinatory'. In both oral and visual forms of representation, tribal artists seem to interpret verbal and pictorial space as demarcated by an extremely flexible 'frame'. The boundaries between art and non-art become almost invisible. A tribal epic can begin its narration from a trivial everyday event; tribal paintings merge with living space as if the two were one and the same. And within the narrative itself, or within the painted imagery, there is no deliberate attempt to follow a sequence. The episodes retold and the images created, take on the apparently chaotic shapes of dreams. In a tribal Ramayan, an episode from the Mahabharata makes a sudden and surprising appearance; tribal paintings contain a curious mixture of traditional and modern imagery. In a way, the syntax of language and the grammar of painting are the same, as if literature were painted words and painting were a song of images.\nYet, it is not safe to assume that the tribal arts do not employ any ordering principles. On the contrary, the ordering principles are very strict. The most important among these is convention. Though the casual spectator may not notice, every tribal performance and creation has at its back another such performance or creation belonging to a previous occasion. The creativity of the tribal artist lies in adhering to the past while at the same time slightly subverting it. The subversions are more playful than ironic.",
+      "question": "According to the passage, which of the following is a salient feature of tribal arts?",
+      "options": [
+        "Commercial approach",
+        "Following patterns of great masters of art",
+        "Hallucinatory construction of space and imagery",
+        "Rigidity of pictorial framework"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "One of the main characteristics of tribal arts is their distinct manner of constructing space and imagery, which might be described as 'hallucinatory'. In both oral and visual forms of representation, tribal artists seem to interpret verbal and pictorial space as demarcated by an extremely flexible 'frame'. The boundaries between art and non-art become almost invisible. A tribal epic can begin its narration from a trivial everyday event; tribal paintings merge with living space as if the two were one and the same. And within the narrative itself, or within the painted imagery, there is no deliberate attempt to follow a sequence. The episodes retold and the images created, take on the apparently chaotic shapes of dreams. In a tribal Ramayan, an episode from the Mahabharata makes a sudden and surprising appearance; tribal paintings contain a curious mixture of traditional and modern imagery. In a way, the syntax of language and the grammar of painting are the same, as if literature were painted words and painting were a song of images.\nYet, it is not safe to assume that the tribal arts do not employ any ordering principles. On the contrary, the ordering principles are very strict. The most important among these is convention. Though the casual spectator may not notice, every tribal performance and creation has at its back another such performance or creation belonging to a previous occasion. The creativity of the tribal artist lies in adhering to the past while at the same time slightly subverting it. The subversions are more playful than ironic.",
+      "question": "Which of the following statements is true according to the passage?",
+      "options": [
+        "Tribal arts embody a sense of continuity in conventions with playful subversions.",
+        "Tribal artworks are often transient in nature and disconnected from creative traditions.",
+        "Tribal arts passively adhere to the dominant performative schools of painting.",
+        "Tribal performances are sceptical about artistic conventions."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "One of the main characteristics of tribal arts is their distinct manner of constructing space and imagery, which might be described as 'hallucinatory'. In both oral and visual forms of representation, tribal artists seem to interpret verbal and pictorial space as demarcated by an extremely flexible 'frame'. The boundaries between art and non-art become almost invisible. A tribal epic can begin its narration from a trivial everyday event; tribal paintings merge with living space as if the two were one and the same. And within the narrative itself, or within the painted imagery, there is no deliberate attempt to follow a sequence. The episodes retold and the images created, take on the apparently chaotic shapes of dreams. In a tribal Ramayan, an episode from the Mahabharata makes a sudden and surprising appearance; tribal paintings contain a curious mixture of traditional and modern imagery. In a way, the syntax of language and the grammar of painting are the same, as if literature were painted words and painting were a song of images.\nYet, it is not safe to assume that the tribal arts do not employ any ordering principles. On the contrary, the ordering principles are very strict. The most important among these is convention. Though the casual spectator may not notice, every tribal performance and creation has at its back another such performance or creation belonging to a previous occasion. The creativity of the tribal artist lies in adhering to the past while at the same time slightly subverting it. The subversions are more playful than ironic.",
+      "question": "Which of the following is an antonym of the word 'Chaotic' ?",
+      "options": [
+        "Subversive",
+        "Ironic",
+        "Curious",
+        "Orderly"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "One of the main characteristics of tribal arts is their distinct manner of constructing space and imagery, which might be described as 'hallucinatory'. In both oral and visual forms of representation, tribal artists seem to interpret verbal and pictorial space as demarcated by an extremely flexible 'frame'. The boundaries between art and non-art become almost invisible. A tribal epic can begin its narration from a trivial everyday event; tribal paintings merge with living space as if the two were one and the same. And within the narrative itself, or within the painted imagery, there is no deliberate attempt to follow a sequence. The episodes retold and the images created, take on the apparently chaotic shapes of dreams. In a tribal Ramayan, an episode from the Mahabharata makes a sudden and surprising appearance; tribal paintings contain a curious mixture of traditional and modern imagery. In a way, the syntax of language and the grammar of painting are the same, as if literature were painted words and painting were a song of images.\nYet, it is not safe to assume that the tribal arts do not employ any ordering principles. On the contrary, the ordering principles are very strict. The most important among these is convention. Though the casual spectator may not notice, every tribal performance and creation has at its back another such performance or creation belonging to a previous occasion. The creativity of the tribal artist lies in adhering to the past while at the same time slightly subverting it. The subversions are more playful than ironic.",
+      "question": "According to the passage, which of the following statements is correct about a Tribal Epic?",
+      "options": [
+        "A tribal epic never mixes episodes from different epics like Ramayana and Mahabharata.",
+        "A tribal epic always begins its narration on a note of awe and grandeur.",
+        "A tribal epic can provide space for the mundane and ordinary in its narration.",
+        "A tribal epic always deals with the extraordinary aspects of life."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "One of the main characteristics of tribal arts is their distinct manner of constructing space and imagery, which might be described as 'hallucinatory'. In both oral and visual forms of representation, tribal artists seem to interpret verbal and pictorial space as demarcated by an extremely flexible 'frame'. The boundaries between art and non-art become almost invisible. A tribal epic can begin its narration from a trivial everyday event; tribal paintings merge with living space as if the two were one and the same. And within the narrative itself, or within the painted imagery, there is no deliberate attempt to follow a sequence. The episodes retold and the images created, take on the apparently chaotic shapes of dreams. In a tribal Ramayan, an episode from the Mahabharata makes a sudden and surprising appearance; tribal paintings contain a curious mixture of traditional and modern imagery. In a way, the syntax of language and the grammar of painting are the same, as if literature were painted words and painting were a song of images.\nYet, it is not safe to assume that the tribal arts do not employ any ordering principles. On the contrary, the ordering principles are very strict. The most important among these is convention. Though the casual spectator may not notice, every tribal performance and creation has at its back another such performance or creation belonging to a previous occasion. The creativity of the tribal artist lies in adhering to the past while at the same time slightly subverting it. The subversions are more playful than ironic.",
+      "question": "Which of the following statements is correct according to the given passage?",
+      "options": [
+        "Tribal art forms often represent a binary distinction between art and non-art.",
+        "Tribal arts follow a flexible frame in oral and visual forms of representation.",
+        "Tribal narratives deliberately adhere to principles of linearity and sequence.",
+        "Tribal arts do not employ any ordering principles."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "In modern times, Abraham Lincoln stands as the model of a compassionate statesman. He showed this quality not only in striving for the emancipation of the American blacks, but in the dignity with which he conducted the American Civil War. Lincoln did not fancy himself as a liberator. He thought it would be better for all if emancipation was a gradual process spread over many years. He proposed compensation for slave owners in U.S., bonds and grants for the rehabilitation of the blacks - 'colonisation' as they called it. But fate was to deem otherwise. The haste with which the South wanted to break away from the union with the North, compelled him to move faster than he expected, perhaps more than most men of his time had thought through the issue of slavery. 'We must free the slaves', he said, 'or be ourselves subdued'. 'Before reading, the first draft of Proclamation of Emancipation, he told his colleagues. 'In giving freedom to the slaves, we assure freedom to the free.'\nOn 22nd September 1862 Lincoln set his hand on the Proclamation of Emancipation declaring that on the first day of January 1863, all persons held as slaves within any state 'shall be then, and forever free.' Lincoln's revolution for slavery left him without any moral indignation or passion against slave owners. The guilt of slave owners, he felt, should be shared by the whole country of North and the South for it seemed to him that everyone in the nation was an accomplice in perpetuating that system. To have whipped up any hatred against slave owners would, to him, have been an act of malice.",
+      "question": "The word 'Proclamation' in the given passage means:",
+      "options": [
+        "To praise publically",
+        "To declare publically",
+        "To insult publically",
+        "To honour publically"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "In modern times, Abraham Lincoln stands as the model of a compassionate statesman. He showed this quality not only in striving for the emancipation of the American blacks, but in the dignity with which he conducted the American Civil War. Lincoln did not fancy himself as a liberator. He thought it would be better for all if emancipation was a gradual process spread over many years. He proposed compensation for slave owners in U.S., bonds and grants for the rehabilitation of the blacks - 'colonisation' as they called it. But fate was to deem otherwise. The haste with which the South wanted to break away from the union with the North, compelled him to move faster than he expected, perhaps more than most men of his time had thought through the issue of slavery. 'We must free the slaves', he said, 'or be ourselves subdued'. 'Before reading, the first draft of Proclamation of Emancipation, he told his colleagues. 'In giving freedom to the slaves, we assure freedom to the free.'\nOn 22nd September 1862 Lincoln set his hand on the Proclamation of Emancipation declaring that on the first day of January 1863, all persons held as slaves within any state 'shall be then, and forever free.' Lincoln's revolution for slavery left him without any moral indignation or passion against slave owners. The guilt of slave owners, he felt, should be shared by the whole country of North and the South for it seemed to him that everyone in the nation was an accomplice in perpetuating that system. To have whipped up any hatred against slave owners would, to him, have been an act of malice.",
+      "question": "Which of the following statements is incorrect as per the given passage?",
+      "options": [
+        "Abraham Lincoln fancied himself as a true liberator.",
+        "Abraham Lincoln believed in freedom from slavery.",
+        "Abraham Lincoln proposed compensation for slave owners in the U.S.",
+        "According to Abraham Lincoln, freedom to the slaves is also the freedom to the free."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "In modern times, Abraham Lincoln stands as the model of a compassionate statesman. He showed this quality not only in striving for the emancipation of the American blacks, but in the dignity with which he conducted the American Civil War. Lincoln did not fancy himself as a liberator. He thought it would be better for all if emancipation was a gradual process spread over many years. He proposed compensation for slave owners in U.S., bonds and grants for the rehabilitation of the blacks - 'colonisation' as they called it. But fate was to deem otherwise. The haste with which the South wanted to break away from the union with the North, compelled him to move faster than he expected, perhaps more than most men of his time had thought through the issue of slavery. 'We must free the slaves', he said, 'or be ourselves subdued'. 'Before reading, the first draft of Proclamation of Emancipation, he told his colleagues. 'In giving freedom to the slaves, we assure freedom to the free.'\nOn 22nd September 1862 Lincoln set his hand on the Proclamation of Emancipation declaring that on the first day of January 1863, all persons held as slaves within any state 'shall be then, and forever free.' Lincoln's revolution for slavery left him without any moral indignation or passion against slave owners. The guilt of slave owners, he felt, should be shared by the whole country of North and the South for it seemed to him that everyone in the nation was an accomplice in perpetuating that system. To have whipped up any hatred against slave owners would, to him, have been an act of malice.",
+      "question": "As per the passage, Abraham Lincoln was called the model of a compassionate statesman because-",
+      "options": [
+        "he was a great leader and brought a change in the society.",
+        "he loved black people and displayed a biasness towards them.",
+        "his acts were conducted with nobility and not guided by malice.",
+        "he was a popular leader among the black people."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "In modern times, Abraham Lincoln stands as the model of a compassionate statesman. He showed this quality not only in striving for the emancipation of the American blacks, but in the dignity with which he conducted the American Civil War. Lincoln did not fancy himself as a liberator. He thought it would be better for all if emancipation was a gradual process spread over many years. He proposed compensation for slave owners in U.S., bonds and grants for the rehabilitation of the blacks - 'colonisation' as they called it. But fate was to deem otherwise. The haste with which the South wanted to break away from the union with the North, compelled him to move faster than he expected, perhaps more than most men of his time had thought through the issue of slavery. 'We must free the slaves', he said, 'or be ourselves subdued'. 'Before reading, the first draft of Proclamation of Emancipation, he told his colleagues. 'In giving freedom to the slaves, we assure freedom to the free.'\nOn 22nd September 1862 Lincoln set his hand on the Proclamation of Emancipation declaring that on the first day of January 1863, all persons held as slaves within any state 'shall be then, and forever free.' Lincoln's revolution for slavery left him without any moral indignation or passion against slave owners. The guilt of slave owners, he felt, should be shared by the whole country of North and the South for it seemed to him that everyone in the nation was an accomplice in perpetuating that system. To have whipped up any hatred against slave owners would, to him, have been an act of malice.",
+      "question": "What term is used in the passage for 'Rehabilitation of the blacks'",
+      "options": [
+        "Compensation",
+        "Liberation",
+        "Colonisation",
+        "Indignation"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "In modern times, Abraham Lincoln stands as the model of a compassionate statesman. He showed this quality not only in striving for the emancipation of the American blacks, but in the dignity with which he conducted the American Civil War. Lincoln did not fancy himself as a liberator. He thought it would be better for all if emancipation was a gradual process spread over many years. He proposed compensation for slave owners in U.S., bonds and grants for the rehabilitation of the blacks - 'colonisation' as they called it. But fate was to deem otherwise. The haste with which the South wanted to break away from the union with the North, compelled him to move faster than he expected, perhaps more than most men of his time had thought through the issue of slavery. 'We must free the slaves', he said, 'or be ourselves subdued'. 'Before reading, the first draft of Proclamation of Emancipation, he told his colleagues. 'In giving freedom to the slaves, we assure freedom to the free.'\nOn 22nd September 1862 Lincoln set his hand on the Proclamation of Emancipation declaring that on the first day of January 1863, all persons held as slaves within any state 'shall be then, and forever free.' Lincoln's revolution for slavery left him without any moral indignation or passion against slave owners. The guilt of slave owners, he felt, should be shared by the whole country of North and the South for it seemed to him that everyone in the nation was an accomplice in perpetuating that system. To have whipped up any hatred against slave owners would, to him, have been an act of malice.",
+      "question": "According to the passage, 'an act of malice' means :--",
+      "options": [
+        "An act of ill will",
+        "An act of public ridicule",
+        "An act of smartness",
+        "An act of kindness"
+      ],
+      "answer": [
+        1
+      ]
+    }
+  ]
+}

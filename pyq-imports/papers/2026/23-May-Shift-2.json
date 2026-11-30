@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "23 May Shift 2",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Match the phrasal verbs given in List-I with their meanings given in List-II:\nLIST-I | LIST-II\nA. Hold back | I. To remain strong\nB. Hold on | II. Wait\nC. Hold off | III. To restrain oneself\nD. Hold up | IV. To postpone an action",
+      "options": [
+        "A-III, B-IV, C-II, D-I",
+        "A-III, B-II, C-IV, D-I",
+        "A-II, B-III, C-I, D-IV",
+        "A-I, B-III, C-IV, D-II"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Choose the grammatically correct sentence from the option given below:",
+      "options": [
+        "A solder is trained never to fight in a cowardly manner.",
+        "A soldier is trained never to fight in a coward manner.",
+        "A soldier is never trained to fight coward like.",
+        "A soldier is trained to fight never as a coward."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Choose the correctly spelled word from the options given below:",
+      "options": [
+        "Maintainance",
+        "Maintenance",
+        "Maintainence",
+        "Miaintainanece"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Choose the most appropriate word to fill in the blank:\nHe didn't take the umbrella __________ it was raining heavily.",
+      "options": [
+        "since",
+        "even though",
+        "in order to",
+        "as soon as"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Choose the correct option to fill in the blank in the given sentence:\nHis friends expected that he would __________ with a fine.",
+      "options": [
+        "get on",
+        "get off",
+        "get under",
+        "get at"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Identify the meaning of the Idiom from the options given below:\nTo spill the beans",
+      "options": [
+        "To break something",
+        "To create obstacles",
+        "To disobey someone",
+        "To reveal some secret"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Match the expressions given in List-I with the correct figures of speech given in List-II\nLIST-I | LIST-II\nA. Time is a thief | I. Simile\nB. The wind whispered through the trees | II. Metaphor\nC. Life is a like a game of cards | III. Oxymoron\nD. O heavy lightness! Serious vanity | IV. Personification",
+      "options": [
+        "A-I, B-II, C-III, D-IV",
+        "A-II, B-IV, C-I, D-III",
+        "A-IV, B-II, C-III, D-I",
+        "A-I, B-IV, C-II, D-III"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Choose the correct sentence in indirect speech for the following sentence:\nShe said to me, \"When I met him, he was playing in the park.\"\nA. She told me that when she met him he was playing in the park.\nB. She narrated to me that he has been playing in the park when she met him.\nC. She asked me to see him in the park where he was playing.\nD. She told me that he had been playing in the park when she had met him.",
+      "options": [
+        "A and B only",
+        "A and C only",
+        "A and D only",
+        "B and C only"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Identify the sentence which has the correct use of the underlined word.\n(underlined word: heaviest)",
+      "options": [
+        "Lead is the heaviest of all metals.",
+        "He is as heaviest as Solomon.",
+        "Tony is not a heaviest boy in the class.",
+        "Rohit's bag is heaviest than all other bags."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Rearrange the phrases to form a meaningful sentence:\nA. it is the large creatures who will emerge victorious\nB. from the struggle for survival\nC. humans like to think that\nD. as the rulers of the planet",
+      "options": [
+        "D, C, A, B",
+        "A, C, D, B",
+        "D, A, C, B",
+        "A, B, C, D"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Choose the correct antonym for the underlined word in the given sentence:\nHe has a penchant for writing satirical poems.",
+      "options": [
+        "longing",
+        "bias",
+        "an aversion",
+        "yearning"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Choose the correct option as one word substitution for the given phrase:\nAnalysis of handwriting",
+      "options": [
+        "Calligraphy",
+        "Cacography",
+        "Graphology",
+        "Gerontology"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\nA. because urban living is more isolated and anonymous living\nB. to crime and riots are stronger in\nC. urban communities than in rural areas\nD. the forces that generate conditions that are conducive",
+      "options": [
+        "A, B, C, D",
+        "D, B, C, A",
+        "C, B, D, A",
+        "C, B, A, D"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Fill in the blanks given in List-I with the appropriate words given in List-II\nLIST-I | LIST-II\nA. The noise outside __________ me up. | I. awake\nB. He was already __________ when I knocked at his door. | II. awaken\nC. Please __________ up on time. | III. woke\nD. There is an urgent need to __________ the masses . | IV. wake",
+      "options": [
+        "A-I, B-III, C-II, D-IV",
+        "A-IV, B-II, C-III, D-I",
+        "A-I, B-III, C-IV, D-II",
+        "A-III, B-I, C-IV, D-II"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Choose the most appropriate option to fill in the blank:\nI'd like to play inside __________ go out with my friends.",
+      "options": [
+        "rather",
+        "rather than",
+        "and rather",
+        "rather then"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Select the correctly spelled word from the given options:",
+      "options": [
+        "Discernible",
+        "Desernible",
+        "Descernible",
+        "Discerneble"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Fill in the blanks in the sentences given in List-I with appropriate options given in List-II\nLIST-I | LIST-II\nA. She didn't attend the meeting __________ she was unwell. | I. if\nB. He worked hard __________ he might win the competition. | II. so that\nC. We can start the project __________ the funds are approved. | III. unless\nD. You won't succeed __________ you keep trying sincerely. | IV. because",
+      "options": [
+        "A-I, B-II, C-III, D-IV",
+        "A-IV, B-I, C-III, D-II",
+        "A-IV, B-II, C-I, D-III",
+        "A-II, B-III, C-IV, D-I"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Choose the correct option to fill in the blank in the given sentence:\nThe beautiful __________ of Manali is worthseeing.",
+      "options": [
+        "vile",
+        "veil",
+        "vale",
+        "wail"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Choose any two word that are suitable to fill in the blank in the given sentence:\nThe __________ roar of the spectators proved to be a befitting reward for the players.\nA. antagonizing\nB. triumphant\nC. cajoling\nD. exciting",
+      "options": [
+        "A and D only",
+        "A and B only",
+        "B and D only",
+        "B and C only"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Match the idioms given in List-I with their appropriate meanings given in List-II :-\nLIST-I (IDIOMS) | LIST-II (MEANING)\nA. Play second fiddle | I. To take revenge\nB. An apple of discord | II. Unexpected shock\nC. Bolt from the blue | III. Cause of quarrel\nD. Pay off old scores | IV. Be in an inferior place",
+      "options": [
+        "A-II, B-IV, C-III, D-I",
+        "A-IV, B-III, C-II, D-I",
+        "A-I, B-II, C-IV, D-III",
+        "A-III, B-IV, C-I, D-II"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Choose the correct option to fill in the blank in the given sentence:\nA __________ of thunder broke overhead.",
+      "options": [
+        "pale",
+        "pail",
+        "peel",
+        "peal"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Match the sentences given in List-I with a similar usage of figures of speech in sentences given in List-II\nLIST-I | LIST-II\nA. Rays of the sunlight danced through the trees. | I. He was a lion in the battlefield\nB. You are the apple of my eye. | II. He hummed a beautiful hymn.\nC. She could handle ten thousand tasks in a jiffy | III. Earth is a kind being.\nD. Betty bought some butter. | IV. He ran faster than lightning.",
+      "options": [
+        "A-II, B-IV, C-I, D-III",
+        "A-III, B-I, C-IV, D-II",
+        "A-I, B-II, C-III, D-IV",
+        "A-III, B-I, C-II, D-IV"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Choose the correct synonym of the following word from the options given:\nVivacious",
+      "options": [
+        "poisonous",
+        "serene",
+        "lively",
+        "slow"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Match the words in List-I with their antonyms in List-II\nLIST-I | LIST-II\nA. predicament | I. rejoice\nB. pique | II. endearing\nC. odious | III. upright\nD. nefarious | IV. resolution",
+      "options": [
+        "A-I, B-III, C-II, D-IV",
+        "A-IV, B-I, C-II, D-III",
+        "A-II, B-I, C-IV, D-III",
+        "A-III, B-I, C-IV, D-II"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\nA. and participation of women in the workforce\nB. organise and enjoy celebrations in the social life\nC. modern lifestyle, busy work schedule, nuclear family system\nD. have resulted in less manpower and time to plan,",
+      "options": [
+        "A, B, D, C",
+        "C, B, A, D",
+        "C, A, D, B",
+        "A, C, B, D"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Choose the correct option to replace the underlined word:\nHe was badly injured but the doctor said that he would recover soon.",
+      "options": [
+        "pull up",
+        "pull through",
+        "pull down",
+        "pull off"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\nA. on the needs and desires of the consumer\nB. to have a competitive edge in the market\nC. but needs to create a product that is based\nD. a company does not only need to innovate",
+      "options": [
+        "B, D, A, C",
+        "B, A, C, D",
+        "B, C, D, A",
+        "D, B, C, A"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Choose the most appropriate option to fill in the blank:\nWe should not be blind ___ the faults of our children.",
+      "options": [
+        "about",
+        "to",
+        "of",
+        "over"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Choose the correct word from the given options as one word substitution for the given phrase:\nAn instrument that records heart's action.",
+      "options": [
+        "Cardiograph",
+        "Cardiogram",
+        "Cardiac",
+        "Cartography"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Choose the most appropriate antonym of the underlined word:\nThe teachers appreciated her for giving a concise answer.",
+      "options": [
+        "exact",
+        "brief",
+        "elaborate",
+        "pointed"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Choose the correct passive construction for the following sentence from the given options :\nPeople say that the minister will resign soon.",
+      "options": [
+        "The minister will resign soon as people say.",
+        "It is said that the minister will resign soon.",
+        "The minister is said to resign soon.",
+        "The minister is supposed to resign soon."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Choose the correct option to fill in the blank.\nThe missing truck was traced __________ its owner in Shillong last month.",
+      "options": [
+        "into",
+        "to",
+        "above",
+        "on"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Choose the correct word to substitute the following group of words:\nA resting place of a wild animal.\nA. apiary\nB. lair\nC. hive\nD. den",
+      "options": [
+        "B and D only",
+        "A and D only",
+        "C and D only",
+        "B and C only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Choose the option which is closest in meaning to the underlined word in the given sentence:\nThe manager was praised for his meticulous planning.",
+      "options": [
+        "Careless",
+        "Careful",
+        "Doubtful",
+        "Lenient"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Rearrange the following phrases to complete the beginning of a sentence:\nHealth care is-\nA. but it includes a multitude of services\nB. not just about medical care during illness\nC. maintain, monitor and restore good health\nD. that should help to promote well being to",
+      "options": [
+        "A, D, B, C",
+        "B, A, D, C",
+        "C, B, A, D",
+        "D, B, A, C"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Choose the most appropriate option which best expresses the meaning of the given idiom:\nBury the hatchet",
+      "options": [
+        "hide your weapons",
+        "start the issue all over again",
+        "forget your problems",
+        "to make peace"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Choose the correct option to fill in the blank in the given sentence:\nI _____ six letters since this morning.",
+      "options": [
+        "write",
+        "have written",
+        "wrote",
+        "had written"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Choose the correct option to fill in the given blank :\nIf it__________ tomorrow, we will cancel the picnic",
+      "options": [
+        "rain",
+        "rained",
+        "rains",
+        "raining"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Choose the option which is closest in meaning to the underlined word in the given sentence:\nThe speaker's eloquent speech moved the audience to tears.",
+      "options": [
+        "silent",
+        "hesitant",
+        "ordinary",
+        "loquacious"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Choose the correct option to fill in the blank in the given sentence:\nAlthough the task seemed __________ at first , consistent efforts made it manageable.",
+      "options": [
+        "exhaust",
+        "exhausted",
+        "exhaustive",
+        "exhaustively"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "The cybersecurity industry is booming thanks to our increasingly digital, auto-mated world. And while this does create a digital landscape that is predatory in nature, it also provides more avenues for techies looking to specialise in a particular field of study – while providing opportunities to do some good in our world.\nCybersecurity specialists we spoke to say that artificial intelligence is speeding up both sides of this domain. Offence is quicker at finding weak points while defence is sharper at spotting trouble early. That is why careers are clustering around two complementary specialisms: red teams that think like attackers and blue teams that run the defence. \"Red teams are cybersecurity professionals authorised to work on the offensive side, simulating real-world cyberattacks and helping test an organisation's existing defences,” says Zubair Chowgale, sales engineering manager, for APMEA at Securonix. “They document their findings and provide actionable recommendations to the blue team.” Blue teams, he adds, monitor the network, contain threats and respond.\nInspira Enterprise's managing director Chetan Jain describes how this plays out across people and technology. He says red teams gather information, run ethical attacks – including phishing campaigns and even tests of physical access – and try to move through a company as a real intruder would. Blue teams, by contrast, spend their days hunting for suspicious signs in logs, investigating alerts and hardening systems so weak spots are removed. In plain words: one side safely breaks while the other side calmly fixes.\nThe best programmes make both sides work together. “Purple team” drills, says Jain, “foster collaboration between red and blue teams,” with both sharing insights in real time, tuning detection rules and building new playbooks together. His team found that continuous feedback loops enabled immediate learning and a shared understanding of where defences needed to improve. Think of it as lessons moving instantly from the attack to the fix.",
+      "question": "What is the benefit of continuous feedback loops in cybersecurity as mentioned in the article?",
+      "options": [
+        "They slow down data breaches",
+        "They enable instant learning and system improvement",
+        "They ensure financial security",
+        "They separate the work of red and blue teams"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "The cybersecurity industry is booming thanks to our increasingly digital, auto-mated world. And while this does create a digital landscape that is predatory in nature, it also provides more avenues for techies looking to specialise in a particular field of study – while providing opportunities to do some good in our world.\nCybersecurity specialists we spoke to say that artificial intelligence is speeding up both sides of this domain. Offence is quicker at finding weak points while defence is sharper at spotting trouble early. That is why careers are clustering around two complementary specialisms: red teams that think like attackers and blue teams that run the defence. \"Red teams are cybersecurity professionals authorised to work on the offensive side, simulating real-world cyberattacks and helping test an organisation's existing defences,” says Zubair Chowgale, sales engineering manager, for APMEA at Securonix. “They document their findings and provide actionable recommendations to the blue team.” Blue teams, he adds, monitor the network, contain threats and respond.\nInspira Enterprise's managing director Chetan Jain describes how this plays out across people and technology. He says red teams gather information, run ethical attacks – including phishing campaigns and even tests of physical access – and try to move through a company as a real intruder would. Blue teams, by contrast, spend their days hunting for suspicious signs in logs, investigating alerts and hardening systems so weak spots are removed. In plain words: one side safely breaks while the other side calmly fixes.\nThe best programmes make both sides work together. “Purple team” drills, says Jain, “foster collaboration between red and blue teams,” with both sharing insights in real time, tuning detection rules and building new playbooks together. His team found that continuous feedback loops enabled immediate learning and a shared understanding of where defences needed to improve. Think of it as lessons moving instantly from the attack to the fix.",
+      "question": "What is the primary role of the red team in cybersecurity?",
+      "options": [
+        "To develop antivirus software",
+        "To work on the offensive side by stimulating cyberattacks",
+        "To monitor network for suspicious activity",
+        "To manage customer data privacy policies"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "The cybersecurity industry is booming thanks to our increasingly digital, auto-mated world. And while this does create a digital landscape that is predatory in nature, it also provides more avenues for techies looking to specialise in a particular field of study – while providing opportunities to do some good in our world.\nCybersecurity specialists we spoke to say that artificial intelligence is speeding up both sides of this domain. Offence is quicker at finding weak points while defence is sharper at spotting trouble early. That is why careers are clustering around two complementary specialisms: red teams that think like attackers and blue teams that run the defence. \"Red teams are cybersecurity professionals authorised to work on the offensive side, simulating real-world cyberattacks and helping test an organisation's existing defences,” says Zubair Chowgale, sales engineering manager, for APMEA at Securonix. “They document their findings and provide actionable recommendations to the blue team.” Blue teams, he adds, monitor the network, contain threats and respond.\nInspira Enterprise's managing director Chetan Jain describes how this plays out across people and technology. He says red teams gather information, run ethical attacks – including phishing campaigns and even tests of physical access – and try to move through a company as a real intruder would. Blue teams, by contrast, spend their days hunting for suspicious signs in logs, investigating alerts and hardening systems so weak spots are removed. In plain words: one side safely breaks while the other side calmly fixes.\nThe best programmes make both sides work together. “Purple team” drills, says Jain, “foster collaboration between red and blue teams,” with both sharing insights in real time, tuning detection rules and building new playbooks together. His team found that continuous feedback loops enabled immediate learning and a shared understanding of where defences needed to improve. Think of it as lessons moving instantly from the attack to the fix.",
+      "question": "The 'Purple team' in the passage does not assist in",
+      "options": [
+        "Collaboration between red and blue teams",
+        "Tuning detection between red and blue teams",
+        "Preparing software for both red and blue teams",
+        "Gathering insights from both red and blue teams"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "The cybersecurity industry is booming thanks to our increasingly digital, auto-mated world. And while this does create a digital landscape that is predatory in nature, it also provides more avenues for techies looking to specialise in a particular field of study – while providing opportunities to do some good in our world.\nCybersecurity specialists we spoke to say that artificial intelligence is speeding up both sides of this domain. Offence is quicker at finding weak points while defence is sharper at spotting trouble early. That is why careers are clustering around two complementary specialisms: red teams that think like attackers and blue teams that run the defence. \"Red teams are cybersecurity professionals authorised to work on the offensive side, simulating real-world cyberattacks and helping test an organisation's existing defences,” says Zubair Chowgale, sales engineering manager, for APMEA at Securonix. “They document their findings and provide actionable recommendations to the blue team.” Blue teams, he adds, monitor the network, contain threats and respond.\nInspira Enterprise's managing director Chetan Jain describes how this plays out across people and technology. He says red teams gather information, run ethical attacks – including phishing campaigns and even tests of physical access – and try to move through a company as a real intruder would. Blue teams, by contrast, spend their days hunting for suspicious signs in logs, investigating alerts and hardening systems so weak spots are removed. In plain words: one side safely breaks while the other side calmly fixes.\nThe best programmes make both sides work together. “Purple team” drills, says Jain, “foster collaboration between red and blue teams,” with both sharing insights in real time, tuning detection rules and building new playbooks together. His team found that continuous feedback loops enabled immediate learning and a shared understanding of where defences needed to improve. Think of it as lessons moving instantly from the attack to the fix.",
+      "question": "What does the author mean by one side safely breaks while the other side calmly fixes?",
+      "options": [
+        "Red team attacks while blue defends and repairs",
+        "Both teams would independently without communication",
+        "Both teams create weak spots and red team exploits them",
+        "Both teams cause intentional system crashes for testing"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "The cybersecurity industry is booming thanks to our increasingly digital, auto-mated world. And while this does create a digital landscape that is predatory in nature, it also provides more avenues for techies looking to specialise in a particular field of study – while providing opportunities to do some good in our world.\nCybersecurity specialists we spoke to say that artificial intelligence is speeding up both sides of this domain. Offence is quicker at finding weak points while defence is sharper at spotting trouble early. That is why careers are clustering around two complementary specialisms: red teams that think like attackers and blue teams that run the defence. \"Red teams are cybersecurity professionals authorised to work on the offensive side, simulating real-world cyberattacks and helping test an organisation's existing defences,” says Zubair Chowgale, sales engineering manager, for APMEA at Securonix. “They document their findings and provide actionable recommendations to the blue team.” Blue teams, he adds, monitor the network, contain threats and respond.\nInspira Enterprise's managing director Chetan Jain describes how this plays out across people and technology. He says red teams gather information, run ethical attacks – including phishing campaigns and even tests of physical access – and try to move through a company as a real intruder would. Blue teams, by contrast, spend their days hunting for suspicious signs in logs, investigating alerts and hardening systems so weak spots are removed. In plain words: one side safely breaks while the other side calmly fixes.\nThe best programmes make both sides work together. “Purple team” drills, says Jain, “foster collaboration between red and blue teams,” with both sharing insights in real time, tuning detection rules and building new playbooks together. His team found that continuous feedback loops enabled immediate learning and a shared understanding of where defences needed to improve. Think of it as lessons moving instantly from the attack to the fix.",
+      "question": "According to the passage, what is the main reason for the boom in the cybersecurity industry?",
+      "options": [
+        "Increased employment opportunities in IT field",
+        "The growing need of human security check",
+        "The rise of the digital and automated world",
+        "Government investment in AI technology"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "Dr Solomon Margolin took a last look in the mirror and left the house. He felt refreshed by the half-hour nap he had had after dinner. Despite his age, he still wanted to impress people with his appearance-even the Senciminers. He had his illusions. In Germany he had taken pride in the fact that he looked like a Junker, and in New York he was often aware that he could pass for an Anglo-Saxon. He was tall, slim, blond, blue-eyed. His hair was thinning, had turned somewhat grey, but he managed to disguise these signs of age. He stooped a little, but in company was quick to straighten up. Years ago, in Germany he had worn monocle and though in New York that would have been too pretentious, his glance still retained a European severity. He had his principles. He had never broken the Hippocratic Oath. With his patients he was honourable to an extreme, avoiding every kind of cant; and he had refused a number of dubious associations that smacked of careerism. Gretl claimed his sense of houour amounted to a mania. Dr Margolin's car was in the garage - not a cadillac like that of most his colleagues - but he decides to go by taxi. He was unfamiliar with Brookyln and the heavy snow made driving hazardous. He waved his hand and at once a taxi pulled over to the curb. He was afraid the driver might refuse to go as far as Brownsville, but he flicked the meter on without a word.",
+      "question": "The pointer of Dr Solomon's advancing age is his:",
+      "options": [
+        "blue eyes",
+        "blond hair",
+        "thinning hair",
+        "Anglo-Saxon looks"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "Dr Solomon Margolin took a last look in the mirror and left the house. He felt refreshed by the half-hour nap he had had after dinner. Despite his age, he still wanted to impress people with his appearance-even the Senciminers. He had his illusions. In Germany he had taken pride in the fact that he looked like a Junker, and in New York he was often aware that he could pass for an Anglo-Saxon. He was tall, slim, blond, blue-eyed. His hair was thinning, had turned somewhat grey, but he managed to disguise these signs of age. He stooped a little, but in company was quick to straighten up. Years ago, in Germany he had worn monocle and though in New York that would have been too pretentious, his glance still retained a European severity. He had his principles. He had never broken the Hippocratic Oath. With his patients he was honourable to an extreme, avoiding every kind of cant; and he had refused a number of dubious associations that smacked of careerism. Gretl claimed his sense of houour amounted to a mania. Dr Margolin's car was in the garage - not a cadillac like that of most his colleagues - but he decides to go by taxi. He was unfamiliar with Brookyln and the heavy snow made driving hazardous. He waved his hand and at once a taxi pulled over to the curb. He was afraid the driver might refuse to go as far as Brownsville, but he flicked the meter on without a word.",
+      "question": "Evidently Dr Solomon kept his medical profession __________.",
+      "options": [
+        "above board",
+        "kept in",
+        "laid up",
+        "cast down"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "Dr Solomon Margolin took a last look in the mirror and left the house. He felt refreshed by the half-hour nap he had had after dinner. Despite his age, he still wanted to impress people with his appearance-even the Senciminers. He had his illusions. In Germany he had taken pride in the fact that he looked like a Junker, and in New York he was often aware that he could pass for an Anglo-Saxon. He was tall, slim, blond, blue-eyed. His hair was thinning, had turned somewhat grey, but he managed to disguise these signs of age. He stooped a little, but in company was quick to straighten up. Years ago, in Germany he had worn monocle and though in New York that would have been too pretentious, his glance still retained a European severity. He had his principles. He had never broken the Hippocratic Oath. With his patients he was honourable to an extreme, avoiding every kind of cant; and he had refused a number of dubious associations that smacked of careerism. Gretl claimed his sense of houour amounted to a mania. Dr Margolin's car was in the garage - not a cadillac like that of most his colleagues - but he decides to go by taxi. He was unfamiliar with Brookyln and the heavy snow made driving hazardous. He waved his hand and at once a taxi pulled over to the curb. He was afraid the driver might refuse to go as far as Brownsville, but he flicked the meter on without a word.",
+      "question": "'He wanted to impress people by his appearance.' This suggested that Dr Solomon was __________ by temperament.",
+      "options": [
+        "debonair",
+        "narcissistic",
+        "suave",
+        "capricious"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "Dr Solomon Margolin took a last look in the mirror and left the house. He felt refreshed by the half-hour nap he had had after dinner. Despite his age, he still wanted to impress people with his appearance-even the Senciminers. He had his illusions. In Germany he had taken pride in the fact that he looked like a Junker, and in New York he was often aware that he could pass for an Anglo-Saxon. He was tall, slim, blond, blue-eyed. His hair was thinning, had turned somewhat grey, but he managed to disguise these signs of age. He stooped a little, but in company was quick to straighten up. Years ago, in Germany he had worn monocle and though in New York that would have been too pretentious, his glance still retained a European severity. He had his principles. He had never broken the Hippocratic Oath. With his patients he was honourable to an extreme, avoiding every kind of cant; and he had refused a number of dubious associations that smacked of careerism. Gretl claimed his sense of houour amounted to a mania. Dr Margolin's car was in the garage - not a cadillac like that of most his colleagues - but he decides to go by taxi. He was unfamiliar with Brookyln and the heavy snow made driving hazardous. He waved his hand and at once a taxi pulled over to the curb. He was afraid the driver might refuse to go as far as Brownsville, but he flicked the meter on without a word.",
+      "question": "The word closest in meaning to cant is:",
+      "options": [
+        "misgiving",
+        "hypocrisy",
+        "degradation",
+        "criticism"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "Dr Solomon Margolin took a last look in the mirror and left the house. He felt refreshed by the half-hour nap he had had after dinner. Despite his age, he still wanted to impress people with his appearance-even the Senciminers. He had his illusions. In Germany he had taken pride in the fact that he looked like a Junker, and in New York he was often aware that he could pass for an Anglo-Saxon. He was tall, slim, blond, blue-eyed. His hair was thinning, had turned somewhat grey, but he managed to disguise these signs of age. He stooped a little, but in company was quick to straighten up. Years ago, in Germany he had worn monocle and though in New York that would have been too pretentious, his glance still retained a European severity. He had his principles. He had never broken the Hippocratic Oath. With his patients he was honourable to an extreme, avoiding every kind of cant; and he had refused a number of dubious associations that smacked of careerism. Gretl claimed his sense of houour amounted to a mania. Dr Margolin's car was in the garage - not a cadillac like that of most his colleagues - but he decides to go by taxi. He was unfamiliar with Brookyln and the heavy snow made driving hazardous. He waved his hand and at once a taxi pulled over to the curb. He was afraid the driver might refuse to go as far as Brownsville, but he flicked the meter on without a word.",
+      "question": "Hippocratic oath is taken by the __________.",
+      "options": [
+        "American clergy",
+        "soldiers",
+        "scientists",
+        "doctors"
+      ],
+      "answer": [
+        4
+      ]
+    }
+  ]
+}

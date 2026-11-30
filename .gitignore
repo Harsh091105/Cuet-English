@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.db
+*.db-journal
+.env
+pyq-imports/*.pdf
+!pyq-imports/README.md
+!pyq-imports/templates/

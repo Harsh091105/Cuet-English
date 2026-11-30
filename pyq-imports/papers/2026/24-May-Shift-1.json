@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "24 May Shift 1",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Rearrange the following phrases to form a meaningful sentence:-\n(A) the circulatory system of the body\n(B) there is no transportation system\n(C) that can be compared in efficiency with\n(D) in any city",
+      "options": [
+        "(A), (B), (D), (C)",
+        "(B), (D), (C), (A)",
+        "(C), (A), (D), (B)",
+        "(D), (B), (A), (C)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Select the synonym of the underlined word given below:-\nVERACITY",
+      "options": [
+        "Imperfection",
+        "Truth",
+        "Reverse",
+        "Judgement"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Select the correct pair of words that complete the given sentence.\nIn him _______ centred their dreams and their aspirations and he _______ well acquainted with this fact.\n(A) was, were\n(B) were, was\n(C) were, has\n(D) were, is",
+      "options": [
+        "(A) only",
+        "(B) and (D) only",
+        "(A) and (D) only",
+        "(B) and (C) only"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Choose the correctly spelled words from the following:\nA. Pompous\nB. Compas\nC. Campus\nD. Pommpos",
+      "options": [
+        "A & C only",
+        "B & D only",
+        "B & C only",
+        "C & D only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Rearrange the following phrases to form a meaningful sentence:-\n(A) the decision of an arbitrator\n(B) the group leader had made the strikers\n(C) the owners agreed to accept\n(D) promise to remain on strike until",
+      "options": [
+        "(B), (D), (C), (A)",
+        "(A), (D), (C), (B)",
+        "(C), (A), (D), (B)",
+        "(D), (B), (C), (A)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Select the word which can replace the underlined word.\nBefore long he returned to complete the task.",
+      "options": [
+        "heir",
+        "air",
+        "ere",
+        "err"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Choose the word that is opposite in meaning to the word given below:-\nCRYPTIC",
+      "options": [
+        "Shadowy",
+        "Perspicuous",
+        "Mysterious",
+        "Secretive"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Fill in the blank with suitable word from the options given below.\nThe two friends appear to have fallen _______ over a minor issue.",
+      "options": [
+        "out",
+        "down",
+        "into",
+        "in"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Fill in the blank with the correct word.\nOn second reading, his poems strike us as singularly -------- of sublime emotions.",
+      "options": [
+        "synchronous",
+        "evocative",
+        "flourishing",
+        "preferential"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Match the Idioms given in List I with their meanings given in List-II\nList I (Idioms) | List II (Meanings)\n(A) One's Achilles' heel | (I) To make peace\n(B) Bury the hatchet | (II) Unprofitable possession\n(C) White elephant | (III) Raise controversy\n(D) Hornet's nest | (IV) A weak point",
+      "options": [
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Choose the correct Figure of Speech used in the sentence from the given options.\nI don't believe you; your explanation is a fairy tale.",
+      "options": [
+        "Oxymoron",
+        "Euphemism",
+        "Metonymy",
+        "Personification"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Choose the correct meaning of the underlined words used in the given sentence from the options below.\nThe rise in income is generally off set by various taxes imposed.",
+      "options": [
+        "amplified",
+        "increased in effect",
+        "destroyed",
+        "reduced in effect"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Choose the correct passive construction from the given options for the following sentence:-\nThey will laugh at you.",
+      "options": [
+        "You will be laughed at by them.",
+        "You can be laughed at by them.",
+        "You may be laughed at by them.",
+        "You will have been laughed at by them."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Select the word that is closest in meaning to the word RUMINATE from the options given below:-",
+      "options": [
+        "hold",
+        "gratify",
+        "ponder",
+        "appease"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Fill in the blank in the given sentence with the correct word from the options given below:-\nAgra is _______ from here than your hometown.",
+      "options": [
+        "far",
+        "farther",
+        "more further",
+        "very far"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Choose the correctly spelled words.\n(A) officeous\n(B) paradigm\n(C) piccadillo\n(D) tertiery",
+      "options": [
+        "(A) and (B) only",
+        "(A) and (C) only",
+        "(B) and (C) only",
+        "(C) and (D) only"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Choose the correct option for the following underlined phrase:-\nA high-flown and pretentious speech is termed as:-----",
+      "options": [
+        "Bombastic",
+        "Austere",
+        "Vituperative",
+        "Eulogy"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Choose the correct words to fill in the following sentence from the given options.\nAll_____to him because he is always ready to help.",
+      "options": [
+        "look into",
+        "look up",
+        "look down",
+        "look forward"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Choose the correct word from the given options to complete the following sentence.\nHe is renowned for authenticity in his written treatises because he _______ tells the truth.",
+      "options": [
+        "never",
+        "seldom",
+        "often",
+        "always"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Fil in the blank with suitable word from the options given below.\nIt is difficult for Indian economy to take ____ in the absence of heavy investment.",
+      "options": [
+        "on",
+        "of",
+        "off",
+        "up"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Match the idioms given in List I with their meanings given in List II :-\nList I (Idioms) | List II (Meanings)\n(A) In a brown study | (I) An offer of peace\n(B) Swan song | (II) Lost in his thoughts\n(C) An olive branch | (III) To suffer for one's foolish conduct\n(D) To sow the wind and reap the whirlwind | (IV) Last piece of great work",
+      "options": [
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (IV), (B) - (II), (C) - (III), (D) - (I)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Match the words given in List-I with the similar meaning words given in List-II\nList-I | List-II\n(A) Exiguous | (I) Early\n(B) Primordial | (II) Unconquerable\n(C) Monumental | (III) Scanty\n(D) Invincible | (IV) Colossal",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)",
+        "(A) - (I), (B) - (IV), (C) - (III), (D) - (II)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Choose the indirect form of the following statement from the given options:\nMohan said to his sister,\"Do not tell a lie.\"",
+      "options": [
+        "Mohan advised his sister not to tell a lie.",
+        "Mohan warned his sister for not to tell a lie.",
+        "Mohan asked his sister about telling a lie.",
+        "Mohan questioned his sister about telling a lie."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Complete the sentennce with the appropriate word given below:-\nHe is an acclaimed play_____.",
+      "options": [
+        "rite",
+        "write",
+        "right",
+        "wright"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Fill in the blanks in the sentences given in List-I with the correct words given in List-II :-\nList-I | List-II\n(A) The policeman____ busy interrogating everyone in the family after the burglary. | (I) is\n(B) Both the suspected men ----- arrested yesterday. | (II) has\n(C) The formation of paragraphs ----- very important. | (III) were\n(D) Rita ----a melodious voice. | (IV) was",
+      "options": [
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)",
+        "(A) - (II), (B) - (I), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (III), (C) - (IV), (D) - (II)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Select the correct word from the given options to complete the sentence:-\nMy uncle left for Australia___I was six years old.",
+      "options": [
+        "when",
+        "while",
+        "since",
+        "as"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Select the correct option that expresses the meaning of the given idiom:\nTo cut both ends.",
+      "options": [
+        "To create discord among friends",
+        "To engage in dishonest behavior",
+        "To deceive both parties",
+        "To argue in support of both sides."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "A person who knows everything is _________.",
+      "options": [
+        "Omnipotent",
+        "Omnivorous",
+        "Omnipresent",
+        "Omniscient"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Choose the correct word from the given options to complete the sentence.\nThe policeman interrogated the suspect for three hours,__he did not reveal anything.",
+      "options": [
+        "so",
+        "however",
+        "since",
+        "rather"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Select the word that is the antonym of the following word:-\nCurtail",
+      "options": [
+        "Shorten",
+        "Minimize",
+        "Delimit",
+        "Protract"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Fill in the blank choosing the appropriate word from the options given below:-\nThis is the_____college in the city.",
+      "options": [
+        "old",
+        "older",
+        "eldest",
+        "oldest"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Choose the correct word to complete the following sentence:-\nA word, sentence or a poem that helps you to remember something is termed as-",
+      "options": [
+        "recollection",
+        "schematizing",
+        "mnemonic",
+        "ingenuity"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Fill in the blanks in the sentences given in List-I with the appropriate words in List-II\nList-1 (sentences) | List-II (words)\n(A) He _____ soundly through the stormy night. | (I) was sleeping\n(B) He _________ when I knocked at the door. | (II) has been sleeping\n(C) He _________ for four hours now. | (III) had slept\n(D) He __________ off even though my poem recital continued . | (IV) slept",
+      "options": [
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (II), (C) - (I), (D) - (IV)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Match the words in List I with their meanings given in List II\nList I | List II\n(A) Break in | (I) Sudden start\n(B) Outbreak | (II) Major achievement\n(C) Break down | (III) Enter by force\n(D) Break through | (IV) Collapse",
+      "options": [
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)",
+        "(A) - (IV), (B) - (II), (C) - (I), (D) - (III)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Rearrange the following phrases to form a meaningful sentence:-\n(A) the tragic stampede at the Kumbh Mela\n(B) was not due to the rush of people but actually\n(C) the crowds were squeezed for accomodating VIPs, which created a chaos\n(D) the investigation revealed that the cause of",
+      "options": [
+        "(A), (C), (B), (D)",
+        "(D), (A), (B), (C)",
+        "(C), (A), (D), (B)",
+        "(D), (B), (C), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Fill in the blank with the correct word from the options given below:-\nFor the last few days, it has been raining _______.",
+      "options": [
+        "diligently",
+        "intermittently",
+        "rapidly",
+        "quickly"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Rearrange the following phrases to form a meaningful sentence:-\n(A) he was so busy with them that he did not get time to eat\n(B) where thousands of people came to him and\n(C) but no one cared to see whether he had his food or rest that night or not\n(D) Swami Vivekanand once stayed in a small village",
+      "options": [
+        "(A), (B), (D), (C)",
+        "(B), (A), (C), (D)",
+        "(D), (B), (A), (C)",
+        "(B), (C), (D), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Match the words given in List-I with their Antonyms given in List-II\nList-I | List-II\n(A) Conformity | (I) Demureness\n(B) Dormant | (II) Heresy\n(C) Affectation | (III) Jade\n(D) Exhilarate | (IV) Active",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Select the correct Figure of Speech used in the sentence from the given options below:-\nHere's the smell of blood still; all the perfumes of Arabia will not sweeten this little hand.",
+      "options": [
+        "Simile",
+        "Antithesis",
+        "Personification",
+        "Hyperbole"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Rearrange the following phrases to form a meaningful sentence:-\n(A) trade with Cuba has been\n(B) despite the overt opposition of the US regime\n(C) taking place on a modest scale\n(D) in the free world,",
+      "options": [
+        "(C), (B), (A), (D)",
+        "(B), (A), (C), (D)",
+        "(A), (B), (D), (C)",
+        "(D), (A), (C), (B)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "By all measures, we are living today in the best of times, but we complain as though we are in the worst of times. Since 1800, our population has increased sevenfold, and the number of farming units has fallen sharply. Yet, we have more food now than ever before. Obesity is already a declared illness but may well become an epidemic.\nAlso, 80% of people lived in dire poverty; currently, it's about 8.5%. As many as 88% were illiterate then compared to 10% today. Worldwide life expectancy has also doubled since then, and in 2024, it almost touched 74. Also, in the old days, 50% newborns died before turning five; now, below 4% do. While 19th-century American households spent 58 hours at household chores, now it's 18 hours.\nThey may look like cockroach survivors to many of us, but our ancestors in the heavens probably think we are the overreacting type who would readily burn a house to scare a mouse. That would not be fair. The Spanish Flu of 1918 wiped out 50 million and was more devastating than COVID-19 that killed 7 million. It is because we kept complaining that epidemic control evolved and got better.\nOur complaints may not have brought down global warming yet, but it has flattened the rate of carbon emission. It is now rising at 0.2% per year and not 1.9% as it did between 2005 and 2014. Rarely, if ever, did people complain in the past about steam engines and chimney smoke darkening the skies. Instead, soot and yellow smoke became lyrical at the hands of poets.\nThis is what democracy has done to us. It's a time machine, and once we board it and if the person at the wheel is adroit, we are in for a ride at dizzying speed. We see and taste things nobody ever did before, and like spoiled brats at a roller coaster, we keep screaming for more. The machine, however, has a built-in flaw. It has no reverse gear and cannot go back to the past, near or distant.",
+      "question": "According to the passage, all but this refers to the fact that progress is directly concomitant with improved living conditions.",
+      "options": [
+        "There is a sharp decline in poverty.",
+        "Notable improvement in life expectancy.",
+        "The time spent on household chores has decreased.",
+        "Global warming is increasing."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "By all measures, we are living today in the best of times, but we complain as though we are in the worst of times. Since 1800, our population has increased sevenfold, and the number of farming units has fallen sharply. Yet, we have more food now than ever before. Obesity is already a declared illness but may well become an epidemic.\nAlso, 80% of people lived in dire poverty; currently, it's about 8.5%. As many as 88% were illiterate then compared to 10% today. Worldwide life expectancy has also doubled since then, and in 2024, it almost touched 74. Also, in the old days, 50% newborns died before turning five; now, below 4% do. While 19th-century American households spent 58 hours at household chores, now it's 18 hours.\nThey may look like cockroach survivors to many of us, but our ancestors in the heavens probably think we are the overreacting type who would readily burn a house to scare a mouse. That would not be fair. The Spanish Flu of 1918 wiped out 50 million and was more devastating than COVID-19 that killed 7 million. It is because we kept complaining that epidemic control evolved and got better.\nOur complaints may not have brought down global warming yet, but it has flattened the rate of carbon emission. It is now rising at 0.2% per year and not 1.9% as it did between 2005 and 2014. Rarely, if ever, did people complain in the past about steam engines and chimney smoke darkening the skies. Instead, soot and yellow smoke became lyrical at the hands of poets.\nThis is what democracy has done to us. It's a time machine, and once we board it and if the person at the wheel is adroit, we are in for a ride at dizzying speed. We see and taste things nobody ever did before, and like spoiled brats at a roller coaster, we keep screaming for more. The machine, however, has a built-in flaw. It has no reverse gear and cannot go back to the past, near or distant.",
+      "question": "The writer does not suggest that obesity is...",
+      "options": [
+        "A result demonstrating improved quality",
+        "A consequence of readily available food.",
+        "An epidemic.",
+        "An alarming illness"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "By all measures, we are living today in the best of times, but we complain as though we are in the worst of times. Since 1800, our population has increased sevenfold, and the number of farming units has fallen sharply. Yet, we have more food now than ever before. Obesity is already a declared illness but may well become an epidemic.\nAlso, 80% of people lived in dire poverty; currently, it's about 8.5%. As many as 88% were illiterate then compared to 10% today. Worldwide life expectancy has also doubled since then, and in 2024, it almost touched 74. Also, in the old days, 50% newborns died before turning five; now, below 4% do. While 19th-century American households spent 58 hours at household chores, now it's 18 hours.\nThey may look like cockroach survivors to many of us, but our ancestors in the heavens probably think we are the overreacting type who would readily burn a house to scare a mouse. That would not be fair. The Spanish Flu of 1918 wiped out 50 million and was more devastating than COVID-19 that killed 7 million. It is because we kept complaining that epidemic control evolved and got better.\nOur complaints may not have brought down global warming yet, but it has flattened the rate of carbon emission. It is now rising at 0.2% per year and not 1.9% as it did between 2005 and 2014. Rarely, if ever, did people complain in the past about steam engines and chimney smoke darkening the skies. Instead, soot and yellow smoke became lyrical at the hands of poets.\nThis is what democracy has done to us. It's a time machine, and once we board it and if the person at the wheel is adroit, we are in for a ride at dizzying speed. We see and taste things nobody ever did before, and like spoiled brats at a roller coaster, we keep screaming for more. The machine, however, has a built-in flaw. It has no reverse gear and cannot go back to the past, near or distant.",
+      "question": "The synonym for adroit is:",
+      "options": [
+        "embellish",
+        "dextrous",
+        "admonish",
+        "adverse"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "By all measures, we are living today in the best of times, but we complain as though we are in the worst of times. Since 1800, our population has increased sevenfold, and the number of farming units has fallen sharply. Yet, we have more food now than ever before. Obesity is already a declared illness but may well become an epidemic.\nAlso, 80% of people lived in dire poverty; currently, it's about 8.5%. As many as 88% were illiterate then compared to 10% today. Worldwide life expectancy has also doubled since then, and in 2024, it almost touched 74. Also, in the old days, 50% newborns died before turning five; now, below 4% do. While 19th-century American households spent 58 hours at household chores, now it's 18 hours.\nThey may look like cockroach survivors to many of us, but our ancestors in the heavens probably think we are the overreacting type who would readily burn a house to scare a mouse. That would not be fair. The Spanish Flu of 1918 wiped out 50 million and was more devastating than COVID-19 that killed 7 million. It is because we kept complaining that epidemic control evolved and got better.\nOur complaints may not have brought down global warming yet, but it has flattened the rate of carbon emission. It is now rising at 0.2% per year and not 1.9% as it did between 2005 and 2014. Rarely, if ever, did people complain in the past about steam engines and chimney smoke darkening the skies. Instead, soot and yellow smoke became lyrical at the hands of poets.\nThis is what democracy has done to us. It's a time machine, and once we board it and if the person at the wheel is adroit, we are in for a ride at dizzying speed. We see and taste things nobody ever did before, and like spoiled brats at a roller coaster, we keep screaming for more. The machine, however, has a built-in flaw. It has no reverse gear and cannot go back to the past, near or distant.",
+      "question": "Identify the figure of speech used in the following sentence.\nDemocracy is a time machine.",
+      "options": [
+        "personification",
+        "euphemism",
+        "apostrophe",
+        "metaphor"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "By all measures, we are living today in the best of times, but we complain as though we are in the worst of times. Since 1800, our population has increased sevenfold, and the number of farming units has fallen sharply. Yet, we have more food now than ever before. Obesity is already a declared illness but may well become an epidemic.\nAlso, 80% of people lived in dire poverty; currently, it's about 8.5%. As many as 88% were illiterate then compared to 10% today. Worldwide life expectancy has also doubled since then, and in 2024, it almost touched 74. Also, in the old days, 50% newborns died before turning five; now, below 4% do. While 19th-century American households spent 58 hours at household chores, now it's 18 hours.\nThey may look like cockroach survivors to many of us, but our ancestors in the heavens probably think we are the overreacting type who would readily burn a house to scare a mouse. That would not be fair. The Spanish Flu of 1918 wiped out 50 million and was more devastating than COVID-19 that killed 7 million. It is because we kept complaining that epidemic control evolved and got better.\nOur complaints may not have brought down global warming yet, but it has flattened the rate of carbon emission. It is now rising at 0.2% per year and not 1.9% as it did between 2005 and 2014. Rarely, if ever, did people complain in the past about steam engines and chimney smoke darkening the skies. Instead, soot and yellow smoke became lyrical at the hands of poets.\nThis is what democracy has done to us. It's a time machine, and once we board it and if the person at the wheel is adroit, we are in for a ride at dizzying speed. We see and taste things nobody ever did before, and like spoiled brats at a roller coaster, we keep screaming for more. The machine, however, has a built-in flaw. It has no reverse gear and cannot go back to the past, near or distant.",
+      "question": "According to the passage, we behave like spoiled children because:",
+      "options": [
+        "We live in a democratic world.",
+        "We tend to overreact.",
+        "We lack the much-needed sense of satisfaction.",
+        "We wish to revisit the past."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "Humans are deluded creatures who always think they are born to rule and dictate. This human delusion has assumed dangerous proportions in these times when humans are on a rampage, destroying and devouring all those they fallaciously perceive as inferior. The religio-scriptural belief humans are the best of all creations has made us believe we are the monarchs of all we survey.\nThe misconception that nature has made us the undisputed supreme species who can eliminate others at will, underscores speciesism. The great Persian mystic Hakim Sanai wrote centuries ago, \"Humans must learn to coexist with all creatures,\" and the poet Anvari said \"Hubristic humans are threats to all creatures and non-human animals.\"\nAll mystics believe the very concept of equality and egalitarianism could be fully understood and realized only when humans could accept the most exalted truth- that even a leaf, an ant, and a branch of tree has a pure essence and spirit, is as sacred as the human spirit.\nIn other words, it is not enough to establish equality and egalitarianism among humans; there should be seamless equality and a spirit of relatable empathy among all. How can we be condescending or disparaging to any other species on Earth? Never forget every particle glitters with effulgence of divinity. The problem with us is our ingrained condescension. Even in our so-called love for animals and other species, there is always an element of pontification that can be equated with Rudyard Kipling's downright pejorative phrase, \"The White Man's Burden.\" Who has given us the right to treat animals the way we have been treating them right from the dawn of human civilization?",
+      "question": "The mantra of Speciesism is:-",
+      "options": [
+        "Man is the most supreme creation of god.",
+        "Man is not born to rule.",
+        "Peaceful co-existence.",
+        "Human element of pontification."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "Humans are deluded creatures who always think they are born to rule and dictate. This human delusion has assumed dangerous proportions in these times when humans are on a rampage, destroying and devouring all those they fallaciously perceive as inferior. The religio-scriptural belief humans are the best of all creations has made us believe we are the monarchs of all we survey.\nThe misconception that nature has made us the undisputed supreme species who can eliminate others at will, underscores speciesism. The great Persian mystic Hakim Sanai wrote centuries ago, \"Humans must learn to coexist with all creatures,\" and the poet Anvari said \"Hubristic humans are threats to all creatures and non-human animals.\"\nAll mystics believe the very concept of equality and egalitarianism could be fully understood and realized only when humans could accept the most exalted truth- that even a leaf, an ant, and a branch of tree has a pure essence and spirit, is as sacred as the human spirit.\nIn other words, it is not enough to establish equality and egalitarianism among humans; there should be seamless equality and a spirit of relatable empathy among all. How can we be condescending or disparaging to any other species on Earth? Never forget every particle glitters with effulgence of divinity. The problem with us is our ingrained condescension. Even in our so-called love for animals and other species, there is always an element of pontification that can be equated with Rudyard Kipling's downright pejorative phrase, \"The White Man's Burden.\" Who has given us the right to treat animals the way we have been treating them right from the dawn of human civilization?",
+      "question": "Humans have been called 'deluded' creatures because—",
+      "options": [
+        "They exhibit humility.",
+        "They consider themselves to be the ultimate rulers.",
+        "They are very objective.",
+        "They possess a scientific temperament."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "Humans are deluded creatures who always think they are born to rule and dictate. This human delusion has assumed dangerous proportions in these times when humans are on a rampage, destroying and devouring all those they fallaciously perceive as inferior. The religio-scriptural belief humans are the best of all creations has made us believe we are the monarchs of all we survey.\nThe misconception that nature has made us the undisputed supreme species who can eliminate others at will, underscores speciesism. The great Persian mystic Hakim Sanai wrote centuries ago, \"Humans must learn to coexist with all creatures,\" and the poet Anvari said \"Hubristic humans are threats to all creatures and non-human animals.\"\nAll mystics believe the very concept of equality and egalitarianism could be fully understood and realized only when humans could accept the most exalted truth- that even a leaf, an ant, and a branch of tree has a pure essence and spirit, is as sacred as the human spirit.\nIn other words, it is not enough to establish equality and egalitarianism among humans; there should be seamless equality and a spirit of relatable empathy among all. How can we be condescending or disparaging to any other species on Earth? Never forget every particle glitters with effulgence of divinity. The problem with us is our ingrained condescension. Even in our so-called love for animals and other species, there is always an element of pontification that can be equated with Rudyard Kipling's downright pejorative phrase, \"The White Man's Burden.\" Who has given us the right to treat animals the way we have been treating them right from the dawn of human civilization?",
+      "question": "What destructive human trait is referred to by the phrase \"hubristic humans\"?",
+      "options": [
+        "Envy",
+        "Greed",
+        "Anger",
+        "Vanity"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "Humans are deluded creatures who always think they are born to rule and dictate. This human delusion has assumed dangerous proportions in these times when humans are on a rampage, destroying and devouring all those they fallaciously perceive as inferior. The religio-scriptural belief humans are the best of all creations has made us believe we are the monarchs of all we survey.\nThe misconception that nature has made us the undisputed supreme species who can eliminate others at will, underscores speciesism. The great Persian mystic Hakim Sanai wrote centuries ago, \"Humans must learn to coexist with all creatures,\" and the poet Anvari said \"Hubristic humans are threats to all creatures and non-human animals.\"\nAll mystics believe the very concept of equality and egalitarianism could be fully understood and realized only when humans could accept the most exalted truth- that even a leaf, an ant, and a branch of tree has a pure essence and spirit, is as sacred as the human spirit.\nIn other words, it is not enough to establish equality and egalitarianism among humans; there should be seamless equality and a spirit of relatable empathy among all. How can we be condescending or disparaging to any other species on Earth? Never forget every particle glitters with effulgence of divinity. The problem with us is our ingrained condescension. Even in our so-called love for animals and other species, there is always an element of pontification that can be equated with Rudyard Kipling's downright pejorative phrase, \"The White Man's Burden.\" Who has given us the right to treat animals the way we have been treating them right from the dawn of human civilization?",
+      "question": "What are the consequences of humanity's delusional misconceptions?",
+      "options": [
+        "Large-scale destruction.",
+        "Humanity's fair and just conduct.",
+        "Human rule as a loving monarch",
+        "The sanctity of all existence as perceived by humans."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "Humans are deluded creatures who always think they are born to rule and dictate. This human delusion has assumed dangerous proportions in these times when humans are on a rampage, destroying and devouring all those they fallaciously perceive as inferior. The religio-scriptural belief humans are the best of all creations has made us believe we are the monarchs of all we survey.\nThe misconception that nature has made us the undisputed supreme species who can eliminate others at will, underscores speciesism. The great Persian mystic Hakim Sanai wrote centuries ago, \"Humans must learn to coexist with all creatures,\" and the poet Anvari said \"Hubristic humans are threats to all creatures and non-human animals.\"\nAll mystics believe the very concept of equality and egalitarianism could be fully understood and realized only when humans could accept the most exalted truth- that even a leaf, an ant, and a branch of tree has a pure essence and spirit, is as sacred as the human spirit.\nIn other words, it is not enough to establish equality and egalitarianism among humans; there should be seamless equality and a spirit of relatable empathy among all. How can we be condescending or disparaging to any other species on Earth? Never forget every particle glitters with effulgence of divinity. The problem with us is our ingrained condescension. Even in our so-called love for animals and other species, there is always an element of pontification that can be equated with Rudyard Kipling's downright pejorative phrase, \"The White Man's Burden.\" Who has given us the right to treat animals the way we have been treating them right from the dawn of human civilization?",
+      "question": "Every particle glittering with 'effulgence of divinity\" suggests that...",
+      "options": [
+        "Human Ingrained Condescension",
+        "Humans' love for animals.",
+        "Consumption can be pleasurable.",
+        "All species were created as equal."
+      ],
+      "answer": [
+        4
+      ]
+    }
+  ]
+}

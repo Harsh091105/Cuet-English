@@ -1,0 +1,29 @@
+{
+  "examName": "CUET (UG) English (101)",
+  "examYear": 2024,
+  "examDate": "2024-05-15",
+  "shiftName": "Shift 1 (15 May 2024)",
+  "sourceType": "OFFICIAL_PYQ",
+  "sourceReference": "NTA Official CUET UG 2024 Question Paper + Final Answer Key",
+  "answerKeyVerified": true,
+  "passages": [],
+  "questions": [
+    {
+      "ntaQuestionId": "REPLACE_WITH_OFFICIAL_NTA_QID",
+      "chapterSlug": "subject-verb-agreement",
+      "questionType": "ERROR_DETECTION",
+      "difficulty": "CUET_LEVEL",
+      "questionText": "REPLACE_WITH_EXACT_OFFICIAL_QUESTION_TEXT",
+      "subStatements": [],
+      "optionA": "REPLACE_OPTION_A",
+      "optionB": "REPLACE_OPTION_B",
+      "optionC": "REPLACE_OPTION_C",
+      "optionD": "REPLACE_OPTION_D",
+      "correctOption": "B",
+      "explanation": "",
+      "grammarRuleTested": "Optional rule label (auto-suggested if blank)",
+      "conceptKey": "optional-repetition-key",
+      "vocabularyWords": []
+    }
+  ]
+}

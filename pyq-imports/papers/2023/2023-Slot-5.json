@@ -1,0 +1,672 @@
+{
+  "year": 2023,
+  "dateAndShift": "2023 Slot 5",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "passage": "What is green hydrogen ?\nHydrogen is a key industrial fuel that has a variety of applications including the production of ammonia (a key fertilizer), steel, refineries and electricity. However, all of the hydrogen manufactured now is the so-called 'black or brown' hydrogen produced from coal. Grey hydrogen is produced from natural gas while 'Blue' hydrogen is from fossil fuel sources where the ensuing carbon emitted is captured via carbon-capture processes. Green hydrogen is when hydrogen is produced via electrolysis, the splitting of water into hydrogen and oxygen with electricity generated from renewable energy sources such as solar or wind. This is the most environmentally sustainable way of producing hydrogen.\nWhat is National Green Hydrogen Mission ?\nThe intent of the mission is to incentivise the commercial production of green hydrogen and make India a net exporter of the fuel. The mission has laid out a target to develop the green hydrogen production capacity of at least 5 MMT (Million Metric Tonnes) per annum. This is alongside adding renewable energy capacity of about 125 GW (gigawatt) in the country. This will entail the decarbonisation of the industrial, mobility and energy sectors; reducing dependence on imported fossil fuels and feedstock; developing indigenous manufacturing capabilities; creating employment opportunities; and developing new technologies such as efficient fuel cells.\nBy 2030, the Centre hopes its investments will bring in investments worth Rs. 8 trillion and create over six lakh jobs. Moreover about 50 MMT per annum of CO2 emissions are expected to be averted by 2030. As per its Nationally Determined Contribution (NDC) to meeting the goals of the Paris Agreement, India has committed to reduce emissions intensity of its GDP by 45% by 2030, from 2005 levels.\nSeveral major industrial houses have announced plans to facilitate India's adoption of green hydrogen. However, they are all premised on India being able to access a reliable stream of components, upgrading the manufacturing and skill levels of its small and medium manufacturing enterprises and developing a transmission network that can supply the hydrogen produced from supply-spots to industrial centres across the country. Many advanced economies, which have also announced plans and policies to develop such an economy and given their advanced industrial infrastructure, can steal a march over India.\nGreen hydrogen development is still in the nascent stages globally and while India can take the lead in being a major producer, provided it develops the necessary infrastructure to execute all these intermediary steps.",
+      "question": "Match the colours of Hydrogen in List - I with their sources in List - II :\nList - I (Colours) | List - II (Sources)\n(A) Black/Brown | (I) Solar\n(B) Grey | (II) Fossil fuels where Carbon is captured\n(C) Blue | (III) Coal\n(D) Green | (IV) Natural gas\nChoose the correct answer from the options given below :",
+      "options": [
+        "(A)-(III), (B)-(IV), (C)-(II), (D)-(I)",
+        "(A)-(IV), (B)-(I), (C)-(II), (D)-(III)",
+        "(A)-(III), (B)-(II), (C)-(IV), (D)-(I)",
+        "(A)-(I), (B)-(II), (C)-(III), (D)-(IV)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 2,
+      "passage": "What is green hydrogen ?\nHydrogen is a key industrial fuel that has a variety of applications including the production of ammonia (a key fertilizer), steel, refineries and electricity. However, all of the hydrogen manufactured now is the so-called 'black or brown' hydrogen produced from coal. Grey hydrogen is produced from natural gas while 'Blue' hydrogen is from fossil fuel sources where the ensuing carbon emitted is captured via carbon-capture processes. Green hydrogen is when hydrogen is produced via electrolysis, the splitting of water into hydrogen and oxygen with electricity generated from renewable energy sources such as solar or wind. This is the most environmentally sustainable way of producing hydrogen.\nWhat is National Green Hydrogen Mission ?\nThe intent of the mission is to incentivise the commercial production of green hydrogen and make India a net exporter of the fuel. The mission has laid out a target to develop the green hydrogen production capacity of at least 5 MMT (Million Metric Tonnes) per annum. This is alongside adding renewable energy capacity of about 125 GW (gigawatt) in the country. This will entail the decarbonisation of the industrial, mobility and energy sectors; reducing dependence on imported fossil fuels and feedstock; developing indigenous manufacturing capabilities; creating employment opportunities; and developing new technologies such as efficient fuel cells.\nBy 2030, the Centre hopes its investments will bring in investments worth Rs. 8 trillion and create over six lakh jobs. Moreover about 50 MMT per annum of CO2 emissions are expected to be averted by 2030. As per its Nationally Determined Contribution (NDC) to meeting the goals of the Paris Agreement, India has committed to reduce emissions intensity of its GDP by 45% by 2030, from 2005 levels.\nSeveral major industrial houses have announced plans to facilitate India's adoption of green hydrogen. However, they are all premised on India being able to access a reliable stream of components, upgrading the manufacturing and skill levels of its small and medium manufacturing enterprises and developing a transmission network that can supply the hydrogen produced from supply-spots to industrial centres across the country. Many advanced economies, which have also announced plans and policies to develop such an economy and given their advanced industrial infrastructure, can steal a march over India.\nGreen hydrogen development is still in the nascent stages globally and while India can take the lead in being a major producer, provided it develops the necessary infrastructure to execute all these intermediary steps.",
+      "question": "The National Green Hydrogen Mission does not aim to :\n(A) incentivize the commercial production of green hydrogen\n(B) develop the green hydrogen production capacity\n(C) increase dependence on imported fossil fuel\n(D) reduce carbon emissions\nChoose the correct answer from the options given below :",
+      "options": [
+        "(D)",
+        "(B)",
+        "(C)",
+        "(A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 3,
+      "passage": "What is green hydrogen ?\nHydrogen is a key industrial fuel that has a variety of applications including the production of ammonia (a key fertilizer), steel, refineries and electricity. However, all of the hydrogen manufactured now is the so-called 'black or brown' hydrogen produced from coal. Grey hydrogen is produced from natural gas while 'Blue' hydrogen is from fossil fuel sources where the ensuing carbon emitted is captured via carbon-capture processes. Green hydrogen is when hydrogen is produced via electrolysis, the splitting of water into hydrogen and oxygen with electricity generated from renewable energy sources such as solar or wind. This is the most environmentally sustainable way of producing hydrogen.\nWhat is National Green Hydrogen Mission ?\nThe intent of the mission is to incentivise the commercial production of green hydrogen and make India a net exporter of the fuel. The mission has laid out a target to develop the green hydrogen production capacity of at least 5 MMT (Million Metric Tonnes) per annum. This is alongside adding renewable energy capacity of about 125 GW (gigawatt) in the country. This will entail the decarbonisation of the industrial, mobility and energy sectors; reducing dependence on imported fossil fuels and feedstock; developing indigenous manufacturing capabilities; creating employment opportunities; and developing new technologies such as efficient fuel cells.\nBy 2030, the Centre hopes its investments will bring in investments worth Rs. 8 trillion and create over six lakh jobs. Moreover about 50 MMT per annum of CO2 emissions are expected to be averted by 2030. As per its Nationally Determined Contribution (NDC) to meeting the goals of the Paris Agreement, India has committed to reduce emissions intensity of its GDP by 45% by 2030, from 2005 levels.\nSeveral major industrial houses have announced plans to facilitate India's adoption of green hydrogen. However, they are all premised on India being able to access a reliable stream of components, upgrading the manufacturing and skill levels of its small and medium manufacturing enterprises and developing a transmission network that can supply the hydrogen produced from supply-spots to industrial centres across the country. Many advanced economies, which have also announced plans and policies to develop such an economy and given their advanced industrial infrastructure, can steal a march over India.\nGreen hydrogen development is still in the nascent stages globally and while India can take the lead in being a major producer, provided it develops the necessary infrastructure to execute all these intermediary steps.",
+      "question": "As per the passage, how is green hydrogen expected to facilitate the economy ?\n(A) Employment generation\n(B) Less production of SO2\n(C) Decarbonisation\n(D) Increase tourism\n(E) More revenue to government\nChoose the correct answer from the options given below :",
+      "options": [
+        "(D) and (E) only",
+        "(A) and (D) only",
+        "(A) and (C) only",
+        "(A) only"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 4,
+      "passage": "What is green hydrogen ?\nHydrogen is a key industrial fuel that has a variety of applications including the production of ammonia (a key fertilizer), steel, refineries and electricity. However, all of the hydrogen manufactured now is the so-called 'black or brown' hydrogen produced from coal. Grey hydrogen is produced from natural gas while 'Blue' hydrogen is from fossil fuel sources where the ensuing carbon emitted is captured via carbon-capture processes. Green hydrogen is when hydrogen is produced via electrolysis, the splitting of water into hydrogen and oxygen with electricity generated from renewable energy sources such as solar or wind. This is the most environmentally sustainable way of producing hydrogen.\nWhat is National Green Hydrogen Mission ?\nThe intent of the mission is to incentivise the commercial production of green hydrogen and make India a net exporter of the fuel. The mission has laid out a target to develop the green hydrogen production capacity of at least 5 MMT (Million Metric Tonnes) per annum. This is alongside adding renewable energy capacity of about 125 GW (gigawatt) in the country. This will entail the decarbonisation of the industrial, mobility and energy sectors; reducing dependence on imported fossil fuels and feedstock; developing indigenous manufacturing capabilities; creating employment opportunities; and developing new technologies such as efficient fuel cells.\nBy 2030, the Centre hopes its investments will bring in investments worth Rs. 8 trillion and create over six lakh jobs. Moreover about 50 MMT per annum of CO2 emissions are expected to be averted by 2030. As per its Nationally Determined Contribution (NDC) to meeting the goals of the Paris Agreement, India has committed to reduce emissions intensity of its GDP by 45% by 2030, from 2005 levels.\nSeveral major industrial houses have announced plans to facilitate India's adoption of green hydrogen. However, they are all premised on India being able to access a reliable stream of components, upgrading the manufacturing and skill levels of its small and medium manufacturing enterprises and developing a transmission network that can supply the hydrogen produced from supply-spots to industrial centres across the country. Many advanced economies, which have also announced plans and policies to develop such an economy and given their advanced industrial infrastructure, can steal a march over India.\nGreen hydrogen development is still in the nascent stages globally and while India can take the lead in being a major producer, provided it develops the necessary infrastructure to execute all these intermediary steps.",
+      "question": "As per the passage, what is the appropriate meaning of the sentence given below : -\nThe plan to adopt Green Hydrogen is premised on India being able to access a reliable stream of components.",
+      "options": [
+        "India cannot adopt Green Hydrogen as it doesn't have the required infrastructure.",
+        "India can only adopt Green Hydrogen when it develops its infrastructure required for it.",
+        "India makes plans but doesn't implement them.",
+        "India needs to reconsider adoption of Green Hydrogen Programme."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 5,
+      "passage": "What is green hydrogen ?\nHydrogen is a key industrial fuel that has a variety of applications including the production of ammonia (a key fertilizer), steel, refineries and electricity. However, all of the hydrogen manufactured now is the so-called 'black or brown' hydrogen produced from coal. Grey hydrogen is produced from natural gas while 'Blue' hydrogen is from fossil fuel sources where the ensuing carbon emitted is captured via carbon-capture processes. Green hydrogen is when hydrogen is produced via electrolysis, the splitting of water into hydrogen and oxygen with electricity generated from renewable energy sources such as solar or wind. This is the most environmentally sustainable way of producing hydrogen.\nWhat is National Green Hydrogen Mission ?\nThe intent of the mission is to incentivise the commercial production of green hydrogen and make India a net exporter of the fuel. The mission has laid out a target to develop the green hydrogen production capacity of at least 5 MMT (Million Metric Tonnes) per annum. This is alongside adding renewable energy capacity of about 125 GW (gigawatt) in the country. This will entail the decarbonisation of the industrial, mobility and energy sectors; reducing dependence on imported fossil fuels and feedstock; developing indigenous manufacturing capabilities; creating employment opportunities; and developing new technologies such as efficient fuel cells.\nBy 2030, the Centre hopes its investments will bring in investments worth Rs. 8 trillion and create over six lakh jobs. Moreover about 50 MMT per annum of CO2 emissions are expected to be averted by 2030. As per its Nationally Determined Contribution (NDC) to meeting the goals of the Paris Agreement, India has committed to reduce emissions intensity of its GDP by 45% by 2030, from 2005 levels.\nSeveral major industrial houses have announced plans to facilitate India's adoption of green hydrogen. However, they are all premised on India being able to access a reliable stream of components, upgrading the manufacturing and skill levels of its small and medium manufacturing enterprises and developing a transmission network that can supply the hydrogen produced from supply-spots to industrial centres across the country. Many advanced economies, which have also announced plans and policies to develop such an economy and given their advanced industrial infrastructure, can steal a march over India.\nGreen hydrogen development is still in the nascent stages globally and while India can take the lead in being a major producer, provided it develops the necessary infrastructure to execute all these intermediary steps.",
+      "question": "\"Green hydrogen development is still in the nascent stages globally.\"\nChoose the word which is similar in meaning to the word \"NASCENT\".",
+      "options": [
+        "difficult",
+        "matured",
+        "early",
+        "developed"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 6,
+      "passage": "\"This is the most powerful, meaningful work we have seen', the famous artist exclaimed to the crowd. 'This is a picture of what could have been a dystopian future. One which offers no hope. However, students, do you see how it has been torn up and repositioned ? This signifies that our visionary here, Kabir, has refused to accept any ugly forecast. His picture tells us that we can tear it up and start afresh. Think afresh. Find new solutions. Think of extraordinary ways to make it a more beautiful world. Thank you Kabir\".\nPrincipal De murmured too, 'Thank you, Kabir.' She was, however, on the microphone, and therefore the whole crowd of students followed her lead. Hundreds of young voices rang out as one. 'Thank you, Kabir.'\nKabir stood there and grinned. He waved his trophy. He bowed. He did a namaste. When the applause did not die down, he even did a couple of cartwheels.",
+      "question": "What inspired the speaker to find new solutions and extraordinary ways of thinking ?",
+      "options": [
+        "Kabir's Photo",
+        "The picture made by Kabir",
+        "Kabir's trophy",
+        "The ugly forecast"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 7,
+      "passage": "\"This is the most powerful, meaningful work we have seen', the famous artist exclaimed to the crowd. 'This is a picture of what could have been a dystopian future. One which offers no hope. However, students, do you see how it has been torn up and repositioned ? This signifies that our visionary here, Kabir, has refused to accept any ugly forecast. His picture tells us that we can tear it up and start afresh. Think afresh. Find new solutions. Think of extraordinary ways to make it a more beautiful world. Thank you Kabir\".\nPrincipal De murmured too, 'Thank you, Kabir.' She was, however, on the microphone, and therefore the whole crowd of students followed her lead. Hundreds of young voices rang out as one. 'Thank you, Kabir.'\nKabir stood there and grinned. He waved his trophy. He bowed. He did a namaste. When the applause did not die down, he even did a couple of cartwheels.",
+      "question": "What had the young visionary refused to accept ?",
+      "options": [
+        "thinking afresh",
+        "a new start",
+        "any ugly forecast",
+        "new solutions"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 8,
+      "passage": "\"This is the most powerful, meaningful work we have seen', the famous artist exclaimed to the crowd. 'This is a picture of what could have been a dystopian future. One which offers no hope. However, students, do you see how it has been torn up and repositioned ? This signifies that our visionary here, Kabir, has refused to accept any ugly forecast. His picture tells us that we can tear it up and start afresh. Think afresh. Find new solutions. Think of extraordinary ways to make it a more beautiful world. Thank you Kabir\".\nPrincipal De murmured too, 'Thank you, Kabir.' She was, however, on the microphone, and therefore the whole crowd of students followed her lead. Hundreds of young voices rang out as one. 'Thank you, Kabir.'\nKabir stood there and grinned. He waved his trophy. He bowed. He did a namaste. When the applause did not die down, he even did a couple of cartwheels.",
+      "question": "Kabir did a couple of cartwheels because he was : -",
+      "options": [
+        "overwhelmed",
+        "nervous",
+        "confused",
+        "ashamed"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 9,
+      "passage": "\"This is the most powerful, meaningful work we have seen', the famous artist exclaimed to the crowd. 'This is a picture of what could have been a dystopian future. One which offers no hope. However, students, do you see how it has been torn up and repositioned ? This signifies that our visionary here, Kabir, has refused to accept any ugly forecast. His picture tells us that we can tear it up and start afresh. Think afresh. Find new solutions. Think of extraordinary ways to make it a more beautiful world. Thank you Kabir\".\nPrincipal De murmured too, 'Thank you, Kabir.' She was, however, on the microphone, and therefore the whole crowd of students followed her lead. Hundreds of young voices rang out as one. 'Thank you, Kabir.'\nKabir stood there and grinned. He waved his trophy. He bowed. He did a namaste. When the applause did not die down, he even did a couple of cartwheels.",
+      "question": "What positive message can one gather from the given passage ? Select the most appropriate option : -",
+      "options": [
+        "Our future is 'dystopian'.",
+        "Future offers no hope.",
+        "We should refuse to accept anything which is ugly.",
+        "There is always a possibility to think of extraordinary ways to find new solutions."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 10,
+      "passage": "\"This is the most powerful, meaningful work we have seen', the famous artist exclaimed to the crowd. 'This is a picture of what could have been a dystopian future. One which offers no hope. However, students, do you see how it has been torn up and repositioned ? This signifies that our visionary here, Kabir, has refused to accept any ugly forecast. His picture tells us that we can tear it up and start afresh. Think afresh. Find new solutions. Think of extraordinary ways to make it a more beautiful world. Thank you Kabir\".\nPrincipal De murmured too, 'Thank you, Kabir.' She was, however, on the microphone, and therefore the whole crowd of students followed her lead. Hundreds of young voices rang out as one. 'Thank you, Kabir.'\nKabir stood there and grinned. He waved his trophy. He bowed. He did a namaste. When the applause did not die down, he even did a couple of cartwheels.",
+      "question": "Which word in the given passage is similar in meaning to the word \"EXCEPTIONAL\" ?",
+      "options": [
+        "afresh",
+        "exclaimed",
+        "murmured",
+        "extraordinary"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 11,
+      "passage": "A GIRL'S GARDEN\nA NEIGHBOUR of mine in the village\nlikes to tell how one spring\nWhen she was a girl on the farm, she did\nA childlike thing.\nOne day she asked her father\nTo give her a garden plot\nTo plant and tend and reap herself,\nAnd he said, \"Why not ?\"\nIn casting about for a corner\nHe thought of an idle bit\nOr walled-off ground where a shop had stood,\nAnd he said, \"Just it.\"\nAnd he said, \"That ought to make you\nAn ideal one-girl farm,\nAnd give you a chance to put some strength\nOn your slim-jim arm\".\nIt was not enough of a garden,\nHer father said, to plough;\nSo she had to work it all by hand,\nBut she don't mind now.\nShe wheeled the dung in the wheelbarrow\nAlong a stretch of road;\nBut she always ran away and left\nHer not-nice load,\nAnd hid from anyone passing.\nAnd then she begged the seed.\nShe says she thinks she planted one\nOf all things but weed.\nA hill each of potatoes,\nRadishes, lettuce, peas,\nTomatoes, beets, beans, pumpkins, corn.\nAnd even fruit trees.\nAnd yes, she was long mistrusted\nThat a cider apple tree\nIn bearing there today is hers,\nOr at least may be.\nHer crop was a miscellany\nWhen all was said and done,\nA little bit of everything,\nA great deal of none.",
+      "question": "According to Robert Frost, the Father gave the girl a garden plot to help her :",
+      "options": [
+        "reap vegetables and fruits trees",
+        "get flowers and a garden",
+        "strengthen her arms and own a farm",
+        "grow apples"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 12,
+      "passage": "A GIRL'S GARDEN\nA NEIGHBOUR of mine in the village\nlikes to tell how one spring\nWhen she was a girl on the farm, she did\nA childlike thing.\nOne day she asked her father\nTo give her a garden plot\nTo plant and tend and reap herself,\nAnd he said, \"Why not ?\"\nIn casting about for a corner\nHe thought of an idle bit\nOr walled-off ground where a shop had stood,\nAnd he said, \"Just it.\"\nAnd he said, \"That ought to make you\nAn ideal one-girl farm,\nAnd give you a chance to put some strength\nOn your slim-jim arm\".\nIt was not enough of a garden,\nHer father said, to plough;\nSo she had to work it all by hand,\nBut she don't mind now.\nShe wheeled the dung in the wheelbarrow\nAlong a stretch of road;\nBut she always ran away and left\nHer not-nice load,\nAnd hid from anyone passing.\nAnd then she begged the seed.\nShe says she thinks she planted one\nOf all things but weed.\nA hill each of potatoes,\nRadishes, lettuce, peas,\nTomatoes, beets, beans, pumpkins, corn.\nAnd even fruit trees.\nAnd yes, she was long mistrusted\nThat a cider apple tree\nIn bearing there today is hers,\nOr at least may be.\nHer crop was a miscellany\nWhen all was said and done,\nA little bit of everything,\nA great deal of none.",
+      "question": "On the demand of the girl, father gave her small plot in :",
+      "options": [
+        "a village",
+        "a corner",
+        "the garden",
+        "a Church"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 13,
+      "passage": "A GIRL'S GARDEN\nA NEIGHBOUR of mine in the village\nlikes to tell how one spring\nWhen she was a girl on the farm, she did\nA childlike thing.\nOne day she asked her father\nTo give her a garden plot\nTo plant and tend and reap herself,\nAnd he said, \"Why not ?\"\nIn casting about for a corner\nHe thought of an idle bit\nOr walled-off ground where a shop had stood,\nAnd he said, \"Just it.\"\nAnd he said, \"That ought to make you\nAn ideal one-girl farm,\nAnd give you a chance to put some strength\nOn your slim-jim arm\".\nIt was not enough of a garden,\nHer father said, to plough;\nSo she had to work it all by hand,\nBut she don't mind now.\nShe wheeled the dung in the wheelbarrow\nAlong a stretch of road;\nBut she always ran away and left\nHer not-nice load,\nAnd hid from anyone passing.\nAnd then she begged the seed.\nShe says she thinks she planted one\nOf all things but weed.\nA hill each of potatoes,\nRadishes, lettuce, peas,\nTomatoes, beets, beans, pumpkins, corn.\nAnd even fruit trees.\nAnd yes, she was long mistrusted\nThat a cider apple tree\nIn bearing there today is hers,\nOr at least may be.\nHer crop was a miscellany\nWhen all was said and done,\nA little bit of everything,\nA great deal of none.",
+      "question": "According to Robert Frost, the girl runs away, when she brings dung because : -",
+      "options": [
+        "it is heavy",
+        "it is difficult to push",
+        "it is not a nice load",
+        "she wants to play"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 14,
+      "passage": "A GIRL'S GARDEN\nA NEIGHBOUR of mine in the village\nlikes to tell how one spring\nWhen she was a girl on the farm, she did\nA childlike thing.\nOne day she asked her father\nTo give her a garden plot\nTo plant and tend and reap herself,\nAnd he said, \"Why not ?\"\nIn casting about for a corner\nHe thought of an idle bit\nOr walled-off ground where a shop had stood,\nAnd he said, \"Just it.\"\nAnd he said, \"That ought to make you\nAn ideal one-girl farm,\nAnd give you a chance to put some strength\nOn your slim-jim arm\".\nIt was not enough of a garden,\nHer father said, to plough;\nSo she had to work it all by hand,\nBut she don't mind now.\nShe wheeled the dung in the wheelbarrow\nAlong a stretch of road;\nBut she always ran away and left\nHer not-nice load,\nAnd hid from anyone passing.\nAnd then she begged the seed.\nShe says she thinks she planted one\nOf all things but weed.\nA hill each of potatoes,\nRadishes, lettuce, peas,\nTomatoes, beets, beans, pumpkins, corn.\nAnd even fruit trees.\nAnd yes, she was long mistrusted\nThat a cider apple tree\nIn bearing there today is hers,\nOr at least may be.\nHer crop was a miscellany\nWhen all was said and done,\nA little bit of everything,\nA great deal of none.",
+      "question": "According to Robert Frost, the girl wanted to have a garden of her own, because she wanted to :",
+      "options": [
+        "make use of her free time",
+        "make her father happy",
+        "play in the garden",
+        "plant, tend and reap"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 15,
+      "passage": "A GIRL'S GARDEN\nA NEIGHBOUR of mine in the village\nlikes to tell how one spring\nWhen she was a girl on the farm, she did\nA childlike thing.\nOne day she asked her father\nTo give her a garden plot\nTo plant and tend and reap herself,\nAnd he said, \"Why not ?\"\nIn casting about for a corner\nHe thought of an idle bit\nOr walled-off ground where a shop had stood,\nAnd he said, \"Just it.\"\nAnd he said, \"That ought to make you\nAn ideal one-girl farm,\nAnd give you a chance to put some strength\nOn your slim-jim arm\".\nIt was not enough of a garden,\nHer father said, to plough;\nSo she had to work it all by hand,\nBut she don't mind now.\nShe wheeled the dung in the wheelbarrow\nAlong a stretch of road;\nBut she always ran away and left\nHer not-nice load,\nAnd hid from anyone passing.\nAnd then she begged the seed.\nShe says she thinks she planted one\nOf all things but weed.\nA hill each of potatoes,\nRadishes, lettuce, peas,\nTomatoes, beets, beans, pumpkins, corn.\nAnd even fruit trees.\nAnd yes, she was long mistrusted\nThat a cider apple tree\nIn bearing there today is hers,\nOr at least may be.\nHer crop was a miscellany\nWhen all was said and done,\nA little bit of everything,\nA great deal of none.",
+      "question": "Find the synonym from the poem which means \"useless\".",
+      "options": [
+        "tend",
+        "idle",
+        "slim",
+        "cider"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Choose the correct option to change the Assertive Sentence into an Exclamatory Sentence : -\nThese mangoes have a delicious flavour.",
+      "options": [
+        "A delicious flavour these Mangoes have !",
+        "What a delicious flavour these Mangoes have !",
+        "Mangoes have a delicious flavour !",
+        "These Mangoes have flavour delicious !"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Add a question tag to the following sentence by choosing the appropriate one : -\nIt's very hot today, _________ ?",
+      "options": [
+        "do it ?",
+        "does it ?",
+        "Isn't it ?",
+        "is it ?"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Replace the underlined words with an Idiom from the following options :\nI suspect that the thief has sent the policemen on a foolish and fruitless search.",
+      "options": [
+        "a wild - goose chase.",
+        "a wild - horse chase.",
+        "a wild - duck chase.",
+        "a wild - dog chase."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Change the following sentence into the Indirect speech by choosing the appropriate option :-\nAbdul said, \"I saw this film yesterday\".",
+      "options": [
+        "Abdul said that he seen this film the day before.",
+        "Abdul said that he had seen that film the day before.",
+        "Abdul said that he have seen that film the yesterday.",
+        "Abdul said that you had seen that film the day before."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Choose the appropriate option for the underlined foreign word :-\nThere is a prime facie evidence that he was involved in fraud.",
+      "options": [
+        "based on the police FIR",
+        "based on the witness statement",
+        "based on the face impression",
+        "based on the first impression"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Change the sentence below from the Passive voice to the Active Voice by choosing the appropriate option.\nYou are requested to polish my shoes.",
+      "options": [
+        "Polish my shoes, please !",
+        "It is a request for polishing my shoes.",
+        "Polish shoes, Please.",
+        "Please get my shoes polish."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Choose the appropriate option :\nRavi has applied for the post of a Sales Executive. He will address the letter to :",
+      "options": [
+        "The Personnel Manager, ABC. Company, Worli",
+        "The Advertiser, ABC. Company, Worli",
+        "The Post Box No. 151. Times of India",
+        "Box No. 151. Worli - Post Office"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Choose the appropriate option to change the sentence from Assertive to Exclamatory :-\nYou played very well.",
+      "options": [
+        "You played well !",
+        "Bravo ! You played very well !",
+        "What have you played !",
+        "How you played well !"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "When writing a formal letter, when you don't know the recipient's name, how would you address the person and close the letter ?\nChoose the appropriate option : -",
+      "options": [
+        "Dear Sir/Dear Madam, Yours faithfully",
+        "My dear, with Love",
+        "Dear Mr./Mrs. , Your;'s lovingly",
+        "Hello, Affectionately yours"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Find out which part of the sentence has an error ? Choose the correct option :\nSupposing if it rains, what shall we do ?",
+      "options": [
+        "supposing if",
+        "it rains",
+        "what shall",
+        "we do"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Select the option that best expresses the given sentence in Passive Voice.\n\"Why are you making a hole in the wall\" ?",
+      "options": [
+        "Why is a hole being make in the wall ?",
+        "Why was a hole being make in the wall ?",
+        "Why is a hole being made in the wall ?",
+        "Why was a hole being made in the wall ?"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Rearrange the jumbled phrases into a meaningful sentence :\n(A) Prime Minister's relief Fund\n(B) he made an\n(C) to contribute generously\n(D) appeal to the public\n(E) to the\nChoose the correct answer from the options given below :",
+      "options": [
+        "(D), (B), (E), (C), (A)",
+        "(B), (D), (C), (E), (A)",
+        "(B), (A), (C), (D), (E)",
+        "(E), (B), (A), (C), (D)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Choose the option without an error :-",
+      "options": [
+        "Love is a beautiful emotion.",
+        "The love is the beautiful emotion.",
+        "The love is an emotion.",
+        "The love is a natural emotion."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Complete the following sentence using the Adjective Clause. Choose the correct option from below :\nThe Sun _______ made the traveller thirsty.",
+      "options": [
+        "whom at mid day was heat",
+        "which at mid day was hot",
+        "where at mid day was hot",
+        "when at mid day was hot"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Rearrange the jumbled phrases into a paragraph : -\n(A) of people around the world, especially\n(B) harmful effect on the environment\n(C) travelling is one of the favourite activities\n(D) even though it may increase employment opportunities\n(E) the millennials but sometimes it can have a\nChoose the correct answer from the options given below :",
+      "options": [
+        "(C), (E), (A), (D), (B)",
+        "(C), (A), (B), (D), (E)",
+        "(C), (D), (E), (A), (B)",
+        "(C), (A), (E), (B), (D)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "From the given options, choose the word similar in meaning to the word 'USURP'",
+      "options": [
+        "restore",
+        "restart",
+        "seize",
+        "reinstate"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Fill in the blank by choosing the correct foreign word : -\nThe Ruling Government wants to change the fundamental rights but conservatives want to maintain _______.",
+      "options": [
+        "status quo",
+        "status pro",
+        "status qno",
+        "status pro"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Choose the appropriate Modal to fill in blank : -\nIt _______ rain tomorrow.\n(A) need\n(B) dare\n(C) used to\n(D) may\n(E) able to\nChoose the correct answer from the options given below : -",
+      "options": [
+        "(B) only",
+        "(C) only",
+        "(D) only",
+        "(E) only"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Choose the appropriate adverb, from the options given below :\nYou are quite wrong, I can _________ believe what you are saying.",
+      "options": [
+        "certainly",
+        "badly",
+        "rarely",
+        "hardly"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Change the following into the Direct Speech : -\nThe Management suggested to the Principal that they should wait and watch.\nChoose the appropriate option from below :-",
+      "options": [
+        "The Management suggested to the Principal, \"wait and watch\".",
+        "The Management said to the Principal , \"Let us wait and watch\".",
+        "The Management said to the Principal, \"Can you wait and watch\" ?",
+        "The Management said to the Principal, \"What a wait and watch,\""
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Fill in the blanks with the appropriate set of words :\n__________ are seventeen boys in the class. _________ all quit right now. The teacher asks why ________ work is incomplete.",
+      "options": [
+        "There, their, they're",
+        "There, they're, their",
+        "Their, they're, there",
+        "Their, there, they're"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Fill in the blank with the suitable Preposition : -\nThis is quite different _________ what I expected.",
+      "options": [
+        "against",
+        "from",
+        "between",
+        "before"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Find the correct meaning for the underlined idiom. Choose the appropriate answer from below : -\nThe thief was beaten black and blue by the people. To beat black and blue means - To beat _______.",
+      "options": [
+        "with a black belt",
+        "mercilessly",
+        "with a blue belt",
+        "with a whip"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Fill in the blank with the appropriate Phrasal Verb from the options given below :\nI thought I would _______ for a cup of Tea. Is that fine ?",
+      "options": [
+        "drop off",
+        "drop in",
+        "drop by",
+        "drop out"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Rearrange the jumbled phrases into a meaningful sentence :-\n(A) in global radiation balance caused\n(B) in atmospheric and ground surface\n(C) global warming refers to gradual rise\n(D) mainly by natural process\n(E) air temperatures and consequent changes\nChoose the correct answer from the options given below :",
+      "options": [
+        "(C), (A), (E), (B), (D)",
+        "(C), (E), (A), (B), (D)",
+        "(C), (B), (E), (A), (D)",
+        "(C), (A), (B), (E), (D)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 41,
+      "question": "Match the words in List - I with their antonyms in List - II.\nList - I | List - II\n(A) antique | (I) flexible\n(B) fragile | (II) modern\n(C) compassion | (III) cruelty\n(D) adamant | (IV) tough\nChoose the correct answer from the options given below :",
+      "options": [
+        "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)",
+        "(A)-(I), (B)-(II), (C)-(III), (D)-(IV)",
+        "(A)-(II), (B)-(IV), (C)-(III), (D)-(I)",
+        "(A)-(III), (B)-(IV), (C)-(II), (D)-(I)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 42,
+      "question": "Fill in the blank with the suitable determiner by choosing the appropriate option from below :\nWhen did you last see your parents ? _________ days ago.",
+      "options": [
+        "A little",
+        "A few",
+        "Little",
+        "Much"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 43,
+      "question": "Complete the sentence using the correct option :\nWhile Sarakshi _________ in the park, her mother _________ her.",
+      "options": [
+        "is playing, called",
+        "was playing, called",
+        "has playing, call",
+        "play, call"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 44,
+      "question": "Choose the correct Phrasal Verb from the options given below : -\nThe Police would not _______ to the kidnapper's demand.",
+      "options": [
+        "give in",
+        "give up",
+        "take up",
+        "take in"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 45,
+      "question": "Choose the appropriate option to fill in the blank : -\nThe doctor advised that I ______ strictly follow the diet plan.",
+      "options": [
+        "will",
+        "can",
+        "might",
+        "should"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 46,
+      "question": "From the given Prepositions, fill in the blank with the most suitable option :\nSahil has invested a lot of money _______ organic farming.",
+      "options": [
+        "by",
+        "on",
+        "in",
+        "for"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 47,
+      "question": "Fill in the blank with suitable adverb from the options below : -\nRaju _________ knows anybody in the town.",
+      "options": [
+        "hardly",
+        "often",
+        "neither",
+        "usually"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 48,
+      "question": "Match the words in List - I with their synonyms in List - II.\nList - I | List - II\n(A) callous | (I) unreliable\n(B) evade | (II) rigid\n(C) fickle | (III) heartless\n(D) adamant | (IV) avoid\nChoose the correct answer from the options given below :",
+      "options": [
+        "(A)-(IV), (B)-(III), (C)-(II), (D)-(I)",
+        "(A)-(I), (B)-(IV), (C)-(III), (D)-(II)",
+        "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+        "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 49,
+      "question": "From the given options, choose the most appropriate antonym of the word \"FEUD\".",
+      "options": [
+        "contention",
+        "ephemeral",
+        "strife",
+        "reconciliation"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 50,
+      "question": "Spot the error in the sentence : -\nAlthough I am playing cricket for more than three years, I have not been able to score a century.\n(A) Although I am playing cricket\n(B) for more than three years\n(C) I have not been\n(D) able to\n(E) score a century\nChoose the correct answer from the options given below :",
+      "options": [
+        "(A) only",
+        "(B) only",
+        "(C) only",
+        "(E) only"
+      ],
+      "answer": [
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "year": 2025,
+  "dateAndShift": "52 June Shift 1",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "passage": "It's essential to focus on what you control, especially when life feels difficult. This mindset is often overshadowed by the flood of information we consume daily. For instance, I spent 30 minutes this morning going down a rabbit hole after reading about Bitcoin. I ended up lost in unrelated Wikipedia pages.\nStoicism teaches us that time is our most valuable resource. While it's nice to know many things, most of the information we consume has little real value. We waste time on trivial pursuits, like reading negative news, stalking social media profiles, or watching shows just to \"kill time.\" Why kill something so precious?\nWe're quick to get upset by things we can't control. Responding to every little thing we encounter is a habit. But true happiness comes from accepting that we don't control most things. Worrying about global issues like recessions, wars, or natural disasters is unproductive. Indifference to things outside our control is the key to happiness.\nHappiness comes from meaningful activities: good friendships, enjoyable work, reading thought-provoking books, walking in nature, working out, or watching a great movie. For example, a recent Saturday was fulfilling because I spent time reading, writing, walking, and enjoying meals with family.\nContrast that with another day when I got caught up in negative conversations about COVID. The negativity drained me, and I accomplished nothing useful. Things are the way they are. The best we can do is focus on what matters and how we spend our time.",
+      "question": "**Select the activity that contributes to happiness from the options given below:",
+      "options": [
+        "Watching random TV shows",
+        "Arguing on social media",
+        "Reading thought-provoking books",
+        "Browsing the internet for news"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 2,
+      "passage": "It's essential to focus on what you control, especially when life feels difficult. This mindset is often overshadowed by the flood of information we consume daily. For instance, I spent 30 minutes this morning going down a rabbit hole after reading about Bitcoin. I ended up lost in unrelated Wikipedia pages.\nStoicism teaches us that time is our most valuable resource. While it's nice to know many things, most of the information we consume has little real value. We waste time on trivial pursuits, like reading negative news, stalking social media profiles, or watching shows just to \"kill time.\" Why kill something so precious?\nWe're quick to get upset by things we can't control. Responding to every little thing we encounter is a habit. But true happiness comes from accepting that we don't control most things. Worrying about global issues like recessions, wars, or natural disasters is unproductive. Indifference to things outside our control is the key to happiness.\nHappiness comes from meaningful activities: good friendships, enjoyable work, reading thought-provoking books, walking in nature, working out, or watching a great movie. For example, a recent Saturday was fulfilling because I spent time reading, writing, walking, and enjoying meals with family.\nContrast that with another day when I got caught up in negative conversations about COVID. The negativity drained me, and I accomplished nothing useful. Things are the way they are. The best we can do is focus on what matters and how we spend our time.",
+      "question": "Select the central idea of the passage from the options given below:",
+      "options": [
+        "Consuming more information leads to happiness",
+        "Responding to global issues is essential",
+        "Happiness comes from following current events",
+        "Time is a valuable resource we should use it wisely"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 3,
+      "passage": "It's essential to focus on what you control, especially when life feels difficult. This mindset is often overshadowed by the flood of information we consume daily. For instance, I spent 30 minutes this morning going down a rabbit hole after reading about Bitcoin. I ended up lost in unrelated Wikipedia pages.\nStoicism teaches us that time is our most valuable resource. While it's nice to know many things, most of the information we consume has little real value. We waste time on trivial pursuits, like reading negative news, stalking social media profiles, or watching shows just to \"kill time.\" Why kill something so precious?\nWe're quick to get upset by things we can't control. Responding to every little thing we encounter is a habit. But true happiness comes from accepting that we don't control most things. Worrying about global issues like recessions, wars, or natural disasters is unproductive. Indifference to things outside our control is the key to happiness.\nHappiness comes from meaningful activities: good friendships, enjoyable work, reading thought-provoking books, walking in nature, working out, or watching a great movie. For example, a recent Saturday was fulfilling because I spent time reading, writing, walking, and enjoying meals with family.\nContrast that with another day when I got caught up in negative conversations about COVID. The negativity drained me, and I accomplished nothing useful. Things are the way they are. The best we can do is focus on what matters and how we spend our time.",
+      "question": "Choose the best option to complete the sentence:**\nPracticing indifference to uncontrollable things helps to achieve____",
+      "options": [
+        "Better focus on global events",
+        "Fulfilling and lasting happiness",
+        "Improved emotional reactivity",
+        "A deeper knowledge of issues"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 4,
+      "passage": "It's essential to focus on what you control, especially when life feels difficult. This mindset is often overshadowed by the flood of information we consume daily. For instance, I spent 30 minutes this morning going down a rabbit hole after reading about Bitcoin. I ended up lost in unrelated Wikipedia pages.\nStoicism teaches us that time is our most valuable resource. While it's nice to know many things, most of the information we consume has little real value. We waste time on trivial pursuits, like reading negative news, stalking social media profiles, or watching shows just to \"kill time.\" Why kill something so precious?\nWe're quick to get upset by things we can't control. Responding to every little thing we encounter is a habit. But true happiness comes from accepting that we don't control most things. Worrying about global issues like recessions, wars, or natural disasters is unproductive. Indifference to things outside our control is the key to happiness.\nHappiness comes from meaningful activities: good friendships, enjoyable work, reading thought-provoking books, walking in nature, working out, or watching a great movie. For example, a recent Saturday was fulfilling because I spent time reading, writing, walking, and enjoying meals with family.\nContrast that with another day when I got caught up in negative conversations about COVID. The negativity drained me, and I accomplished nothing useful. Things are the way they are. The best we can do is focus on what matters and how we spend our time.",
+      "question": "Choose an example of wasting time based on the passage from the options given below:",
+      "options": [
+        "Scrolling social media profiles",
+        "Walking in nature",
+        "Spending time with family",
+        "Writing and reflecting"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 5,
+      "passage": "In the ancient city of Varanasi, Arjun found his world transformed one monsoon afternoon. Born into a family of hardworking labourers, he was expected to follow in his father's footsteps. Yet, Arjun harboured an unspoken passion for art that no one knew about. As dark clouds gathered and the first raindrops fell, he wandered through the narrow lanes of the old city, seeking solace from the predictable rhythms of life.\nThat day, as he took refuge under a vibrant awning in a bustling market, Arjun encountered an old painter named Raghav. With paint-splattered hands, and eyes that sparkled with decades of experience, Raghav noticed the spark in Arjun's eyes. He invited Arjun into his humble studio, where canvases whispered stories of love, loss and hope. Inspired by Raghav's gentle mentorship, Arjun discovered his own unique style, blending tradition with innovation.\nOver time, his artwork became a mirror reflecting the emotions of the city, and its reputation grew. Arjun's journey from a reluctant son to an emerging artist was not without hardship. Yet, every challenge became a brushstroke in the masterpiece of his life. Eventually, his creations graced galleries beyond Varanasi, uniting cultures and hearts. In every piece, Arjun celebrated the resilience of the human spirit, proving that passion and perseverance can transform even the most ordinary life into a vibrant work of art.\nHis journey, filled with unexpected lessons and creative breakthroughs, taught him that every struggle offered a chance to begin anew, inspiring his art with hope and transformation.",
+      "question": "Determine the primary theme illustrated in the passage:",
+      "options": [
+        "The preventable hardships for those who choose artistic paths for fulfilling their dreams",
+        "The conflicts between urban modernity and ancient traditions in daily life that act as a hindrance in one's path",
+        "The fleeting beauty of monsoon afternoons in the ancient city encourages one to follow one's passion",
+        "The transformative influence of mentorship and following one's passion despite adversity"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 6,
+      "passage": "In the ancient city of Varanasi, Arjun found his world transformed one monsoon afternoon. Born into a family of hardworking labourers, he was expected to follow in his father's footsteps. Yet, Arjun harboured an unspoken passion for art that no one knew about. As dark clouds gathered and the first raindrops fell, he wandered through the narrow lanes of the old city, seeking solace from the predictable rhythms of life.\nThat day, as he took refuge under a vibrant awning in a bustling market, Arjun encountered an old painter named Raghav. With paint-splattered hands, and eyes that sparkled with decades of experience, Raghav noticed the spark in Arjun's eyes. He invited Arjun into his humble studio, where canvases whispered stories of love, loss and hope. Inspired by Raghav's gentle mentorship, Arjun discovered his own unique style, blending tradition with innovation.\nOver time, his artwork became a mirror reflecting the emotions of the city, and its reputation grew. Arjun's journey from a reluctant son to an emerging artist was not without hardship. Yet, every challenge became a brushstroke in the masterpiece of his life. Eventually, his creations graced galleries beyond Varanasi, uniting cultures and hearts. In every piece, Arjun celebrated the resilience of the human spirit, proving that passion and perseverance can transform even the most ordinary life into a vibrant work of art.\nHis journey, filled with unexpected lessons and creative breakthroughs, taught him that every struggle offered a chance to begin anew, inspiring his art with hope and transformation.",
+      "question": "Evaluate the impact of Arjun's artwork as described in the passage:",
+      "options": [
+        "His art remained confined within the narrow lanes of Varanasi with little recognition",
+        "His work was mostly criticized and led to further isolation from society, leading to sorrow and dejection.",
+        "His creations resonated deeply, uniting diverse cultures and inspiring many people.",
+        "His art was solely a personal hobby that never gained public attention though it gave him a lot of satisfaction"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 7,
+      "passage": "In the ancient city of Varanasi, Arjun found his world transformed one monsoon afternoon. Born into a family of hardworking labourers, he was expected to follow in his father's footsteps. Yet, Arjun harboured an unspoken passion for art that no one knew about. As dark clouds gathered and the first raindrops fell, he wandered through the narrow lanes of the old city, seeking solace from the predictable rhythms of life.\nThat day, as he took refuge under a vibrant awning in a bustling market, Arjun encountered an old painter named Raghav. With paint-splattered hands, and eyes that sparkled with decades of experience, Raghav noticed the spark in Arjun's eyes. He invited Arjun into his humble studio, where canvases whispered stories of love, loss and hope. Inspired by Raghav's gentle mentorship, Arjun discovered his own unique style, blending tradition with innovation.\nOver time, his artwork became a mirror reflecting the emotions of the city, and its reputation grew. Arjun's journey from a reluctant son to an emerging artist was not without hardship. Yet, every challenge became a brushstroke in the masterpiece of his life. Eventually, his creations graced galleries beyond Varanasi, uniting cultures and hearts. In every piece, Arjun celebrated the resilience of the human spirit, proving that passion and perseverance can transform even the most ordinary life into a vibrant work of art.\nHis journey, filled with unexpected lessons and creative breakthroughs, taught him that every struggle offered a chance to begin anew, inspiring his art with hope and transformation.",
+      "question": "Interpret the change in Arjun's outlook on life throughout the passage:",
+      "options": [
+        "He learned to view every hardship as an essential brushstroke in his personal masterpiece",
+        "He became indifferent to challenges and avoided confronting any obstacles whatsoever",
+        "He rejected the essential idea of change and chose to adhere strictly to his old beliefs",
+        "He focused solely on attaining commercial success, disregarding personal growth and art."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 8,
+      "passage": "In the ancient city of Varanasi, Arjun found his world transformed one monsoon afternoon. Born into a family of hardworking labourers, he was expected to follow in his father's footsteps. Yet, Arjun harboured an unspoken passion for art that no one knew about. As dark clouds gathered and the first raindrops fell, he wandered through the narrow lanes of the old city, seeking solace from the predictable rhythms of life.\nThat day, as he took refuge under a vibrant awning in a bustling market, Arjun encountered an old painter named Raghav. With paint-splattered hands, and eyes that sparkled with decades of experience, Raghav noticed the spark in Arjun's eyes. He invited Arjun into his humble studio, where canvases whispered stories of love, loss and hope. Inspired by Raghav's gentle mentorship, Arjun discovered his own unique style, blending tradition with innovation.\nOver time, his artwork became a mirror reflecting the emotions of the city, and its reputation grew. Arjun's journey from a reluctant son to an emerging artist was not without hardship. Yet, every challenge became a brushstroke in the masterpiece of his life. Eventually, his creations graced galleries beyond Varanasi, uniting cultures and hearts. In every piece, Arjun celebrated the resilience of the human spirit, proving that passion and perseverance can transform even the most ordinary life into a vibrant work of art.\nHis journey, filled with unexpected lessons and creative breakthroughs, taught him that every struggle offered a chance to begin anew, inspiring his art with hope and transformation.",
+      "question": "Deduce the message the author conveys about overcoming obstacles:",
+      "options": [
+        "Struggles are insurmountable barriers that only worsen one's chances of success",
+        "Every challenge offers an opportunity to grow and transform one's life with resilience",
+        "Only those with privileged backgrounds can successfully overcome life's obstacles",
+        "Obstacles invariably lead to failure, regardless of personal determination or passion."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 9,
+      "passage": "India is renowned for its rich and diverse heritage of handicrafts, which reflect the country's deep cultural roots and artistic traditions. Each region in India has its own distinct craft, passed down through generations of artisans. These handicrafts showcase the intricate artistry, creativity, and skills of Indian craftsmen.\nIn Kashmir, the famous Pashmina shawls and carpets are known for their delicate embroidery and luxurious feel. Rajasthan is a treasure trove of vibrant handicrafts, including its famous tie-and-dye fabrics, exquisite jewellery, and intricate meenakari work. Andhra Pradesh is recognized for its Bidriware, a form of metalwork, and the beautiful Pochampally sarees, which are known for their traditional ikat patterns.\nIn Tamil Nadu, the intricate bronze sculptures and the traditional Kanjeevaram sarees are highly prized. Mysore is famous for its silk weaving and sandalwood products, while Kerala is known for its elegant wooden furniture and coconut shell carvings. The terracotta figurines of Bankura, the delicate Chikan work from Lucknow, and the rich brocade and silk sarees from Banaras are a testament to India's diversity in craftsmanship.\nThese handicrafts not only contribute to India's cultural heritage but also provide employment to millions of artisans across the country. Over the years, these traditional crafts have evolved while preserving their authenticity, creating a legacy of artistic excellence. Indian handicrafts are a testament to the timeless creativity and skill of the artisans who continue to keep these traditions alive for generations to come.",
+      "question": "**Which of the following is NOT mentioned as a famous handicraft from Rajasthan?",
+      "options": [
+        "Tie-and-dye fabrics",
+        "Pashmina shawls",
+        "Stone studded Jewellery",
+        "Meenakari work"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 10,
+      "passage": "India is renowned for its rich and diverse heritage of handicrafts, which reflect the country's deep cultural roots and artistic traditions. Each region in India has its own distinct craft, passed down through generations of artisans. These handicrafts showcase the intricate artistry, creativity, and skills of Indian craftsmen.\nIn Kashmir, the famous Pashmina shawls and carpets are known for their delicate embroidery and luxurious feel. Rajasthan is a treasure trove of vibrant handicrafts, including its famous tie-and-dye fabrics, exquisite jewellery, and intricate meenakari work. Andhra Pradesh is recognized for its Bidriware, a form of metalwork, and the beautiful Pochampally sarees, which are known for their traditional ikat patterns.\nIn Tamil Nadu, the intricate bronze sculptures and the traditional Kanjeevaram sarees are highly prized. Mysore is famous for its silk weaving and sandalwood products, while Kerala is known for its elegant wooden furniture and coconut shell carvings. The terracotta figurines of Bankura, the delicate Chikan work from Lucknow, and the rich brocade and silk sarees from Banaras are a testament to India's diversity in craftsmanship.\nThese handicrafts not only contribute to India's cultural heritage but also provide employment to millions of artisans across the country. Over the years, these traditional crafts have evolved while preserving their authenticity, creating a legacy of artistic excellence. Indian handicrafts are a testament to the timeless creativity and skill of the artisans who continue to keep these traditions alive for generations to come.",
+      "question": "According to the passage, what has helped preserve Indian handicrafts over the years?",
+      "options": [
+        "Government support in all its fervor and essence",
+        "Modern technologies with the help of AI and meta",
+        "International demand for the renowned handicrafts",
+        "Generational knowledge passed down by artisans"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 11,
+      "passage": "India is renowned for its rich and diverse heritage of handicrafts, which reflect the country's deep cultural roots and artistic traditions. Each region in India has its own distinct craft, passed down through generations of artisans. These handicrafts showcase the intricate artistry, creativity, and skills of Indian craftsmen.\nIn Kashmir, the famous Pashmina shawls and carpets are known for their delicate embroidery and luxurious feel. Rajasthan is a treasure trove of vibrant handicrafts, including its famous tie-and-dye fabrics, exquisite jewellery, and intricate meenakari work. Andhra Pradesh is recognized for its Bidriware, a form of metalwork, and the beautiful Pochampally sarees, which are known for their traditional ikat patterns.\nIn Tamil Nadu, the intricate bronze sculptures and the traditional Kanjeevaram sarees are highly prized. Mysore is famous for its silk weaving and sandalwood products, while Kerala is known for its elegant wooden furniture and coconut shell carvings. The terracotta figurines of Bankura, the delicate Chikan work from Lucknow, and the rich brocade and silk sarees from Banaras are a testament to India's diversity in craftsmanship.\nThese handicrafts not only contribute to India's cultural heritage but also provide employment to millions of artisans across the country. Over the years, these traditional crafts have evolved while preserving their authenticity, creating a legacy of artistic excellence. Indian handicrafts are a testament to the timeless creativity and skill of the artisans who continue to keep these traditions alive for generations to come.",
+      "question": "The traditional ikat patterns are found in _____ sarees from Andhra Pradesh.",
+      "options": [
+        "Mysore",
+        "Kanjeevaram",
+        "Pochampally",
+        "Banaras"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 12,
+      "passage": "India is renowned for its rich and diverse heritage of handicrafts, which reflect the country's deep cultural roots and artistic traditions. Each region in India has its own distinct craft, passed down through generations of artisans. These handicrafts showcase the intricate artistry, creativity, and skills of Indian craftsmen.\nIn Kashmir, the famous Pashmina shawls and carpets are known for their delicate embroidery and luxurious feel. Rajasthan is a treasure trove of vibrant handicrafts, including its famous tie-and-dye fabrics, exquisite jewellery, and intricate meenakari work. Andhra Pradesh is recognized for its Bidriware, a form of metalwork, and the beautiful Pochampally sarees, which are known for their traditional ikat patterns.\nIn Tamil Nadu, the intricate bronze sculptures and the traditional Kanjeevaram sarees are highly prized. Mysore is famous for its silk weaving and sandalwood products, while Kerala is known for its elegant wooden furniture and coconut shell carvings. The terracotta figurines of Bankura, the delicate Chikan work from Lucknow, and the rich brocade and silk sarees from Banaras are a testament to India's diversity in craftsmanship.\nThese handicrafts not only contribute to India's cultural heritage but also provide employment to millions of artisans across the country. Over the years, these traditional crafts have evolved while preserving their authenticity, creating a legacy of artistic excellence. Indian handicrafts are a testament to the timeless creativity and skill of the artisans who continue to keep these traditions alive for generations to come.",
+      "question": "What does the passage primarily highlight?",
+      "options": [
+        "The economic impact of our handicrafts",
+        "The diversity and richness of Indian handicrafts",
+        "The use of handicrafts in the daily lives of Indians",
+        "The role of Indian handicrafts in modern design"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Match the Idioms given in List-I with the Meanings given in List-II:**\nList-I (Idioms) | List-II (Meanings)\n(A) Add fuel to the fire | (I) To take credit for someone else's idea or work\n(B) Throw caution to the wind | (II) To worsen an already bad situation\n(C) Kill two birds with one stone | (III) To act without considering the risks\n(D) Steal someone's thunder | (IV) To achieve two goals with one action\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (III), (B) - (II), (C) - (IV), (D) - (I)",
+        "(A) - (I), (B) - (IV), (C) - (II), (D) - (III)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Choose the correct option to fill in the blank in the given sentence:**\nThe movie was so _______ that the audience gave it a standing ovation.",
+      "options": [
+        "morose",
+        "ordinary",
+        "tiring",
+        "fascinating"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Match the proverbs in List-I with the proverbs opposite in meaning in List-II:**\nList-I (Proverbs) | List-II (Opposite Proverbs)\n(A) Many hands make work light. | (I) He who hesitates is lost.\n(B) Look before you leap. | (II) Actions speak louder than words.\n(C) Out of sight, out of mind. | (III) Too many cooks spoil the broth.\n(D) The pen is mightier than the sword. | (IV) Absence makes the heart grow fonder.\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (IV), (B) - (II), (C) - (III), (D) - (I)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)",
+        "(A) - (I), (B) - (IV), (C) - (III), (D) - (II)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Complete the sentences given in List-I with the appropriate adjectives given in List-II:**\nList-I (Sentences) | List-II (Adjectives)\n(A) The _______ colours of the painting caught my attention. | (I) delectable\n(B) The _______ lake was a perfect spot for a relaxing picnic. | (II) intricate\n(C) The _______ design on the ancient monument was fascinating. | (III) serene\n(D) The _______ smell of freshly baked cookies filled the entire house. | (IV) vibrant\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (IV), (B) - (I), (C) - (III), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Rearrange the following parts in the correct sequence to form a meaningful sentence:**\n(A) fisherman prepared to venture into the\n(B) an orange glow across the water the\n(C) sea ready for another night of hard work\n(D) as the sun set over the horizon casting\n**Choose the correct answer from the options given below:",
+      "options": [
+        "(A), (C), (D), (B)",
+        "(D), (B), (A), (C)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Rearrange the following parts in the correct sequence to form a meaningful sentence:**\n(A) upon them unveiling a long-lost civilization\n(B) forest remained a mystery for centuries\n(C) the ancient ruins, hidden deep within the\n(D) until an archaeologist accidentally stumbled\n**Choose the correct answer from the options given below:",
+      "options": [
+        "(D), (B), (C), (A)",
+        "(A), (C), (D), (B)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Complete the sentences given in List-I with the appropriate words given in List-II:**\nList-I (Sentences) | List-II (Homonyms)\n(A) For many people in remote areas, _____ water is still a pipe dream. | (I) portable\n(B) These days, most of the gadgets are so designed that they are sleek and _____. | (II) potable\n(C) After the monsoon, the damp patches on the _____ bore marks of the heavy downpour. | (III) ceiling\n(D) The _____ wax did wonders to save the packets from spilling open. | (IV) sealing\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (II), (B) - (I), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Select the correct synonym for the word: Pernicious",
+      "options": [
+        "Salubrious",
+        "Wholesome",
+        "Deleterious",
+        "Advantageous"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Fill in the blanks in the given sentences in List-I with the verbs given in List-II:**\nList-I (Sentences) | List-II (Verbs)\n(A) Without the _____aid, my grandmother couldn't understand a word spoken to her. | (I) dredging\n(B) Swarn enjoys _____ to classical music in her free time. | (II) building\n(C) The approval for _____the banks of the river before the monsoon has come. | (III) hearing\n(D) The children are _____ a sandcastle on the beach with great enthusiasm. | (IV) listening\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (I), (B) - (IV), (C) - (III), (D) - (II)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Select the word similar in meaning to the given word: Indolent",
+      "options": [
+        "Lazy",
+        "Weak",
+        "Sleepy",
+        "Indifferent"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Select the word opposite in meaning to the given word: Tenuous",
+      "options": [
+        "Strong",
+        "Delicate",
+        "Feeble",
+        "Common"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Choose the correct expression to fill in the blank in the given sentence:**\nPlease don't let your feelings _______ you.",
+      "options": [
+        "run away to",
+        "run away with",
+        "run away from",
+        "run away into"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Choose the correct option to fill in the blank in the given sentence:**\nIf I _____ enough time tomorrow, I will finish the assignment.",
+      "options": [
+        "had",
+        "will have",
+        "has",
+        "have"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Choose the correct word to fill in the blank in the given sentence:**\nIn _______, I think I should have been more patient with my learning process.",
+      "options": [
+        "memory",
+        "recollection",
+        "retrospect",
+        "reminiscence"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Match the Phrasal Verbs given in List-I with their meanings given in List-II:**\nList-I (Phrasal Verbs) | List-II (Meanings)\n(A) Put up with | (I) To exhaust the supply of something.\n(B) Run out of | (II) To escape blame or punishment for something.\n(C) Get away with | (III) To consider somebody inferior to oneself.\n(D) Look down on | (IV) To tolerate or endure something unpleasant.\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Rearrange the following parts in the correct sequence to form a meaningful sentence:**\n(A) patrons could enjoy solitude accompanied\n(B) cafe offered a tranquil escape where\n(C) by the aroma of freshly brewed coffee\n(D) in the midst of the bustling city a small\n**Choose the correct answer from the options given below:",
+      "options": [
+        "(D), (B), (A), (C)",
+        "(A), (C), (D), (B)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Choose the correct option to fill in the blank in the given sentence:**\nThe newly opened cafe became a popular _____ for artists and writers to gather and share ideas.",
+      "options": [
+        "playground",
+        "hotspot",
+        "showcase",
+        "meeting"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Fill in the blanks in the given sentences in List-I with the prepositions given in List-II:**\nList-I (Sentences) | List-II (Prepositions)\n(A) The skilled artisans worked tirelessly, ensuring their craftsmanship was _____ expectations. | (I) with\n(B) The cultural preservation efforts have been moving _____ a clear strategy to protect traditional art forms. | (II) before\n(C) The young apprentice was _____ his mentor, carefully observing every technique. | (III) along\n(D) The artisans placed tradition _____ profit, valuing cultural heritage above monetary gain. | (IV) beyond\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (IV), (B) - (II), (C) - (III), (D) - (I)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Rearrange the following parts in the correct sequence to form a meaningful sentence:**\n(A) in the sky the travellers hastened to find\n(B) that was bound to disrupt their journey\n(C) shelter, fearing a sudden downpour\n(D) as the storm clouds gathered ominously\n**Choose the correct answer from the options given below:",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(D), (A), (C), (B)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Select the word opposite in meaning to the given word: Nomad",
+      "options": [
+        "Traveller",
+        "Resident",
+        "Wanderer",
+        "Immigrant"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Choose the correct option to fill in the blank in the given sentence:**\nThe professor gave a _______ explanation, making even the most complex concepts easy to understand.",
+      "options": [
+        "coherent",
+        "perplexing",
+        "vague",
+        "superficial"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Select the word opposite in meaning to the given word: Sagacious",
+      "options": [
+        "Intelligent",
+        "Unwise",
+        "Perspicacious",
+        "Expensive"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Select the word similar in meaning to the given word: Soporific",
+      "options": [
+        "Inviolable",
+        "Wakeful",
+        "Sophisticated",
+        "Somnolent"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Rearrange the following parts in the correct sequence to form a meaningful sentence:**\n(A) has the profound ability to evoke\n(B) while art is often considered a luxury it\n(C) transcending cultural and linguistic barriers\n(D) emotions and provoke thoughts\n**Choose the correct answer from the options given below:",
+      "options": [
+        "(D), (C), (B), (A)",
+        "(A), (C), (B), (D)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Choose the correct option to fill in the blank in the given sentence:**\nThe students listened _____ to the teacher's instructions, ensuring that they understood every detail.",
+      "options": [
+        "carelessly",
+        "lazily",
+        "attentively",
+        "abruptly"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Choose the correct option to fill in the blank in the given sentence:**\nMen who are always _____ about their poverty, never achieve success forget happiness.",
+      "options": [
+        "rejoicing",
+        "fighting",
+        "grumbling",
+        "ignoring"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Choose the correct phrase from the given options to complete the given sentence:**\nBy the time we reached the theatre, the movie _____.",
+      "options": [
+        "will have started",
+        "had started",
+        "has started",
+        "is starting"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Rearrange the following parts in the correct sequence to form a meaningful sentence:\n(A) threat is now a pressing global issue requiring\n(B) climate change, once considered a distant\n(C) its devastating effects on the planet\n(D) immediate and collective action to mitigate\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A), (C), (D), (B)",
+        "(D), (B), (C), (A)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 41,
+      "question": "Match the words given in List-I with the meanings given in List-II:**\nList-I (Words) | List-II (Meanings)\n(A) Convivial | (I) Emitting or reflecting light; bright and shining.\n(B) Indefatigable | (II) Cheerful and friendly, fond of the company of other.\n(C) Luminous | (III) Present, appearing, or found everywhere.\n(D) Ubiquitous | (IV) Capable of continuing tirelessly and without effort.\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (III), (B) - (II), (C) - (I), (D) - (IV)",
+        "(A) - (IV), (B) - (I), (C) - (III), (D) - (II)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 42,
+      "question": "Match the proverbs in List-I with the meanings in List-II:**\nList-I (Proverbs) | List-II (Meanings)\n(A) An apple a day keeps the doctor away | (I) Take advantage of opportunities.\n(B) When in Rome, do as the Romans do. | (II) Other people's situations seem better than your own\n(C) Make hay while the sun shines. | (III) Taking care of health prevents illness.\n(D) The grass is always greener on the other side. | (IV) Adapt to local customs and practices.\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (III), (B) - (IV) (C) - (I), (D) - (II)",
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 43,
+      "question": "Rearrange the following parts in the correct sequence to form a meaningful sentence:**\n(A) the hearts of audiences across generations\n(B) gained worldwide acclaim after its adaptation\n(C) the novel which had been dismissed as unremarkable\n(D) into a blockbuster film that captured\n**Choose the correct answer from the options given below:",
+      "options": [
+        "(D), (B), (A), (C)",
+        "(C), (A), (D), (B)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 44,
+      "question": "Choose the correct option to fill in the blank in the given sentence:**\nThe committee was _______ about the decision and delayed announcing it.",
+      "options": [
+        "decisive",
+        "reticent",
+        "firm",
+        "enthusiastic"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 45,
+      "question": "Select the word opposite in meaning to the given word: Altruistic",
+      "options": [
+        "Compassionate",
+        "Constant",
+        "Selfish",
+        "Intelligent"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 46,
+      "question": "Select the word opposite in meaning to the given word: Irascible",
+      "options": [
+        "Affordable",
+        "Irritable",
+        "Refutable",
+        "Amiable"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 47,
+      "question": "Match the figures of Speech given in List-I with their meanings given in List-II:**\nList-I (Figures of Speech) | List-II (Meanings)\n(A) Irony | (I) An expression that is gentler or less direct than the one normally used to refer to something unpleasant.\n(B) Pun | (II) A seemingly absurd or self-contradictory statement that may in fact be true.\n(C) Paradox | (III) The expression of meaning through the use of language signifying the opposite, in order to be amusing or give emphasis.\n(D) Euphemism | (IV) The humorous use of a word that has two meanings; play on words.\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (III), (B) - (IV), (C) - (II), (D) - (I)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (I), (B) - (III), (C) - (IV), (D) - (II)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 48,
+      "question": "Rearrange the following parts in the correct sequence to form a meaningful sentence:**\n(A) the team managed to reach the summit\n(B) inspiring countless others to follow their path\n(C) setting a new record in the process and\n(D) despite the challenges faced during the expedition\n**Choose the correct answer from the options given below:",
+      "options": [
+        "(D), (A), (C), (B)",
+        "(A), (D), (B), (C)",
+        "(B), (A), (D), (C)",
+        "(C), (A), (D), (B)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 49,
+      "question": "Select the word similar in meaning to the given word: Recondite",
+      "options": [
+        "Faithless",
+        "Facile",
+        "Simple",
+        "Abstruse"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 50,
+      "question": "Select the word similar in meaning to the given word: Munificent",
+      "options": [
+        "Bountiful",
+        "Penurious",
+        "Salacious",
+        "Virtuous"
+      ],
+      "answer": [
+        1
+      ]
+    }
+  ]
+}

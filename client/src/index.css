@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100;
+  }
+}
+
+/* Custom CBT status badge shapes matching the MKVS / DU-Buddy reference screenshot */
+.cbt-shape-not-answered {
+  clip-path: polygon(0% 0%, 100% 0%, 100% 76%, 80% 100%, 0% 100%);
+}
+.cbt-shape-attempted {
+  clip-path: polygon(0% 24%, 20% 0%, 100% 0%, 100% 100%, 0% 100%);
+}

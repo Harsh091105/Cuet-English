@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "31 May Shift 1",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\nRajesh has a weird habit of not leaving the stage ____ he gets a standing ovation.",
+      "options": [
+        "because",
+        "as",
+        "unless",
+        "therefore"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\nYamuna is more polluted than _________ river in this country.",
+      "options": [
+        "other",
+        "all other",
+        "all of the",
+        "any other"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Choose the antonym of the word- Eradicate from the given options:",
+      "options": [
+        "Restore",
+        "Perish",
+        "Smother",
+        "Discontinue"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\nI have not met him,___ do I wish to meet him.",
+      "options": [
+        "or",
+        "so",
+        "nor",
+        "yet"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\nRajesh _____ explained the complicated nature of the issue that he was facing to the head coach.",
+      "options": [
+        "serenely",
+        "thoroughly",
+        "aimlessly",
+        "nearly"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Rearrange the following phrases to make a meaningful sentence:\nA. for almost her entire adult life,\nB. was dogged by the paparazzi\nC. who kept following her on their motorbikes\nD. Diana, Princess of Wales,",
+      "options": [
+        "A, C, B, D",
+        "B, A, D, C",
+        "A, D, B, C",
+        "C, B, A, D"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Choose the appropriate idiom from the options to complete the given sentence:\nThe patriarch was __________ with the househelp in poisioning the halwa.",
+      "options": [
+        "in cahoot",
+        "in tune",
+        "in doldrums",
+        "in a tight corner"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Rearrange the following phrases to make a meaningful sentence:\nA. and completing some business ventures in Calcutta,\nB. in his adulthood, after journeying within and outside India\nC. and the association was more than merely official\nD. he served in the districts under two British officials- Woodforde and Digby",
+      "options": [
+        "D, B, C, A",
+        "A, B, C, D",
+        "B, A, D, C",
+        "D, C, A, B"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Rearrange the following parts to make a meaningful sentence:\nA. struck her one evening when she was getting ready\nB. that the convent would be better than the state in which she lived\nC. for yet another tedious date and lay in the tub thinking\nD. it seems the notion of becoming a missionary",
+      "options": [
+        "A, C, B, D",
+        "D, A, C, B",
+        "C, D, B, A",
+        "B, A, D, C"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Fill in the blank in the following sentence with an appropriate word:\nThe vegetable soup will ------- your appetite for more food.",
+      "options": [
+        "wet",
+        "whet",
+        "vet",
+        "vert"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Match the words given in LIST-I with the similar meaning words given in LIST-II\nLIST-I (Words) | LIST-II (Synonyms)\nA. Vouch | I. Admonish\nB. Reprimand | II. Vulgar\nC. Uncouth | III. Confirm\nD. Deride | IV. Mock",
+      "options": [
+        "A - I, B - III, C - IV, D - II",
+        "A - III, B - I, C - II, D - IV",
+        "A - IV, B - III, C - I, D - II",
+        "A - II, B - IV, C - III, D - I"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Rearrange the following parts to make a meaningful sentence:\nA. a gentleman trooper of the imperial guards,\nB. his fellow citizens to violence\nC. the Kotwal discovered that a man called Habiyat,\nD. had been instrumental in inciting",
+      "options": [
+        "D, B, C, A",
+        "A, B, D, C",
+        "B, A, C, D",
+        "C, A, D, B"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\nThe committee has __________ been disbanded, though no official announcements have been made and the company website still features the name of the committee.",
+      "options": [
+        "apparently",
+        "obliquely",
+        "earnestly",
+        "orderly"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Match the words given in List-I with their opposite words given in list List-II\nLIST-I (Word) | LIST-II (Antonym)\nA. Vehement | I. Immaterial\nB. Cajole | II. Wavering\nC. Substantial | III. Depreciate\nD. Exalt | IV. Scorn",
+      "options": [
+        "A - III, B - IV, C - I, D - II",
+        "A - IV, B - III, C - I, D - II",
+        "A - II, B - IV, C - I, D - III",
+        "A - III, B - I, C - II, D - IV"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Choose the correct meaning of the idiom: A dark horse from the given options:",
+      "options": [
+        "Someone about whom very little is known",
+        "An extraordinarily handsome man",
+        "An expensive possession",
+        "Somebody who has a thick skin"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\nEither Gopal or Amit ____ the membership of the Routledge journal.",
+      "options": [
+        "have",
+        "has",
+        "having",
+        "is having"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\nDo you know any man who doesn't ______ to own a Château?",
+      "options": [
+        "want",
+        "are wanting",
+        "has been wanting",
+        "wants"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Fill in the blanks in the following sentence with the most appropriate combination arranged sequentially:\nAs soon as they saw a policeman _____ some distance, they rushed _________ the trees and hid _________ them.",
+      "options": [
+        "on, for, into",
+        "at, towards, amongst",
+        "off, into, under",
+        "in, over, between"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Choose the most appropriate active construction of the given sentence:\nHis son was cast in the leading role by the director in his upcoming film.",
+      "options": [
+        "His son has been cast as the lead of the director's upcoming movie.",
+        "The director cast his son in the leading role in his upcoming film.",
+        "The director will cast his son in the leading role in his upcoming films.",
+        "The leading role in the director's film has been given to his son."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\nI was so reluctant, but now I am __________ the responsibility to maintain an amicable relationship between the opposing parties.",
+      "options": [
+        "letting down",
+        "saddled with",
+        "trickling down",
+        "cracking down"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Fill in the blanks given in List-I with the correct expressions given in List-II\nLIST-I (Sentence) | LIST-II (Phrasal verb)\nA. The thought of betrayal __________ him ________. | I. break through\nB. There was nobody to _________ his claim that the robbery was staged. | II. boils down\nC. It was difficult to _________ the layers surrounding the heir's mysterious death. | III. back up\nD. There was a complete _________ after the grid station collapsed. | IV. black out",
+      "options": [
+        "A - I, B - IV, C - II, D - III",
+        "A - II, B - III, C - I, D - IV",
+        "A - III, B - I, C - II, D - IV",
+        "A - IV, B - II, C - III, D - I"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Fill in the blanks given in List-I with the appropriate words given in List-II\nLIST-I (Sentences) | LIST-II (words)\nA. Ankita has been hired as a senior consultant ___ a software firm. | I. of\nB. Mr. Gera gets fits ____ anger. | II. into\nC. They have put an embargo ____ the supply of oil to India. | III. on\nD. My algorithm has hoodwinked me ______ believing that the secret to success is manifestation. | IV. by",
+      "options": [
+        "A - III, B - II, C - I, D - IV",
+        "A - II, B - IV, C - III, D - I",
+        "A - III, B - I, C - IV, D - II",
+        "A - IV, B - I, C - III, D - II"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Choose the correct word that is a synonym of the word- Arraign from the given options:",
+      "options": [
+        "Exonerate",
+        "Accuse",
+        "Condone",
+        "Praise"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Identify the figure of speech in the following statement from the options given below:\nAs the waiter brought over our dish, everyone looked at it with curiosity, as it was sizzling loudly.",
+      "options": [
+        "Oxymoron",
+        "Understatement",
+        "Synecdoche",
+        "Onomatopoeia"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "From the following options, choose the incorrectly spelled words:\nA. Inflammable\nB. Quadrelateral\nC. Retribution\nD. Testemony",
+      "options": [
+        "B and D only",
+        "A and C only",
+        "B and C only",
+        "A and D only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Rearrange the following parts to make a meaningful sentence:\nA. now this side now that, and when the uneasy calm followed the storm,\nB. the Partition came like an unexpected virulent storm,\nC. the prospect of things going back to normal was changed out of recognition\nD. and individuals were like leaves blown away,",
+      "options": [
+        "A, D, C, B",
+        "D, B, C, A",
+        "B, D, A, C",
+        "C, B, A, D"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\n_________ money that you have saved should not be spent on a grand wedding.",
+      "options": [
+        "The little",
+        "Little",
+        "A little",
+        "More"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Choose the sentences that are correct examples of Hyperbole and Oxymoron:\nA. The smell of burnt food will not clear out even if we spray all the perfumes from Arabia.\nB. There was a defeaning silence in the auditorium.\nC. The stage was filled with talented faces.\nD. Ask not what your country can do for you, ask what you can do for your country.",
+      "options": [
+        "A and B",
+        "C and D",
+        "B and C",
+        "A and D"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Match the idioms /proverbs given in LIST-I with their meanings given in LIST-II\nLIST-I (Idiom/Proverb) | LIST-II (Meaning)\nA. As clear as mud | I. Cease activity for the rest of the day\nB. Wet behind the ears | II. Make wrong assumptions about something\nC. Call it a day | III. To be very young and inexperienced\nD. Bark up the wrong tree | IV. Impossible to understand",
+      "options": [
+        "A - III, B - II, C - IV, D - I",
+        "A - II, B - IV, C - I, D - III",
+        "A - IV, B - III, C - I, D - II",
+        "A - I, B - IV, C - III, D - II"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Choose the option which best describes the expression: Banana Republic.",
+      "options": [
+        "A system of government where only the landowners are allowed to cast vote.",
+        "An alternate court wherein commonfolk decide the punishment to be meted out to a criminal.",
+        "A small country whose economy is dominated by a single export controlled by foreign capital.",
+        "A cashless agrarian economy."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\nThe deal struck between the two parties was __________ after the death of the cartel head.",
+      "options": [
+        "called up",
+        "called off",
+        "called on",
+        "called down"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Match the words given in List-I with their expanded forms given in List-II.\nLIST-I (Word) | LIST-II (Expanded form)\nA. Iconoclast | I. One who criticises popular beliefs.\nB. Conscription | II. One who is a brilliant performer on stage.\nC. Mogul | III. A person of very great power, wealth or importance.\nD. Virtuoso | IV. Compulsory enlistment for military service.",
+      "options": [
+        "A - I, B - IV, C - III, D - II",
+        "A - III, B - I, C - IV, D - II",
+        "A - I, B - II, C - III, D - IV",
+        "A - II, B - III, C - IV, D - I"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Choose the antonym of the underlined word in the following sentence from the given options:\nGiven the global scenario is it a propitious time to start a new venture?",
+      "options": [
+        "amicable",
+        "relevant",
+        "auspicious",
+        "unfavourable"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Choose the most appropriate reported speech construction of the given sentence:\nSanika asked, \"Are you coming to the Tech fest tomorrow?\"",
+      "options": [
+        "Sanika asked me if she was coming to be at the Tech fest the next day.",
+        "Sanika asked me to come to the Tech fest with her the following day.",
+        "Sanika asked me if I was coming to the Tech fest the next day.",
+        "Sanika inquired if I had gone to the Tech fest the day before."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Choose the options which demonstrate the appropriate use of underlined words in the given sentences:\nA. You need to write down the essential topics so that you can look at them later.\nB. On his way to Goa, he took a rite turn and lost his way.\nC. You need to wright the clothes before hanging them.\nD. It is my birth right and whatever you say will not change that fact.",
+      "options": [
+        "A and D only",
+        "A, C and D only",
+        "A, B, C and D",
+        "B and C only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\nThe old building had an _____ air of sadness about it.",
+      "options": [
+        "invincible",
+        "inevitable",
+        "invulnerable",
+        "intangible"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Match the words given in List-I with their expanded forms given in List-II\nLIST-I (Word) | LIST-II (Expanded form)\nA. Truant | I. A seat for a second person on a motorcycle.\nB. Pillion | II. Something used as a test or a standard for comparison.\nC. Dilettante | III. A person who remains absent from duty without permission.\nD. Touchstone | IV. A dabbler in art, science and literature.",
+      "options": [
+        "A - IV, B - I, C - III, D - II",
+        "A - III, B - II, C - I, D - IV",
+        "A - I, B - IV, C - III, D - II",
+        "A - III, B - I, C - IV, D - II"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Fill in the blank in the following sentence with the correctly spelled word:\nThe _________ of the abandoned child was perceptible in her eyes.",
+      "options": [
+        "despondancy",
+        "despondency",
+        "dispodency",
+        "despondentment"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Choose the correct option which is closest in meaning to the word 'Sporadic':",
+      "options": [
+        "epidemic",
+        "occasional",
+        "stagnant",
+        "soothing"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Fill in the blank in the following sentence with the most appropriate option:\nThe woodcutter _________ the log when it started to rain.",
+      "options": [
+        "sawed",
+        "saws",
+        "saw",
+        "had been sawing"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "During Reva's first year working with the romance tours in Ukraine, when bachelors asked her about her day job and she was in a rare mood to divulge, she'd frame what she did as a rescue mission. She was plucking endangered snails from their shrinking habitats and reviving their populations in captivity. One day, she'd reintroduced them into ecologically protected zones of which there were few, but Rome wasn't built in a day. She toured all around the country, including the self-proclaimed People's Republics of Donetsk and Luhansk, where the war puttered on.\nShe evacuated survivors even if she didn't have room for them. She had vowed never to repeat one of her early mistakes: once, she'd chosen not to rescue the dozen Annilika severus from their ravine at the base of the Carpathians, but by the time she came back for them, new terrarium at the ready, the ravine had been filled by a mudslide. She never saw another Annilika severus snail again. And she witnessed just enough miracles to blind her with hope: two rare Tordionus bazilikae on an onion stalk sticking out of a dumpster, when she wasn't looking for them. Another time, a cluster of newborns at the edge of a military range. These early successes had to be signs- she was destined for this rescue mission.\nShe and her charges would outpace environmental destruction. It wasn't impossible, after all. She'd steer her Noah's Ark to every nook and cranny of the country, no leaf unturned. \"A dangerous thing, early success,\" a bachelor told her during one date, describing his own investment ventures. A jackpot in his early 20s had led him to believe in his own so-called instincts until he hit financial ruin. But Reva was hardly listening. Her interpreter had long ago wilted into her martini, and Reva's eyes were glued to the terrarium cam on her phone looking at her snails. These dates were but a sham to get the financially well-off bachelors to invest in her lab.",
+      "question": "What miracle did the protagonist witness in the given passage?",
+      "options": [
+        "She saw the ravine filled with a mudslide.",
+        "A cluster of newborn snails at the edge of a military range.",
+        "She saw her interpreter wilting into a martini.",
+        "An onion stalk sticking out of a dumpster."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "During Reva's first year working with the romance tours in Ukraine, when bachelors asked her about her day job and she was in a rare mood to divulge, she'd frame what she did as a rescue mission. She was plucking endangered snails from their shrinking habitats and reviving their populations in captivity. One day, she'd reintroduced them into ecologically protected zones of which there were few, but Rome wasn't built in a day. She toured all around the country, including the self-proclaimed People's Republics of Donetsk and Luhansk, where the war puttered on.\nShe evacuated survivors even if she didn't have room for them. She had vowed never to repeat one of her early mistakes: once, she'd chosen not to rescue the dozen Annilika severus from their ravine at the base of the Carpathians, but by the time she came back for them, new terrarium at the ready, the ravine had been filled by a mudslide. She never saw another Annilika severus snail again. And she witnessed just enough miracles to blind her with hope: two rare Tordionus bazilikae on an onion stalk sticking out of a dumpster, when she wasn't looking for them. Another time, a cluster of newborns at the edge of a military range. These early successes had to be signs- she was destined for this rescue mission.\nShe and her charges would outpace environmental destruction. It wasn't impossible, after all. She'd steer her Noah's Ark to every nook and cranny of the country, no leaf unturned. \"A dangerous thing, early success,\" a bachelor told her during one date, describing his own investment ventures. A jackpot in his early 20s had led him to believe in his own so-called instincts until he hit financial ruin. But Reva was hardly listening. Her interpreter had long ago wilted into her martini, and Reva's eyes were glued to the terrarium cam on her phone looking at her snails. These dates were but a sham to get the financially well-off bachelors to invest in her lab.",
+      "question": "According to the passage, why did Reva gather endangered snails?",
+      "options": [
+        "So she could give guided tours of the species to the tourists",
+        "So that she could transfer the snails to People's Republics of Donetsk and Luhansk",
+        "Because she was fond of collecting snails in her terrarium",
+        "In order to bolster their population in a controlled environment and thus save the species"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "During Reva's first year working with the romance tours in Ukraine, when bachelors asked her about her day job and she was in a rare mood to divulge, she'd frame what she did as a rescue mission. She was plucking endangered snails from their shrinking habitats and reviving their populations in captivity. One day, she'd reintroduced them into ecologically protected zones of which there were few, but Rome wasn't built in a day. She toured all around the country, including the self-proclaimed People's Republics of Donetsk and Luhansk, where the war puttered on.\nShe evacuated survivors even if she didn't have room for them. She had vowed never to repeat one of her early mistakes: once, she'd chosen not to rescue the dozen Annilika severus from their ravine at the base of the Carpathians, but by the time she came back for them, new terrarium at the ready, the ravine had been filled by a mudslide. She never saw another Annilika severus snail again. And she witnessed just enough miracles to blind her with hope: two rare Tordionus bazilikae on an onion stalk sticking out of a dumpster, when she wasn't looking for them. Another time, a cluster of newborns at the edge of a military range. These early successes had to be signs- she was destined for this rescue mission.\nShe and her charges would outpace environmental destruction. It wasn't impossible, after all. She'd steer her Noah's Ark to every nook and cranny of the country, no leaf unturned. \"A dangerous thing, early success,\" a bachelor told her during one date, describing his own investment ventures. A jackpot in his early 20s had led him to believe in his own so-called instincts until he hit financial ruin. But Reva was hardly listening. Her interpreter had long ago wilted into her martini, and Reva's eyes were glued to the terrarium cam on her phone looking at her snails. These dates were but a sham to get the financially well-off bachelors to invest in her lab.",
+      "question": "Why did the protagonist evacuate survivors even though she was short on room?",
+      "options": [
+        "Because snails do not require a large space to crawl around",
+        "Because she was guilty of endangering a snail species once when she waited for a new terrarium",
+        "Owing to local complains, she was trying to curb the snail population in the Carpathians",
+        "Because she desired to have the largest private snail collection in Ukraine"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "During Reva's first year working with the romance tours in Ukraine, when bachelors asked her about her day job and she was in a rare mood to divulge, she'd frame what she did as a rescue mission. She was plucking endangered snails from their shrinking habitats and reviving their populations in captivity. One day, she'd reintroduced them into ecologically protected zones of which there were few, but Rome wasn't built in a day. She toured all around the country, including the self-proclaimed People's Republics of Donetsk and Luhansk, where the war puttered on.\nShe evacuated survivors even if she didn't have room for them. She had vowed never to repeat one of her early mistakes: once, she'd chosen not to rescue the dozen Annilika severus from their ravine at the base of the Carpathians, but by the time she came back for them, new terrarium at the ready, the ravine had been filled by a mudslide. She never saw another Annilika severus snail again. And she witnessed just enough miracles to blind her with hope: two rare Tordionus bazilikae on an onion stalk sticking out of a dumpster, when she wasn't looking for them. Another time, a cluster of newborns at the edge of a military range. These early successes had to be signs- she was destined for this rescue mission.\nShe and her charges would outpace environmental destruction. It wasn't impossible, after all. She'd steer her Noah's Ark to every nook and cranny of the country, no leaf unturned. \"A dangerous thing, early success,\" a bachelor told her during one date, describing his own investment ventures. A jackpot in his early 20s had led him to believe in his own so-called instincts until he hit financial ruin. But Reva was hardly listening. Her interpreter had long ago wilted into her martini, and Reva's eyes were glued to the terrarium cam on her phone looking at her snails. These dates were but a sham to get the financially well-off bachelors to invest in her lab.",
+      "question": "'Her interpreter had long ago wilted into her martini..' Choose the meaning of the given line from the passage:",
+      "options": [
+        "She had lost interest in her companion",
+        "The snails had drowned in the drink.",
+        "The encouraging words of the companion energised her",
+        "Her interest in the snails wilted away."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "During Reva's first year working with the romance tours in Ukraine, when bachelors asked her about her day job and she was in a rare mood to divulge, she'd frame what she did as a rescue mission. She was plucking endangered snails from their shrinking habitats and reviving their populations in captivity. One day, she'd reintroduced them into ecologically protected zones of which there were few, but Rome wasn't built in a day. She toured all around the country, including the self-proclaimed People's Republics of Donetsk and Luhansk, where the war puttered on.\nShe evacuated survivors even if she didn't have room for them. She had vowed never to repeat one of her early mistakes: once, she'd chosen not to rescue the dozen Annilika severus from their ravine at the base of the Carpathians, but by the time she came back for them, new terrarium at the ready, the ravine had been filled by a mudslide. She never saw another Annilika severus snail again. And she witnessed just enough miracles to blind her with hope: two rare Tordionus bazilikae on an onion stalk sticking out of a dumpster, when she wasn't looking for them. Another time, a cluster of newborns at the edge of a military range. These early successes had to be signs- she was destined for this rescue mission.\nShe and her charges would outpace environmental destruction. It wasn't impossible, after all. She'd steer her Noah's Ark to every nook and cranny of the country, no leaf unturned. \"A dangerous thing, early success,\" a bachelor told her during one date, describing his own investment ventures. A jackpot in his early 20s had led him to believe in his own so-called instincts until he hit financial ruin. But Reva was hardly listening. Her interpreter had long ago wilted into her martini, and Reva's eyes were glued to the terrarium cam on her phone looking at her snails. These dates were but a sham to get the financially well-off bachelors to invest in her lab.",
+      "question": "Find a word from the passage which is similar in meaning to 'false'",
+      "options": [
+        "puttered",
+        "ravine",
+        "sham",
+        "ventures"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "New York City's Central Park can feel like an untouched slice of nature in the heart of Manhattan, but every square foot of the 843-acre park was carefully planned and constructed. When New York legislators approved construction of a massive urban park in 1853—the first of its kind in the United States—they chose some of the least attractive land in the city. \"It was junk land,\" says Cynthia Brenwall, a conservator at the New York Municipal Archives. \"It was not nice, beautiful and hilly like it is now. It was rocky and full of bogs. There were gross tanneries and bone-boiling plants. It was attractive because it was easily attainable.\"\nThe transformation of \"junk land\" into one of the most-visited and beloved parks in the world required one of the largest public works projects in 19th-century America. From 1857 to 1866, more than 20,000 labourers armed with pickaxes, carts and gunpowder removed and reworked nearly 7 million cubic feet of rock and soil to shape Central Park into the verdant work of public art it is today.\nFrom 1840 to 1850, the population of New York City grew from 327,000 to almost 600,000. The vast majority of New Yorkers still lived in the southern tip of Manhattan, but city planners predicted the growing metropolis would soon cover the whole island. If New York was going to be a world-class city at par with Paris and London, it needed an open green space like the Tuileries Garden or Hyde Park where residents could escape the noise and pollution of city life. \"Poor New Yorkers who lived in tenements weren't going out into the country on the weekends,\" says Brenwall, author of The Central Park: Original Designs for New York's Greatest Treasure. \"They didn't summer in the Hamptons. They worked six days a week and had one day to recuperate. Central Park was supposed to be a way to be out in the 'country' without leaving the city.\"",
+      "question": "Which of the following statements is false according to the given passage?",
+      "options": [
+        "Between 1857 and 1866, more than 20,000 laborers worked on what is now the New York Central Park.",
+        "The Central Park stretches over 843 acres.",
+        "The majority of New Yorkers lived in the junk yard which is now the Central Park.",
+        "Nearly 7 million cubic feet of rock and soil was shaped into the Park."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "New York City's Central Park can feel like an untouched slice of nature in the heart of Manhattan, but every square foot of the 843-acre park was carefully planned and constructed. When New York legislators approved construction of a massive urban park in 1853—the first of its kind in the United States—they chose some of the least attractive land in the city. \"It was junk land,\" says Cynthia Brenwall, a conservator at the New York Municipal Archives. \"It was not nice, beautiful and hilly like it is now. It was rocky and full of bogs. There were gross tanneries and bone-boiling plants. It was attractive because it was easily attainable.\"\nThe transformation of \"junk land\" into one of the most-visited and beloved parks in the world required one of the largest public works projects in 19th-century America. From 1857 to 1866, more than 20,000 labourers armed with pickaxes, carts and gunpowder removed and reworked nearly 7 million cubic feet of rock and soil to shape Central Park into the verdant work of public art it is today.\nFrom 1840 to 1850, the population of New York City grew from 327,000 to almost 600,000. The vast majority of New Yorkers still lived in the southern tip of Manhattan, but city planners predicted the growing metropolis would soon cover the whole island. If New York was going to be a world-class city at par with Paris and London, it needed an open green space like the Tuileries Garden or Hyde Park where residents could escape the noise and pollution of city life. \"Poor New Yorkers who lived in tenements weren't going out into the country on the weekends,\" says Brenwall, author of The Central Park: Original Designs for New York's Greatest Treasure. \"They didn't summer in the Hamptons. They worked six days a week and had one day to recuperate. Central Park was supposed to be a way to be out in the 'country' without leaving the city.\"",
+      "question": "Which of the following is not implied by the statement \"Central Park was supposed to be a way to be out in the 'country' without leaving the city.\"?",
+      "options": [
+        "Central Park would provide New Yorkers a space to recuperate away from the noise and pollution after they had worked 6 days a week.",
+        "The park came as a solution for New Yorkers living in tenements who couldn't afford to go to the country.",
+        "Prior to the creation of the Central Park, the city didn't have a green space for its growing population.",
+        "All New Yorkers could afford to summer in the Hamptons."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "New York City's Central Park can feel like an untouched slice of nature in the heart of Manhattan, but every square foot of the 843-acre park was carefully planned and constructed. When New York legislators approved construction of a massive urban park in 1853—the first of its kind in the United States—they chose some of the least attractive land in the city. \"It was junk land,\" says Cynthia Brenwall, a conservator at the New York Municipal Archives. \"It was not nice, beautiful and hilly like it is now. It was rocky and full of bogs. There were gross tanneries and bone-boiling plants. It was attractive because it was easily attainable.\"\nThe transformation of \"junk land\" into one of the most-visited and beloved parks in the world required one of the largest public works projects in 19th-century America. From 1857 to 1866, more than 20,000 labourers armed with pickaxes, carts and gunpowder removed and reworked nearly 7 million cubic feet of rock and soil to shape Central Park into the verdant work of public art it is today.\nFrom 1840 to 1850, the population of New York City grew from 327,000 to almost 600,000. The vast majority of New Yorkers still lived in the southern tip of Manhattan, but city planners predicted the growing metropolis would soon cover the whole island. If New York was going to be a world-class city at par with Paris and London, it needed an open green space like the Tuileries Garden or Hyde Park where residents could escape the noise and pollution of city life. \"Poor New Yorkers who lived in tenements weren't going out into the country on the weekends,\" says Brenwall, author of The Central Park: Original Designs for New York's Greatest Treasure. \"They didn't summer in the Hamptons. They worked six days a week and had one day to recuperate. Central Park was supposed to be a way to be out in the 'country' without leaving the city.\"",
+      "question": "Why was the land reserved for the Central Park in New York attractive to the legislators?",
+      "options": [
+        "Because it was nice, beautiful and hilly.",
+        "Because the patch was easily attainable.",
+        "Because it was rocky and full of bogs.",
+        "Because it had a number of bone-boiling plants."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "New York City's Central Park can feel like an untouched slice of nature in the heart of Manhattan, but every square foot of the 843-acre park was carefully planned and constructed. When New York legislators approved construction of a massive urban park in 1853—the first of its kind in the United States—they chose some of the least attractive land in the city. \"It was junk land,\" says Cynthia Brenwall, a conservator at the New York Municipal Archives. \"It was not nice, beautiful and hilly like it is now. It was rocky and full of bogs. There were gross tanneries and bone-boiling plants. It was attractive because it was easily attainable.\"\nThe transformation of \"junk land\" into one of the most-visited and beloved parks in the world required one of the largest public works projects in 19th-century America. From 1857 to 1866, more than 20,000 labourers armed with pickaxes, carts and gunpowder removed and reworked nearly 7 million cubic feet of rock and soil to shape Central Park into the verdant work of public art it is today.\nFrom 1840 to 1850, the population of New York City grew from 327,000 to almost 600,000. The vast majority of New Yorkers still lived in the southern tip of Manhattan, but city planners predicted the growing metropolis would soon cover the whole island. If New York was going to be a world-class city at par with Paris and London, it needed an open green space like the Tuileries Garden or Hyde Park where residents could escape the noise and pollution of city life. \"Poor New Yorkers who lived in tenements weren't going out into the country on the weekends,\" says Brenwall, author of The Central Park: Original Designs for New York's Greatest Treasure. \"They didn't summer in the Hamptons. They worked six days a week and had one day to recuperate. Central Park was supposed to be a way to be out in the 'country' without leaving the city.\"",
+      "question": "What is the meaning of the word \"verdant\" as used in the passage?",
+      "options": [
+        "lush",
+        "hilly",
+        "dull",
+        "densely populated"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "New York City's Central Park can feel like an untouched slice of nature in the heart of Manhattan, but every square foot of the 843-acre park was carefully planned and constructed. When New York legislators approved construction of a massive urban park in 1853—the first of its kind in the United States—they chose some of the least attractive land in the city. \"It was junk land,\" says Cynthia Brenwall, a conservator at the New York Municipal Archives. \"It was not nice, beautiful and hilly like it is now. It was rocky and full of bogs. There were gross tanneries and bone-boiling plants. It was attractive because it was easily attainable.\"\nThe transformation of \"junk land\" into one of the most-visited and beloved parks in the world required one of the largest public works projects in 19th-century America. From 1857 to 1866, more than 20,000 labourers armed with pickaxes, carts and gunpowder removed and reworked nearly 7 million cubic feet of rock and soil to shape Central Park into the verdant work of public art it is today.\nFrom 1840 to 1850, the population of New York City grew from 327,000 to almost 600,000. The vast majority of New Yorkers still lived in the southern tip of Manhattan, but city planners predicted the growing metropolis would soon cover the whole island. If New York was going to be a world-class city at par with Paris and London, it needed an open green space like the Tuileries Garden or Hyde Park where residents could escape the noise and pollution of city life. \"Poor New Yorkers who lived in tenements weren't going out into the country on the weekends,\" says Brenwall, author of The Central Park: Original Designs for New York's Greatest Treasure. \"They didn't summer in the Hamptons. They worked six days a week and had one day to recuperate. Central Park was supposed to be a way to be out in the 'country' without leaving the city.\"",
+      "question": "Which of the following apparatuses and equipment was not used to clear the Central Park?",
+      "options": [
+        "Gunpowder",
+        "Pickaxes",
+        "Bone-boiling plants",
+        "Carts"
+      ],
+      "answer": [
+        3
+      ]
+    }
+  ]
+}

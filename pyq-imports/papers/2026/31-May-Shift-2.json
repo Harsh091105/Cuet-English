@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "31 May Shift 2",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Fill in the blank with the correct option given below to complete the sentence:\nShe must abide _____ my decision.",
+      "options": [
+        "with",
+        "by",
+        "at",
+        "on"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Choose the sentences which are grammatically correct:\nA. Either take it or leave it.\nB. It is neither useful or ornamental.\nC. We both love and honour him.\nD. I do not care whether you go nor stay.",
+      "options": [
+        "B and C only",
+        "B and D only",
+        "A and C only",
+        "A and D only"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\nA. one's circumstances and face a set of unknown,\nB. it is better to remain with the problems\nC. and possibly worse difficulties\nD. one already has than to change",
+      "options": [
+        "A, D, C, B",
+        "B, D, A, C",
+        "B, A, D, C",
+        "C, B, D, A"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Fill in the blanks given in List-I with the appropriate phrasal verbs given in List-II\nList-I | List-II\nA. He didn't like the plan but we managed to _____ him _____. | I. brought in\nB. The dress really _____ the colour of your eyes. | II. bring down\nC. The scandal may _____ the government. | III. bring around\nD. Experts were _____ to advise the government on environment challenges | IV. brings out",
+      "options": [
+        "A-II, B-I, C-III, D-IV",
+        "A-III, B-IV, C-II, D-I",
+        "A-I, B-II, C-IV, D-III",
+        "A-IV, B-III, C-I, D-II"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Choose the correct figure of speech used in the following sentence:\nHe has many mouths to feed.",
+      "options": [
+        "Synedoche",
+        "Euphemism",
+        "Oxymoron",
+        "Apostrophe"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Choose the correct synonym of the following word from the given options:\nPROFLIGATE",
+      "options": [
+        "Ethical",
+        "Mediocre",
+        "Bashful",
+        "Spendthrift"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Select the appropriate word from the given options that can replace the given phrase:\nA job with a high salary but little responsibility",
+      "options": [
+        "Ushrer",
+        "Sinecure",
+        "Presidency",
+        "Factotum"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Choose the word which is spelled correctly from the options given below:",
+      "options": [
+        "Conscience",
+        "Consience",
+        "Concience",
+        "Consceince"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "Choose the correct word from the options given to complete the sentence:\nThe teacher was taken aback when Rohini, known for her graciousness greeted her ___________.",
+      "options": [
+        "cleverly",
+        "disdainfully",
+        "secretly",
+        "affably"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Select the appropriate word from the given options that can replace the given phrase:\nInformal expression used in everyday conversation but not in formal speech or writing:",
+      "options": [
+        "Socialism",
+        "Synopsis",
+        "Colloquialism",
+        "Social"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Choose the correct synonym of the following word from the given options:\nABOMINABLE",
+      "options": [
+        "Pleasant",
+        "Evident",
+        "Repugnant",
+        "Affectionate"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Choose the correct option from the ones given below to fill in the blank:\nWe had to _____ people all over the town, asking if they would be interested in participating in a recycling programme.",
+      "options": [
+        "canvas",
+        "canvass",
+        "canyon",
+        "cannon"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Choose the most appropriate option to fill in the blank in the given sentence:\nThe more contented we are with what we have ___________ we will be.",
+      "options": [
+        "happy",
+        "most happy",
+        "the happier",
+        "the happiest"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Fill in the blank with the correct option given below:\nWhy are you vexed ___________ your wife?",
+      "options": [
+        "at",
+        "on",
+        "over",
+        "with"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Choose the word which is spelled correctly from the options given below:",
+      "options": [
+        "Asiduous",
+        "Macaber",
+        "Nefarious",
+        "Impertinant"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Fill in the blank with the appropriate word from the given options:\nShe would _____ do anything for her friends.",
+      "options": [
+        "feign",
+        "fain",
+        "faint",
+        "feint"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Choose the sentences which are grammatically correct:\nA. He claimed half of his share of the family fortune.\nB. There has not been sufficient rain this year.\nC. Rama is the elder boy in the class.\nD. He is inferior than Ram in intelligence\nChoose the correct answer from the options given below.",
+      "options": [
+        "C and D only",
+        "B and C only",
+        "A and C only",
+        "A and B only"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Choose the sentences which are grammatically correct:\nA. The mangoes are almost ripe.\nB. He is unable to refute soundly the charge.\nC. He is good enough for my purpose.\nD. He left hastily school\nChoose the correct answer from the given options.",
+      "options": [
+        "A and C only",
+        "B and C only",
+        "B and D only",
+        "A and D only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Choose the most appropriate word to fill in the blank in the given sentence:\nThe coffee is so hot _____ I can't drink it.",
+      "options": [
+        "however",
+        "but",
+        "yet",
+        "that"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\nA. to the loneliest and ugliest bay on our coast\nB. plantation of fir-trees and\nC. this one leads through a dark\nD. brings you out between low cliffs",
+      "options": [
+        "B, A, C, D",
+        "C, A, B, D",
+        "D, B, A, C",
+        "C, B, D, A"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Select the correct figure of speech used in the following sentence:\nThe more haste, the less speed.",
+      "options": [
+        "Simile",
+        "Transferred Epithet",
+        "Antithesis",
+        "Metonymy"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Choose the correct indirect transformation of the following sentence from the options given below:\nRahul said, \"I must go now.\"",
+      "options": [
+        "Rahul said he has to go then.",
+        "Rahul said that he must go then.",
+        "Rahul said that he must go now.",
+        "Rahul said that he should be going then."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Choose the correct option to fill in the blank:\nThe clement king ___________ the criminal when the cheating case gets a hearing in the royal court.",
+      "options": [
+        "will absolve",
+        "absolved",
+        "has absolved",
+        "had absolved"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Choose the correct antonym of the following word from the given options:\nRANCOUR",
+      "options": [
+        "Civility",
+        "Malice",
+        "Aromatic",
+        "Bitterness"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Match the idioms given in List-I with their meanings given in List-II\nList-I | List-II\nA. Rule the roost | I. young and not much experience of life\nB. Salad days | II. perfectly contented with your situation\nC. The salt of the earth | III. be in complete control\nD. Happy as a sandboy | IV. a person of great kindness, reliability, or honesty.",
+      "options": [
+        "A-II, B-I, C-III, D-IV",
+        "A-IV, B-II, C-III, D-I",
+        "A-I, B-IV, C-II, D-III",
+        "A-III, B-I, C-IV, D-II"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Choose the correct passive voice construction for the following sentence from the options given below:\nIt is time to shut the shop.",
+      "options": [
+        "It is time to shut by the shop.",
+        "It is time to be shut by the shop.",
+        "It is being time for the shop to be shut.",
+        "It is time for the shop to be shut."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Fill in the blanks in List-I with the correct word forms given in List-II\nList-I (Sentence) | List-II (words)\nA. He _____ in my place next week as I will be on leave. | I. works\nB. He often _____ in a lackadaisical manner. | II. has been working\nC. He _____ for two hours when the electricity went off. | III. will be working\nD. He _____ for this firm since its inception. | IV. had been working",
+      "options": [
+        "A-II, B-I, C-III, D-IV",
+        "A-III, B-I, C-IV, D-II",
+        "A-I, B-II, C-IV, D-III",
+        "A-IV, B-III, C-I, D-II"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Fill in the blanks given in List-I with the appropriate phrasal verbs given in List-II\nList-I | List-II\nA. When the manager gets upset she can _____ on the workers and get anything done. | I. bear with\nB. Your arguments do not _____ the facts. | II. bear down\nC. He must try to _____ with the phase of adversity. | III. bear out\nD. A mother must _____ the habits of her children. | IV. bear up",
+      "options": [
+        "A-II, B-III, C-IV, D-I",
+        "A-I, B-III, C-II, D-IV",
+        "A-III, B-II, C-IV, D-I",
+        "A-IV, B-III, C-I, D-II"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Choose the correct option to fill in the blank:\nIf I were you I ___________ to accept the bribe.",
+      "options": [
+        "should refuse",
+        "can refuse",
+        "must refuse",
+        "would refuse"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Match the proverbs in List-I with their meanings given in List-II\nList-I | List-II\nA. Make haste slowly | I. Kindness should be reciprocal.\nB. Man proposes but god disposes | II. Even the most gifted are not always at their best.\nC. One good turn deserves another | III. Man intends one thing, fate another.\nD. Even Homer sometimes nods | IV. The best way to progress is to proceed with caution.",
+      "options": [
+        "A-II, B-I, C-III, D-IV",
+        "A-III, B-II, C-I, D-IV",
+        "A-I, B-IV, C-II, D-III",
+        "A-IV, B-III, C-I, D-II"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Rearrange the following phrases to complete and form a meaningful sentence:\nIn the colder regions of _______\nA. Kashmir, kahwa has always been\nB. more than just tea;\nC. North India, especially\nD. it's a ritual",
+      "options": [
+        "A, B, C, D",
+        "C, A, B, D",
+        "B, A, D, C",
+        "C, B, D, A"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Fill in the blanks given in List-I with the appropriate phrasal verbs given in List-II\nList-I | List-II\nA. The names of the team members will be _____ on the notice-board. | I. turns around\nB. If a business economy _____ it starts being successful. | II. pan out\nC. I am not going on leave as my vacation plans did not _____. | III. bone up on\nD. If you are going to U.K., you'd better _____ your English. | IV. put up",
+      "options": [
+        "A-III, B-II, C-I, D-IV",
+        "A-II, B-I, C-III, D-IV",
+        "A-IV, B-I, C-II, D-III",
+        "A-I, B-IV, C-III, D-II"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Choose the correct antonym of the following word: Taciturn",
+      "options": [
+        "Terse",
+        "Sententious",
+        "Garrulous",
+        "Secretive"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\nA. we can avoid such\nB. alternative methods such as tissue\nC. cruelty to animals if we use\nD. culture, gas chromatography and chemical techniques",
+      "options": [
+        "A, C, B, D",
+        "A, D, C, B",
+        "B, C, A, D",
+        "B, D, C, A"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Match the idioms in List-I with their meanings given in List-II\nList-I | List-II\nA. At daggers drawn | I. To go through a dangerous experience\nB. Die is cast | II. In a state of bitter enmity\nC. Dead as a dodo | III. An irrevocable step has been taken\nD. To run the gauntlet | IV. Obsolete",
+      "options": [
+        "A-I, B-III, C-II, D-IV",
+        "A-II, B-III, C-IV, D-I",
+        "A-III, B-II, C-IV, D-I",
+        "A-II, B-III, C-I, D-IV"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\nA. and consequently some bank branches\nB. and their parent bodies had to bail them out\nC. recovery was given inadequate attention\nD. regularly incurred heavy losses",
+      "options": [
+        "A, D, B, C",
+        "C, A, D, B",
+        "B, D, C, A",
+        "D, A, B, C"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Choose the word that can appropriately replace the given phrase from the options given below:\nA person who talks in sleep",
+      "options": [
+        "Somnambulist",
+        "Somniloquist",
+        "Egoist",
+        "Numismatist"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Choose the most appropriate word to fill in the blank in the given sentence:\nThe ___________ argument humiliated the genteel lady.",
+      "options": [
+        "tremulous",
+        "treacherous",
+        "vivacious",
+        "outrageous"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Choose the correct antonym of the underlined word from the given options:\nThe tumultuous proceedings in the meeting provided ready fodder for the media.",
+      "options": [
+        "turbulent",
+        "riotous",
+        "rampant",
+        "tranquil"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Choose the correct synonym of the underlined word from the given options:\nThe firm had a huge budget to replace all the outdated machines.",
+      "options": [
+        "contemporary",
+        "antiquated",
+        "abhorrent",
+        "trivial"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "The internet is abuzz, GPU's (Graphic Processing Units) have gone into a meltdown churning out AI-generated art mimicking Studio Ghibli's iconic style. What started as a tech experiment has spiraled into a heated and polarising discussion about creativity, ethics and the planet's well-being. We tend to react differently when we watch a cover or tribute band playing classic hits or a dancer copying a master's moves. There's an appreciation for the skill and effort involved, an acknowledgment that even mimicking greatness takes talent and time. But when AI churned out Ghibli-style images in microseconds, the effect was devastating. And polarising. Fans of Hayao Miyazaki, Ghibli's legendary animator, felt unease over how his meticulously hand-drawn frames, filled with humanism and beauty, were now trivialised by soulless replicas. Many argued it wasn't just about copying his signature style - it was about stripping away the context and effort. The debate has revealed our collective discomfort with tech replacing human struggle, even as some joined the trend, fascinated by AI's capabilities. Artists have always copied the masters - students sketching da Vinci or musicians covering tunes of The Beatles. It's how skills are honed. But AI flips this on its head, replacing human effort with tech. The debate then shouldn't just be about plagiarism - style has been borrowed forever, from Picasso to modern fashion. In Bollywood, Anil Kapoor fought to protect his personality traits from misuse - a legit concern over how even a seemingly harmless mimicry used in the wrong context can be damaging for an actor or any creative person. What truly matters is context: using Ghibli's style for contentious or trivial images feels wrong because it lacks the soul Miyazaki poured into every frame.",
+      "question": "How do artists usually learn art from their masters?",
+      "options": [
+        "By copying",
+        "By the use of AI",
+        "By replacing human effort with tech",
+        "By reading their books"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "The internet is abuzz, GPU's (Graphic Processing Units) have gone into a meltdown churning out AI-generated art mimicking Studio Ghibli's iconic style. What started as a tech experiment has spiraled into a heated and polarising discussion about creativity, ethics and the planet's well-being. We tend to react differently when we watch a cover or tribute band playing classic hits or a dancer copying a master's moves. There's an appreciation for the skill and effort involved, an acknowledgment that even mimicking greatness takes talent and time. But when AI churned out Ghibli-style images in microseconds, the effect was devastating. And polarising. Fans of Hayao Miyazaki, Ghibli's legendary animator, felt unease over how his meticulously hand-drawn frames, filled with humanism and beauty, were now trivialised by soulless replicas. Many argued it wasn't just about copying his signature style - it was about stripping away the context and effort. The debate has revealed our collective discomfort with tech replacing human struggle, even as some joined the trend, fascinated by AI's capabilities. Artists have always copied the masters - students sketching da Vinci or musicians covering tunes of The Beatles. It's how skills are honed. But AI flips this on its head, replacing human effort with tech. The debate then shouldn't just be about plagiarism - style has been borrowed forever, from Picasso to modern fashion. In Bollywood, Anil Kapoor fought to protect his personality traits from misuse - a legit concern over how even a seemingly harmless mimicry used in the wrong context can be damaging for an actor or any creative person. What truly matters is context: using Ghibli's style for contentious or trivial images feels wrong because it lacks the soul Miyazaki poured into every frame.",
+      "question": "Ghibli, in truth, is an art form which:",
+      "options": [
+        "is soulless.",
+        "involves hand drawn images.",
+        "is bizzare and ugly.",
+        "is merely commercial in nature."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "The internet is abuzz, GPU's (Graphic Processing Units) have gone into a meltdown churning out AI-generated art mimicking Studio Ghibli's iconic style. What started as a tech experiment has spiraled into a heated and polarising discussion about creativity, ethics and the planet's well-being. We tend to react differently when we watch a cover or tribute band playing classic hits or a dancer copying a master's moves. There's an appreciation for the skill and effort involved, an acknowledgment that even mimicking greatness takes talent and time. But when AI churned out Ghibli-style images in microseconds, the effect was devastating. And polarising. Fans of Hayao Miyazaki, Ghibli's legendary animator, felt unease over how his meticulously hand-drawn frames, filled with humanism and beauty, were now trivialised by soulless replicas. Many argued it wasn't just about copying his signature style - it was about stripping away the context and effort. The debate has revealed our collective discomfort with tech replacing human struggle, even as some joined the trend, fascinated by AI's capabilities. Artists have always copied the masters - students sketching da Vinci or musicians covering tunes of The Beatles. It's how skills are honed. But AI flips this on its head, replacing human effort with tech. The debate then shouldn't just be about plagiarism - style has been borrowed forever, from Picasso to modern fashion. In Bollywood, Anil Kapoor fought to protect his personality traits from misuse - a legit concern over how even a seemingly harmless mimicry used in the wrong context can be damaging for an actor or any creative person. What truly matters is context: using Ghibli's style for contentious or trivial images feels wrong because it lacks the soul Miyazaki poured into every frame.",
+      "question": "Which of the following view is not upheld by the writer?",
+      "options": [
+        "AI-generated art forms are here to stay.",
+        "AI-generated art forms present an open ethical challenge.",
+        "Mimicry in art is an ancient phenomenon.",
+        "Ghibli has achieved universal acclaim."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "The internet is abuzz, GPU's (Graphic Processing Units) have gone into a meltdown churning out AI-generated art mimicking Studio Ghibli's iconic style. What started as a tech experiment has spiraled into a heated and polarising discussion about creativity, ethics and the planet's well-being. We tend to react differently when we watch a cover or tribute band playing classic hits or a dancer copying a master's moves. There's an appreciation for the skill and effort involved, an acknowledgment that even mimicking greatness takes talent and time. But when AI churned out Ghibli-style images in microseconds, the effect was devastating. And polarising. Fans of Hayao Miyazaki, Ghibli's legendary animator, felt unease over how his meticulously hand-drawn frames, filled with humanism and beauty, were now trivialised by soulless replicas. Many argued it wasn't just about copying his signature style - it was about stripping away the context and effort. The debate has revealed our collective discomfort with tech replacing human struggle, even as some joined the trend, fascinated by AI's capabilities. Artists have always copied the masters - students sketching da Vinci or musicians covering tunes of The Beatles. It's how skills are honed. But AI flips this on its head, replacing human effort with tech. The debate then shouldn't just be about plagiarism - style has been borrowed forever, from Picasso to modern fashion. In Bollywood, Anil Kapoor fought to protect his personality traits from misuse - a legit concern over how even a seemingly harmless mimicry used in the wrong context can be damaging for an actor or any creative person. What truly matters is context: using Ghibli's style for contentious or trivial images feels wrong because it lacks the soul Miyazaki poured into every frame.",
+      "question": "As per the passage, the real debate regarding Ghibli should focus on:",
+      "options": [
+        "The fact that it is AI generated.",
+        "The context where it is used.",
+        "The issue of plagiarism.",
+        "The novelty of this art form."
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "The internet is abuzz, GPU's (Graphic Processing Units) have gone into a meltdown churning out AI-generated art mimicking Studio Ghibli's iconic style. What started as a tech experiment has spiraled into a heated and polarising discussion about creativity, ethics and the planet's well-being. We tend to react differently when we watch a cover or tribute band playing classic hits or a dancer copying a master's moves. There's an appreciation for the skill and effort involved, an acknowledgment that even mimicking greatness takes talent and time. But when AI churned out Ghibli-style images in microseconds, the effect was devastating. And polarising. Fans of Hayao Miyazaki, Ghibli's legendary animator, felt unease over how his meticulously hand-drawn frames, filled with humanism and beauty, were now trivialised by soulless replicas. Many argued it wasn't just about copying his signature style - it was about stripping away the context and effort. The debate has revealed our collective discomfort with tech replacing human struggle, even as some joined the trend, fascinated by AI's capabilities. Artists have always copied the masters - students sketching da Vinci or musicians covering tunes of The Beatles. It's how skills are honed. But AI flips this on its head, replacing human effort with tech. The debate then shouldn't just be about plagiarism - style has been borrowed forever, from Picasso to modern fashion. In Bollywood, Anil Kapoor fought to protect his personality traits from misuse - a legit concern over how even a seemingly harmless mimicry used in the wrong context can be damaging for an actor or any creative person. What truly matters is context: using Ghibli's style for contentious or trivial images feels wrong because it lacks the soul Miyazaki poured into every frame.",
+      "question": "Hayco Myozaki's art is different from Ghibli's style--",
+      "options": [
+        "In using real colour",
+        "In portraying real images",
+        "In showing humanism and beauty",
+        "In using different types of canvas"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "She sat at the window watching the evening invade the avenue. Her head was leaned against the window curtains and in her nostrils was the odour of dusty cretonne. She was tired. Few people passed. The man out of the last house passed on his way home: she heard his footsteps clacking along the concrete pavement and afterward crunching on the cinder path before the new red houses. One time there used to be a field there in which they used to play every evening with other people's children. Then a man from Belfast bought the field and built houses in it - not like their little brown houses but bright brick houses with shining roofs. The children of the avenue used to play together in that field - the Devines, the Walters, the Dunns, little Keogh the cripple, she and her brothers and sisters. Ernest, however, never played: he was too grown up. Her father often used to hunt them in and out of the field with his blackthorn stick; but usually little Keogh used to keep nix and call out when he saw her father coming. Still, they seemed to have been rather happy then. Her father was not so bad then; and besides, her mother was alive. That was a long time ago; she and her brothers and sisters were all grown up; her mother was dead. Everything changes. Now she was going away like the others, to leave her home. Home! She looked round the room, reviewing all its familiar objects which she had dusted once a week for so many years, wondering where on earth all the dust came from. She had consented to go away, to leave her home. Was that wise?",
+      "question": "The fact that the protagonist's town is a silent victim of commercialisation is supported by the statement:",
+      "options": [
+        "Few people passed the area.",
+        "The houses were painted red.",
+        "A field was replaced by houses.",
+        "The houses were made of brick."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "She sat at the window watching the evening invade the avenue. Her head was leaned against the window curtains and in her nostrils was the odour of dusty cretonne. She was tired. Few people passed. The man out of the last house passed on his way home: she heard his footsteps clacking along the concrete pavement and afterward crunching on the cinder path before the new red houses. One time there used to be a field there in which they used to play every evening with other people's children. Then a man from Belfast bought the field and built houses in it - not like their little brown houses but bright brick houses with shining roofs. The children of the avenue used to play together in that field - the Devines, the Walters, the Dunns, little Keogh the cripple, she and her brothers and sisters. Ernest, however, never played: he was too grown up. Her father often used to hunt them in and out of the field with his blackthorn stick; but usually little Keogh used to keep nix and call out when he saw her father coming. Still, they seemed to have been rather happy then. Her father was not so bad then; and besides, her mother was alive. That was a long time ago; she and her brothers and sisters were all grown up; her mother was dead. Everything changes. Now she was going away like the others, to leave her home. Home! She looked round the room, reviewing all its familiar objects which she had dusted once a week for so many years, wondering where on earth all the dust came from. She had consented to go away, to leave her home. Was that wise?",
+      "question": "The writer suggests a collocation of joy and pastoral life. Which option is indicative of this?",
+      "options": [
+        "There was a community feeling as children played together in the field.",
+        "Houses were made of red bricks.",
+        "The pavement was of concrete.",
+        "The area was dusty."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "She sat at the window watching the evening invade the avenue. Her head was leaned against the window curtains and in her nostrils was the odour of dusty cretonne. She was tired. Few people passed. The man out of the last house passed on his way home: she heard his footsteps clacking along the concrete pavement and afterward crunching on the cinder path before the new red houses. One time there used to be a field there in which they used to play every evening with other people's children. Then a man from Belfast bought the field and built houses in it - not like their little brown houses but bright brick houses with shining roofs. The children of the avenue used to play together in that field - the Devines, the Walters, the Dunns, little Keogh the cripple, she and her brothers and sisters. Ernest, however, never played: he was too grown up. Her father often used to hunt them in and out of the field with his blackthorn stick; but usually little Keogh used to keep nix and call out when he saw her father coming. Still, they seemed to have been rather happy then. Her father was not so bad then; and besides, her mother was alive. That was a long time ago; she and her brothers and sisters were all grown up; her mother was dead. Everything changes. Now she was going away like the others, to leave her home. Home! She looked round the room, reviewing all its familiar objects which she had dusted once a week for so many years, wondering where on earth all the dust came from. She had consented to go away, to leave her home. Was that wise?",
+      "question": "The protagonist reviewed the familiar objects in the room -",
+      "options": [
+        "as she was going away for good.",
+        "and checked outside weather.",
+        "as they were now worn out and needed to be replaced.",
+        "and was tired of taking care of them."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "She sat at the window watching the evening invade the avenue. Her head was leaned against the window curtains and in her nostrils was the odour of dusty cretonne. She was tired. Few people passed. The man out of the last house passed on his way home: she heard his footsteps clacking along the concrete pavement and afterward crunching on the cinder path before the new red houses. One time there used to be a field there in which they used to play every evening with other people's children. Then a man from Belfast bought the field and built houses in it - not like their little brown houses but bright brick houses with shining roofs. The children of the avenue used to play together in that field - the Devines, the Walters, the Dunns, little Keogh the cripple, she and her brothers and sisters. Ernest, however, never played: he was too grown up. Her father often used to hunt them in and out of the field with his blackthorn stick; but usually little Keogh used to keep nix and call out when he saw her father coming. Still, they seemed to have been rather happy then. Her father was not so bad then; and besides, her mother was alive. That was a long time ago; she and her brothers and sisters were all grown up; her mother was dead. Everything changes. Now she was going away like the others, to leave her home. Home! She looked round the room, reviewing all its familiar objects which she had dusted once a week for so many years, wondering where on earth all the dust came from. She had consented to go away, to leave her home. Was that wise?",
+      "question": "The protagonist was having conflicting emotions as she :",
+      "options": [
+        "dwelt at the monotony of her life.",
+        "had no friends to play with anymore.",
+        "had no family to fall back on.",
+        "wondered if leaving home was wise."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "She sat at the window watching the evening invade the avenue. Her head was leaned against the window curtains and in her nostrils was the odour of dusty cretonne. She was tired. Few people passed. The man out of the last house passed on his way home: she heard his footsteps clacking along the concrete pavement and afterward crunching on the cinder path before the new red houses. One time there used to be a field there in which they used to play every evening with other people's children. Then a man from Belfast bought the field and built houses in it - not like their little brown houses but bright brick houses with shining roofs. The children of the avenue used to play together in that field - the Devines, the Walters, the Dunns, little Keogh the cripple, she and her brothers and sisters. Ernest, however, never played: he was too grown up. Her father often used to hunt them in and out of the field with his blackthorn stick; but usually little Keogh used to keep nix and call out when he saw her father coming. Still, they seemed to have been rather happy then. Her father was not so bad then; and besides, her mother was alive. That was a long time ago; she and her brothers and sisters were all grown up; her mother was dead. Everything changes. Now she was going away like the others, to leave her home. Home! She looked round the room, reviewing all its familiar objects which she had dusted once a week for so many years, wondering where on earth all the dust came from. She had consented to go away, to leave her home. Was that wise?",
+      "question": "The children stopped playing in the field because-",
+      "options": [
+        "they were all grown up.",
+        "their mother was dead.",
+        "somebody converted the field into residential colony.",
+        "somebody complained about them to their father."
+      ],
+      "answer": [
+        3
+      ]
+    }
+  ]
+}

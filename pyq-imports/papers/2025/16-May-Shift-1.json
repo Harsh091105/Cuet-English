@@ -1,0 +1,668 @@
+{
+  "year": 2025,
+  "dateAndShift": "16 May Shift 1",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "passage": "The postmaster’s office was located in the village of Ulapur. It was a quaint village, there was an indigo plantation nearby, and so the manager—an Englishman goaded by the need for communication—had arranged for the setting up of a post office.\nThe postmaster was a young man from Calcutta. Stationed here, away from the known limits of civilization, he often felt like a fish out of water. The plantation workers seemed to have their own community. Social miscegenation between two different classes of people seemed all but impossible.\nIn truth, the boy from the city wasn’t good at mixing with people. Uprooted and exiled to a foreign land, his feelings oscillated between arrogance and shame. He rarely met any of the villagers. He wrote poems: poems of endless waiting, poems in which the marrow of life seemed to resonate with the faint tremble of young leaves, where the memory of existence was rejuvenated by the sight of rain clouds. He longed for the security of metal roads, of tall houses which blocked the sight of clouds in the open sky. The city was spreading its tentacles, calling him back.\nThe postmaster’s salary was meager. Evenings would arrive with plumes of smoke rising from the cowshed. The evening would be as still as the cadence of lost poetry, the silence all around would shake the fault lines of the heart; and as all of this would take place, the postmaster would light his lamp.",
+      "question": "Which idiom best describes the postmaster's feelings towards the city?",
+      "options": [
+        "A bird in hand is worth two in the bush",
+        "Distance makes the heart grow fonder",
+        "Don't look a gift horse in the mouth",
+        "The grass is always greener on the other side"
+      ],
+      "answer": [
+        2,
+        4
+      ]
+    },
+    {
+      "qNo": 2,
+      "passage": "The postmaster’s office was located in the village of Ulapur. It was a quaint village, there was an indigo plantation nearby, and so the manager—an Englishman goaded by the need for communication—had arranged for the setting up of a post office.\nThe postmaster was a young man from Calcutta. Stationed here, away from the known limits of civilization, he often felt like a fish out of water. The plantation workers seemed to have their own community. Social miscegenation between two different classes of people seemed all but impossible.\nIn truth, the boy from the city wasn’t good at mixing with people. Uprooted and exiled to a foreign land, his feelings oscillated between arrogance and shame. He rarely met any of the villagers. He wrote poems: poems of endless waiting, poems in which the marrow of life seemed to resonate with the faint tremble of young leaves, where the memory of existence was rejuvenated by the sight of rain clouds. He longed for the security of metal roads, of tall houses which blocked the sight of clouds in the open sky. The city was spreading its tentacles, calling him back.\nThe postmaster’s salary was meager. Evenings would arrive with plumes of smoke rising from the cowshed. The evening would be as still as the cadence of lost poetry, the silence all around would shake the fault lines of the heart; and as all of this would take place, the postmaster would light his lamp.",
+      "question": "Why did the small village of Ulapur have a post office at all?",
+      "options": [
+        "Because of the English plantation manager's personal need",
+        "It was set up by the government of India",
+        "The community had an urgent need for the post office",
+        "The post office had always existed"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 3,
+      "passage": "The postmaster’s office was located in the village of Ulapur. It was a quaint village, there was an indigo plantation nearby, and so the manager—an Englishman goaded by the need for communication—had arranged for the setting up of a post office.\nThe postmaster was a young man from Calcutta. Stationed here, away from the known limits of civilization, he often felt like a fish out of water. The plantation workers seemed to have their own community. Social miscegenation between two different classes of people seemed all but impossible.\nIn truth, the boy from the city wasn’t good at mixing with people. Uprooted and exiled to a foreign land, his feelings oscillated between arrogance and shame. He rarely met any of the villagers. He wrote poems: poems of endless waiting, poems in which the marrow of life seemed to resonate with the faint tremble of young leaves, where the memory of existence was rejuvenated by the sight of rain clouds. He longed for the security of metal roads, of tall houses which blocked the sight of clouds in the open sky. The city was spreading its tentacles, calling him back.\nThe postmaster’s salary was meager. Evenings would arrive with plumes of smoke rising from the cowshed. The evening would be as still as the cadence of lost poetry, the silence all around would shake the fault lines of the heart; and as all of this would take place, the postmaster would light his lamp.",
+      "question": "Select the most appropriate synonym for \"marrow\" in the line \"poems in which the marrow of life seemed to resonate.\"",
+      "options": [
+        "aura",
+        "core",
+        "atmosphere",
+        "component"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 4,
+      "passage": "The postmaster’s office was located in the village of Ulapur. It was a quaint village, there was an indigo plantation nearby, and so the manager—an Englishman goaded by the need for communication—had arranged for the setting up of a post office.\nThe postmaster was a young man from Calcutta. Stationed here, away from the known limits of civilization, he often felt like a fish out of water. The plantation workers seemed to have their own community. Social miscegenation between two different classes of people seemed all but impossible.\nIn truth, the boy from the city wasn’t good at mixing with people. Uprooted and exiled to a foreign land, his feelings oscillated between arrogance and shame. He rarely met any of the villagers. He wrote poems: poems of endless waiting, poems in which the marrow of life seemed to resonate with the faint tremble of young leaves, where the memory of existence was rejuvenated by the sight of rain clouds. He longed for the security of metal roads, of tall houses which blocked the sight of clouds in the open sky. The city was spreading its tentacles, calling him back.\nThe postmaster’s salary was meager. Evenings would arrive with plumes of smoke rising from the cowshed. The evening would be as still as the cadence of lost poetry, the silence all around would shake the fault lines of the heart; and as all of this would take place, the postmaster would light his lamp.",
+      "question": "What does the line \"his feelings oscillated between arrogance and shame\" reflect about the postmaster's state of mind?",
+      "options": [
+        "He was indifferent towards the people around him",
+        "He felt victimized and ostracized by the villagers",
+        "He was struggling with his conflicting feelings",
+        "He could not make up his mind"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 5,
+      "passage": "Deven shrank back in apology. ‘No, sir I teach in- in the Hindi department. I took my degree in Hindi because-’\nBut the poet was not listening. He was laughing and spitting as he laughed because he did it so rustily and unwillingly. Phlegm flew. ‘You see,’ he croaked, ‘what did I tell you? You are a slave. Perhaps a spy even if you don’t know it, sent to universities to destroy whatever remains of Urdu, hunt it out and kill it. And you tell me it is for an Urdu magazine you wish to interview me. If so, why are you teaching Hindi?’ he suddenly roared, fixing Deven with that small, turtle-lidded eye that had now become lethal, a bullet.\n‘I studied Urdu, sir, as a boy, in Lucknow. My father, he was a schoolteacher, a scholar, and a lover of Urdu poetry. He taught me the language. But he died. He died and my mother brought me to Delhi to live with her relations here. I was sent to the nearest school, a Hindi-medium school, sir,’ Deven stumbled through the explanation. ‘I took my degree in Hindi, sir,and now I am temporary lecturer in Lala Ram Lal College at Mirpore. It is my living, sir. You see I am married man, a family man. But I still remember my lesson in Urdu, how my father taught me, how he used to read poetry to me. If it were not for the need to earn a living, I would – I would-’",
+      "question": "Identify the literary device used in, '- eye that had now become lethal, a bullet.'",
+      "options": [
+        "Simile",
+        "Metaphor",
+        "Personification",
+        "Hyperbole"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 6,
+      "passage": "Deven shrank back in apology. ‘No, sir I teach in- in the Hindi department. I took my degree in Hindi because-’\nBut the poet was not listening. He was laughing and spitting as he laughed because he did it so rustily and unwillingly. Phlegm flew. ‘You see,’ he croaked, ‘what did I tell you? You are a slave. Perhaps a spy even if you don’t know it, sent to universities to destroy whatever remains of Urdu, hunt it out and kill it. And you tell me it is for an Urdu magazine you wish to interview me. If so, why are you teaching Hindi?’ he suddenly roared, fixing Deven with that small, turtle-lidded eye that had now become lethal, a bullet.\n‘I studied Urdu, sir, as a boy, in Lucknow. My father, he was a schoolteacher, a scholar, and a lover of Urdu poetry. He taught me the language. But he died. He died and my mother brought me to Delhi to live with her relations here. I was sent to the nearest school, a Hindi-medium school, sir,’ Deven stumbled through the explanation. ‘I took my degree in Hindi, sir,and now I am temporary lecturer in Lala Ram Lal College at Mirpore. It is my living, sir. You see I am married man, a family man. But I still remember my lesson in Urdu, how my father taught me, how he used to read poetry to me. If it were not for the need to earn a living, I would – I would-’",
+      "question": "What does the poet's reaction reveal about his feeling towards the status of Urdu?",
+      "options": [
+        "He believes Urdu, as a language is thriving and well supported.",
+        "He is unconcerned about the status of Urdu",
+        "He feels Urdu is being suppressed and marginalised",
+        "He thinks Urdu should be replaced by Hindi"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 7,
+      "passage": "Deven shrank back in apology. ‘No, sir I teach in- in the Hindi department. I took my degree in Hindi because-’\nBut the poet was not listening. He was laughing and spitting as he laughed because he did it so rustily and unwillingly. Phlegm flew. ‘You see,’ he croaked, ‘what did I tell you? You are a slave. Perhaps a spy even if you don’t know it, sent to universities to destroy whatever remains of Urdu, hunt it out and kill it. And you tell me it is for an Urdu magazine you wish to interview me. If so, why are you teaching Hindi?’ he suddenly roared, fixing Deven with that small, turtle-lidded eye that had now become lethal, a bullet.\n‘I studied Urdu, sir, as a boy, in Lucknow. My father, he was a schoolteacher, a scholar, and a lover of Urdu poetry. He taught me the language. But he died. He died and my mother brought me to Delhi to live with her relations here. I was sent to the nearest school, a Hindi-medium school, sir,’ Deven stumbled through the explanation. ‘I took my degree in Hindi, sir,and now I am temporary lecturer in Lala Ram Lal College at Mirpore. It is my living, sir. You see I am married man, a family man. But I still remember my lesson in Urdu, how my father taught me, how he used to read poetry to me. If it were not for the need to earn a living, I would – I would-’",
+      "question": "The poet accuses Deven of being a 'spy' because he thinks/wonders _____",
+      "options": [
+        "Deven is a government official",
+        "why a Hindi lecturer wish to interview an Urdu poet",
+        "Deven previously criticised Urdu poetry",
+        "Deven works for rival publication"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 8,
+      "passage": "Deven shrank back in apology. ‘No, sir I teach in- in the Hindi department. I took my degree in Hindi because-’\nBut the poet was not listening. He was laughing and spitting as he laughed because he did it so rustily and unwillingly. Phlegm flew. ‘You see,’ he croaked, ‘what did I tell you? You are a slave. Perhaps a spy even if you don’t know it, sent to universities to destroy whatever remains of Urdu, hunt it out and kill it. And you tell me it is for an Urdu magazine you wish to interview me. If so, why are you teaching Hindi?’ he suddenly roared, fixing Deven with that small, turtle-lidded eye that had now become lethal, a bullet.\n‘I studied Urdu, sir, as a boy, in Lucknow. My father, he was a schoolteacher, a scholar, and a lover of Urdu poetry. He taught me the language. But he died. He died and my mother brought me to Delhi to live with her relations here. I was sent to the nearest school, a Hindi-medium school, sir,’ Deven stumbled through the explanation. ‘I took my degree in Hindi, sir,and now I am temporary lecturer in Lala Ram Lal College at Mirpore. It is my living, sir. You see I am married man, a family man. But I still remember my lesson in Urdu, how my father taught me, how he used to read poetry to me. If it were not for the need to earn a living, I would – I would-’",
+      "question": "How does Deven respond to the poet's accusation?",
+      "options": [
+        "He argues that Hindi and Urdu are equally important",
+        "He denies being a Hindi lecturer",
+        "He leaves the interview abruptly",
+        "He tries to explain his background and circumstances"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 9,
+      "passage": "The arts—be it music, dance, or painting—have enabled artists to express themselves freely across borders for eons. However, speaking a common language remains one of the easiest and most effective ways for people to communicate and understand one another. India has a cornucopia of regional languages and dialects, an integral part of each region’s cultural heritage. No national language has ever been declared, and many regional languages are endangered or extinct due to inadequate documentation.\nNagaland, home to 19 languages and 16 tribes, exemplifies this linguistic richness. To preserve them, Nagaland University recently organized a convention focused on their documentation and promotion. Language, as a key element of culture, plays a pivotal role in shaping regional identities, as seen in the prevalence of Russian in Kazakhstan or English in India. While Indian English writers like Salman Rushdie have global recognition, regional languages remain vital for connecting with local heritage.\nThe National Education Policy 2020 emphasizes the importance of learning one’s mother tongue, which connects individuals to their roots and offers insights into local traditions. Languages like Pali, which preserve the teachings of Lord Buddha, and Sanskrit, the language of the Upanishads, offer invaluable cultural and spiritual wisdom. With languages such as Aka-Bo from the Andaman Islands disappearing, documenting these endangered tongues is crucial. The loss of such languages erases not only communication but entire histories. While technology, such as translation apps, helps bridge linguistic gaps, the onus remains on the people to protect, preserve, and promote this invaluable part of India’s cultural heritage.",
+      "question": "According to the passage, why are regional languages vital in India?",
+      "options": [
+        "They facilitate global recognition of Indian writers",
+        "They enable communication between different nations",
+        "They connect people with their local heritage and traditions",
+        "They promote technological advancements in translation"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 10,
+      "passage": "The arts—be it music, dance, or painting—have enabled artists to express themselves freely across borders for eons. However, speaking a common language remains one of the easiest and most effective ways for people to communicate and understand one another. India has a cornucopia of regional languages and dialects, an integral part of each region’s cultural heritage. No national language has ever been declared, and many regional languages are endangered or extinct due to inadequate documentation.\nNagaland, home to 19 languages and 16 tribes, exemplifies this linguistic richness. To preserve them, Nagaland University recently organized a convention focused on their documentation and promotion. Language, as a key element of culture, plays a pivotal role in shaping regional identities, as seen in the prevalence of Russian in Kazakhstan or English in India. While Indian English writers like Salman Rushdie have global recognition, regional languages remain vital for connecting with local heritage.\nThe National Education Policy 2020 emphasizes the importance of learning one’s mother tongue, which connects individuals to their roots and offers insights into local traditions. Languages like Pali, which preserve the teachings of Lord Buddha, and Sanskrit, the language of the Upanishads, offer invaluable cultural and spiritual wisdom. With languages such as Aka-Bo from the Andaman Islands disappearing, documenting these endangered tongues is crucial. The loss of such languages erases not only communication but entire histories. While technology, such as translation apps, helps bridge linguistic gaps, the onus remains on the people to protect, preserve, and promote this invaluable part of India’s cultural heritage.",
+      "question": "Which of the following statements is true regarding the significance of languages like Pali and Sanskrit?",
+      "options": [
+        "They are no longer spoken and hold no cultural value",
+        "They encapsulate the decline of indigenous languages in India",
+        "They are primarily used in technological advancements",
+        "They serve as tools for spiritual and cultural insight"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 11,
+      "passage": "The arts—be it music, dance, or painting—have enabled artists to express themselves freely across borders for eons. However, speaking a common language remains one of the easiest and most effective ways for people to communicate and understand one another. India has a cornucopia of regional languages and dialects, an integral part of each region’s cultural heritage. No national language has ever been declared, and many regional languages are endangered or extinct due to inadequate documentation.\nNagaland, home to 19 languages and 16 tribes, exemplifies this linguistic richness. To preserve them, Nagaland University recently organized a convention focused on their documentation and promotion. Language, as a key element of culture, plays a pivotal role in shaping regional identities, as seen in the prevalence of Russian in Kazakhstan or English in India. While Indian English writers like Salman Rushdie have global recognition, regional languages remain vital for connecting with local heritage.\nThe National Education Policy 2020 emphasizes the importance of learning one’s mother tongue, which connects individuals to their roots and offers insights into local traditions. Languages like Pali, which preserve the teachings of Lord Buddha, and Sanskrit, the language of the Upanishads, offer invaluable cultural and spiritual wisdom. With languages such as Aka-Bo from the Andaman Islands disappearing, documenting these endangered tongues is crucial. The loss of such languages erases not only communication but entire histories. While technology, such as translation apps, helps bridge linguistic gaps, the onus remains on the people to protect, preserve, and promote this invaluable part of India’s cultural heritage.",
+      "question": "According to the passage, what is the consequence of losing regional languages?",
+      "options": [
+        "Widening of the global communication gap",
+        "Erasure of entire histories and cultural identities",
+        "Local traditions are preserved but communication falters",
+        "Decline of indigenous languages"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 12,
+      "passage": "The arts—be it music, dance, or painting—have enabled artists to express themselves freely across borders for eons. However, speaking a common language remains one of the easiest and most effective ways for people to communicate and understand one another. India has a cornucopia of regional languages and dialects, an integral part of each region’s cultural heritage. No national language has ever been declared, and many regional languages are endangered or extinct due to inadequate documentation.\nNagaland, home to 19 languages and 16 tribes, exemplifies this linguistic richness. To preserve them, Nagaland University recently organized a convention focused on their documentation and promotion. Language, as a key element of culture, plays a pivotal role in shaping regional identities, as seen in the prevalence of Russian in Kazakhstan or English in India. While Indian English writers like Salman Rushdie have global recognition, regional languages remain vital for connecting with local heritage.\nThe National Education Policy 2020 emphasizes the importance of learning one’s mother tongue, which connects individuals to their roots and offers insights into local traditions. Languages like Pali, which preserve the teachings of Lord Buddha, and Sanskrit, the language of the Upanishads, offer invaluable cultural and spiritual wisdom. With languages such as Aka-Bo from the Andaman Islands disappearing, documenting these endangered tongues is crucial. The loss of such languages erases not only communication but entire histories. While technology, such as translation apps, helps bridge linguistic gaps, the onus remains on the people to protect, preserve, and promote this invaluable part of India’s cultural heritage.",
+      "question": "What is the main theme of the passage?",
+      "options": [
+        "The decline of music, dance, and painting in modern society",
+        "The importance of documenting and preserving languages",
+        "The impact of translation technology on communication",
+        "The influence of Indian writers on global literature"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Select the word that is opposite in meaning to the word: FORAY.",
+      "options": [
+        "Plunder",
+        "Shield",
+        "Redeem",
+        "Escape"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "Select the word that is opposite in meaning to the word: PERTINENT.",
+      "options": [
+        "Tenacious",
+        "Irrelevant",
+        "Sporadic",
+        "Unrelenting"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Re-arrange the following phrases in the correct sequence to form a meaningful sentence:\n(A) our public charities are but\n(B) of an unjust and ill organized society and\n(C) the first tardy awakening of the conscience of a robber\n(D) the existence of poverty is the proof\nChoose the correct answer from the options given below:",
+      "options": [
+        "(D), (B), (C), (A)",
+        "(A), (B), (D), (C)",
+        "(D), (B), (A), (C)",
+        "(A), (C), (D), (B)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Complete the sentences given in List-I with the appropriate idioms given in List-II\nList-I | List-II\nSentences | Idioms\n(A) The manager appears to be incharge, but all the important decisions are made by___at the head office in Mumbai. | (I) jumped the gun\n(B) He has been____me ever since I was critical about his new book. | (II) the big guns\n(C) He ____by thanking the Boss before the awards were announced. | (III) great guns\n(D) The school choir team was going____in the inter school competition as they reached the semi finals. | (IV) gunning for\nChoose the correct answer from the options given below:\n(A) - (III), (B) - (I), (C) - (IV), (D) - (II)\n(A) - (I), (B) - (III), (C) - (II), (D) - (IV)\n(A) - (II), (B) - (IV), (C) - (I), (D) - (III)\n(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+      "options": [
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)",
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Fill in the blank with the correct option:\nIn no other country are seasons as_____as they are in India.",
+      "options": [
+        "homogeneous",
+        "vague",
+        "varied",
+        "mystic"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Match the words in List-I with their meanings in List-II\nList-I | List-II\n(Words) | (Meanings)\n(A) Pseudonym | (I) intuitive sagacity or perception\n(B) Clairvoyance | (II) immoderate indulgence of appetite\n(C) Intemperance | (III) a model, example or pattern\n(D) paradigm | (IV) a fictitious name assumed by an author\nChoose the correct answer from the options given below:\n(A) - (IV), (B) - (I), (C) - (II), (D) - (III)\n(A) - (IV), (B) - (III), (C) - (I), (D) - (III)\n(A) - (III), (B) - (I), (C) - (IV), (D) - (II)\n(A) - (III), (B) - (I), (C) - (II), (D) - (IV)",
+      "options": [
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (III)",
+        "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)",
+        "(A) - (III), (B) - (I), (C) - (II), (D) - (IV)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Fill in the blank with the correct option:\nRadha is very good at _________ difficult situations.",
+      "options": [
+        "placating",
+        "appeasing",
+        "diffusing",
+        "concluding"
+      ],
+      "answer": []
+    },
+    {
+      "qNo": 20,
+      "question": "Choose the correct synonym of the word SQUANDER from the options given below:",
+      "options": [
+        "Whinny",
+        "Binge",
+        "Waste",
+        "Whimsy"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Rearrange the parts in the correct sequence to form a meaningful sentence.\n(A) while the anti-oxidants in it are known to neutralize free radicals that damage cells in\n(B) curcumin in turmeric has strong anti-inflammatory effects, which may help reduce\n(C) the body and cause neurodegenerative and cardiovascular disease and cancer\n(D) chronic inflammation linked to various diseases like arthritis, heart and bowel disease\nChoose the correct answer from the options given below:\n(A), (B), (D), (C)\n(B), (C), (A), (D)\n(B), (D), (A), (C)\n(D), (A), (C), (B)",
+      "options": [
+        "(A), (B), (D), (C)",
+        "(B), (C), (A), (D)",
+        "(B), (D), (A), (C)",
+        "(D), (A), (C), (B)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Rearrange the following parts to form a meaningful sentence:\n(A) to inventions and at other times to destruction.\n(B) ethical conundrums experienced by human beings\n(C) fascination for abominations is one of the\n(D) since their origin, which sometimes leads them\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(A), (C), (B), (D)",
+        "(B), (A), (D), (C)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Rearrange the following parts in the correct sequence to form a meaningful sentence:\n(A) despite its success and its scale, continues to\n(B) proactively embrace transformational innovation opportunities\n(C) a creative construction enterprise is one that\n(D) pursue strategies, design systems and nourish cultures that\nChoose the correct answer from the options given below:\n(C), (B), (A), (D)\n(C), (A), (D), (B)\n(C), (D), (A), (B)\n(A), (B), (D), (C)",
+      "options": [
+        "(C), (B), (A), (D)",
+        "(C), (A), (D), (B)",
+        "(C), (D), (A), (B)",
+        "(A), (B), (D), (C)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Rearrange the following parts in the correct sequence to form a meaningful sentence:\n(A) until the flavors meld together and the curry thickens to the desired consistency\n(B) after which everything is slowly simmered with coconut milk, fresh herbs and seasonings\n(C) the preparation begins with chopping assorted vegetables and preparing the spice mix\n(D) followed by sautéing the vegetables in oil infused with mustard seeds and curry leaves",
+      "options": [
+        "(C), (A), (B), (D)",
+        "(C), (D), (A), (B)",
+        "(D), (A), (B), (C)",
+        "(C), (D), (B), (A)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Fill in the blank with the correct word from the options given below:\nThe professors's explanations were so_____, that the students remained confused.",
+      "options": [
+        "lucid",
+        "ambiguous",
+        "straightforward",
+        "Enlightening"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Choose the correct synonym of the word REPUGNANT from the options given below:",
+      "options": [
+        "Abhorent",
+        "Alluring",
+        "Mandatory",
+        "Remorseful"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Replace the underlined word in the following sentence with a similar meaning word from the options given below:\nThe police investigation into the robbery at the ABC Mall, has revealed that the main electric supply had been sabotaged by the rebels.",
+      "options": [
+        "supported",
+        "subverted",
+        "sugar coated",
+        "safeguarded"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Match the idioms in List-I with their meanings in List-II.\nList-I | List-II\n(Idioms) | (Meanings)\n(A) beard the lion in his den | (I) to keep away poverty or hunger\n(B) an axe to grind | (II) be badly frightened or surprised\n(C) keep the wolf from the door | (III) to confront a dangerous person boldly and openly\n(D) jump out of one's skin | (IV) have a personal or selfish reason for being involved in something\nChoose the correct answer from the options given below:\n(A) - (IV, (B) - (II), (C) - (III), (D) - (I)\n(A) - (III), (B) - (IV), (C) - (I), (D) - (II)\n(A) - (I), (B) - (III), (C) - (IV), (D) - (III)\n(A) - (III), (B) - (IV), (C) - (II), (D) - (I)",
+      "options": [
+        "(A) - (IV, (B) - (II), (C) - (III), (D) - (I)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (I), (B) - (III), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (II), (D) - (I)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Choose the correct preposition to complete the given sentence\nMr. John was finally acquitted ____the criminal charge.",
+      "options": [
+        "from",
+        "of",
+        "in",
+        "for"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Choose the correct synonym of the word PROLIXITY from the options given below:",
+      "options": [
+        "Verbosity",
+        "Succinctness",
+        "Veracity",
+        "Verbalization"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Re-arrange the following phrases in the correct sequence to form a meaningful sentence:\n(A) is merely the practice of clearing\n(B) one simple definition of mindfulness\n(C) in order to manage stress and achieve health and happiness\n(D) one's mind of the daily distractions of life\nChoose the correct answer from the options given below:\n(A), (D), (C), (B)\n(D), (C), (B), (A)\n(B), (A), (D), (C)\n(D ), (B), (C), (A)",
+      "options": [
+        "(A), (D), (C), (B)",
+        "(D), (C), (B), (A)",
+        "(B), (A), (D), (C)",
+        "(D ), (B), (C), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Complete the sentences given in List-I with the appropriate prepositions given in List-II\nList-I | List-II\n(Sentences) | (Prepositions)\n(A) He is waiting for me______the road | (I) through\n(B) The message was conveyed to me ______my friend | (II) across\n(C) He is going to get married______the month of September | (III) on\n(D) I shall meet him _______the day of the examination | (IV) in",
+      "options": [
+        "(A) - (II), (B) - (I), (C) - (III), (D) - (IV)",
+        "(A) - (I), (B) - (III), (C) - (II), (D) - (IV)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Select the most appropriate word to fill in the blank in the following sentence:\nThe new manager was known for giving her team enough________ to experiment with innovative ideas and make decisions independently.",
+      "options": [
+        "liberality",
+        "lassitude",
+        "latitude",
+        "levity"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Match the idioms in List-I with their meaning in List-II\nList-I | List-II\nIdioms | (Meanings)\n(A) to be in hot water | (I) to become angry or upset unexpectedly\n(B) to gild the lily | (II) to hide or ignore an issue or problem\n(C) to fly off the handle | (III) to over-embellish\n(D) to sweep something under the rug | (IV) to be in a difficult or tricky situation\nChoose the correct answer from the options given below:\n(A) - (IV), (B) - (I), (C) - (III), (D) - (II)\n(A) - (IV), (B) - (III), (C) - (I), (D) - (II)\n(A) - (III), (B) - (III), (C) - (IV), (D) - (I)\n(A) - (IV), (B) - (I), (C) - (II), (D) - (III)",
+      "options": [
+        "(A) - (IV), (B) - (I), (C) - (III), (D) - (II)",
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)",
+        "(A) - (III), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (IV), (B) - (I), (C) - (II), (D) - (III)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Complete the sentences in List-I with the appropriate adverbs from List-II\nList-I | List-II\n(Sentences) | (Adverbs)\n(A) She_______knows anything about me. | (I) poorly\n(B)______the figures mentioned in the report are incorrect. | (II) clearly\n(C) You are missed________by all of us. | (III) hardly\n(D) He fared_______in his exams. | (IV) evidently\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)",
+        "(A) - (I), (B) - (IV), (C) - (II), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (II), (D) - (I)"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Match the definitions in List-I with the appropriate words of similar meanings given in List-II\nList-I | List-II\n(Definitions) | (Words)\n(A) A person who withdraws from society to live a solitary life | (I) Pacifist\n(B) A decision that cannot be changed | (II) Deadlock\n(C) A person who opposes war and violence | (III) Recluse\n(D) A situation in which no progress is possible, especially due to disagreement | (IV) Irrevocable\nChoose the correct answer from the options given below:\n(A) - (III), (B) - (IV, (C) - (I), (D) - (II)\n(A) - (II), (B) - (III), (C) - (IV), (D) - (I)\n(A) - (I), (B) - (II), (C) - (IV), (D) - (III)\n(A) - (IV), (B) - (III), (C) - (I), (D) - (II)",
+      "options": [
+        "(A) - (III), (B) - (IV, (C) - (I), (D) - (II)",
+        "(A) - (II), (B) - (III), (C) - (IV), (D) - (I)",
+        "(A) - (I), (B) - (II), (C) - (IV), (D) - (III)",
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Select the correct antonym of the underlined word from the options given below:\nHer evasive responses to our questions made us wonder if we were right in our judgment of her.",
+      "options": [
+        "Accessible",
+        "Ephemeral",
+        "Evanescent",
+        "Abstruse"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Rearrange the parts in the correct sequence to form a meaningful sentence.\n(A) vitamins or minerals that you take in addition to your regular meals\n(B) healthy eating, exercising and abstaining from harmful activities\n(C) dietary supplements are substances like chemicals, plant extracts,\n(D) to boost immunity and get other benefits, but they are hardly a substitute for\nChoose the correct answer from the options given below:\n(A), (D), (C), (B)\n(C), (A), (D), (B)\n(C), (A), (B), (D)\n(C), (B), (D), (A)",
+      "options": [
+        "(A), (D), (C), (B)",
+        "(C), (A), (D), (B)",
+        "(C), (A), (B), (D)",
+        "(C), (B), (D), (A)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Match the blanks in List-I with the appropriate phrasal verbs from List-II\nList-I | List-II\nSentence | Phrasal verb\n(A) I will ________ the letters on my way home. | (I) put up\n(B) When you are in town next week please ________. | (II) put off\n(C) Don't check into a hotel, you'll be ________ at my house. | (III) drop off\n(D) I am so ______ by his rude behaviour. | (IV) drop by\nChoose the correct answer from the options given below:\n(A) - (II), (B) - (I), (C) - (III), (D) - (IV)\n(A) - (IV), (B) - (III), (C) - (II), (D) - (I)\n(A) - (III), (B) - (IV), (C) - (I), (D) - (II)\n(A) - (I), (B) - (I), (C) - (III), (D) - (IV)",
+      "options": [
+        "(A) - (II), (B) - (I), (C) - (III), (D) - (IV)",
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Fill in the blank with the correct word from the options given:\nAlthough the theory seemed plausible, it was ultimately_______by experimented evidence.",
+      "options": [
+        "refuted",
+        "encrusted",
+        "regulated",
+        "refurbished"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 41,
+      "question": "Choose the correct antonym for 'JOVIAL' from the options given below.",
+      "options": [
+        "Jocular",
+        "Crestfallen",
+        "Convival",
+        "Gaily"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 42,
+      "question": "Match the words given in List-I with the correct meaning given in List-II\nList-I | List-II\n(Words) | (Meanings)\n(A) Reprehension | (I) A place where something is stored in large quantity\n(B) Repartee | (II) A prearranged place of meeting\n(C) Repository | (III) A ready ,witty or apt reply\n(D) Rendezvous | (IV) Expression of blame\nChoose the correct answer from the options given below:\n(A) - (I), (B) - (II), (C) - (III), (D) - (IV)\n(A) - (IV), (B) - (III), (C) - (I), (D) - (II)\n(A) - (III), (B) - (IV), (C) - (II), (D) - (I)\n(A) - (II), (B) - (I), (C) - (III), (D) - (IV)",
+      "options": [
+        "(A) - (I), (B) - (II), (C) - (III), (D) - (IV)",
+        "(A) - (IV), (B) - (III), (C) - (I), (D) - (II)",
+        "(A) - (III), (B) - (IV), (C) - (II), (D) - (I)",
+        "(A) - (II), (B) - (I), (C) - (III), (D) - (IV)"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 43,
+      "question": "Select the most appropriate word to fill in the blank in the following sentence.\nShe listened __________to the speaker, hanging on every word as if it were a life-changing revelation.",
+      "options": [
+        "admiringly",
+        "avidly",
+        "thoughtfully",
+        "anxiously"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 44,
+      "question": "Identify the word that is opposite in meaning to the underlined word:\nElsa is very voluble on the subject of Women's rights.",
+      "options": [
+        "Refined",
+        "Articulate",
+        "Taciturn",
+        "Effusive"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 45,
+      "question": "Fill in the blank with the most appropriate preposition:\nWe can make no progress if we continue working ____these conditions.",
+      "options": [
+        "with",
+        "for",
+        "from",
+        "under"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 46,
+      "question": "Identify the most appropriate word to fill in the blank and form a meaningful sentence.\nWhen the police questioned the witness, he was hesitant to _____ any information about the incident.",
+      "options": [
+        "divulge",
+        "dislodge",
+        "discredit",
+        "evade"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 47,
+      "question": "Choose the most appropriate verb to fill in the blank.\nBoth the government and the civil society must work together to_________the cause of pollution.",
+      "options": [
+        "crystallise",
+        "mitigate",
+        "expedite",
+        "perpetrate"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 48,
+      "question": "Re-arrange the following phrases in the correct sequence to form a meaningful sentence:\n(A) primarily stresses the importance and supreme value\n(B) his famous work on 'Humanism'\n(C) and personal relationship with God\n(D) of mankind in his everyday life\nChoose the correct answer from the options given below:",
+      "options": [
+        "(B), (A), (C), (D)",
+        "(A), (C), (B), (D)",
+        "(B), (A), (D), (C)",
+        "(D), (B), (C), (A)"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 49,
+      "question": "Insert the appropriate words from List-I in the blanks in List-II to form meaningful sentences.\nList-I | List-II\n(Words) | (Sentences)\n(A) affected | (I) The mother's____for her child knows no bounds.\n(B) affectation | (II) The flood has greatly____the entire region.\n(C) affection | (III) The innovative methods of solving the problems proved very____.\n(D) effective | (IV) No one can put up with his irritating ______.\nChoose the correct answer from the options given below:\n(A) - (II), (B) - (IV), (C) - (I), (D) - (III)\n(A) - (IV), (B) - (III), (C) - (II), (D) - (I)\n(A) - (II), (B) - (I), (C) - (IV), (D) - (III)\n(A) - (III), (B) - (IV), (C) - (I), (D) - (II)",
+      "options": [
+        "(A) - (II), (B) - (IV), (C) - (I), (D) - (III)",
+        "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)",
+        "(A) - (II), (B) - (I), (C) - (IV), (D) - (III)",
+        "(A) - (III), (B) - (IV), (C) - (I), (D) - (II)"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 50,
+      "question": "Replace the underlined word in the following sentence with the correct synonym from the options given below:\nWhen the manager saw the intern handling a difficult customer skillfully, he decided it was expedient not to interfere yet.",
+      "options": [
+        "prudent",
+        "alacritsous",
+        "injudicious",
+        "exorbitant"
+      ],
+      "answer": [
+        1
+      ]
+    }
+  ]
+}

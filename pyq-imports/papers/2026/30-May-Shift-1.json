@@ -1,0 +1,667 @@
+{
+  "year": 2026,
+  "dateAndShift": "30 May Shift 1",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "qNo": 1,
+      "question": "Rearrange the following parts to form a meaningful sentence:\nA. add new truths to old ones\nB. destroy some old truths\nC. science does not merely\nD. but it also discovers new truths that",
+      "options": [
+        "A, D, C, B",
+        "C, A, D, B",
+        "B, C, D, A",
+        "D, B, C, A"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 2,
+      "question": "Select the correct synonym for the word given below:\nINSIDIOUS",
+      "options": [
+        "Treacherous",
+        "Sincere",
+        "Intelligent",
+        "Smart"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 3,
+      "question": "Fill in the blank in the given sentence with the correct word.\nI was annoyed, __I kept quiet.",
+      "options": [
+        "then",
+        "still",
+        "when",
+        "than"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 4,
+      "question": "Fill in the blank in the following sentence with a correct word from the options given below:-\n______ investigation is needed in this case.",
+      "options": [
+        "Further",
+        "Farther",
+        "Farthest",
+        "Furthermore"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 5,
+      "question": "Choose the correct word from the options given below to complete the following sentence:-\nThe most premium institute in the town has a yearly ____________ of two thousand students.",
+      "options": [
+        "take-off",
+        "intake",
+        "take-over",
+        "overtake"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 6,
+      "question": "Rearrange the given phrases to form a meaningful sentence:\nA. by the staff members that the salaries\nB. the earnest appeal\nC. was rejected by the authorities\nD. be subjected to an upward revision",
+      "options": [
+        "B, C, A, D",
+        "B, A, D, C",
+        "A, B, D, C",
+        "D, B, C, A"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 7,
+      "question": "Choose the correct word from the given options, to fill in the blank :-\nI will stay here _________ you return.",
+      "options": [
+        "when",
+        "after",
+        "until",
+        "unless"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 8,
+      "question": "Select the correct figure of speech used in the following sentence from the given options:-\nTo err is human, to forgive divine.",
+      "options": [
+        "hyperbole",
+        "anaphora",
+        "antithesis",
+        "metaphor"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 9,
+      "question": "From the given options, Choose the word that can substitute the given phrase:-\nViolation or misuse of something regarded as sacred.",
+      "options": [
+        "deist",
+        "sacrilege",
+        "trangression",
+        "bigotry"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 10,
+      "question": "Choose the correct word from the given options to fill in the blank :\nHe behaved in a ____________ manner and refused to give any monetary assistance to the needy family.",
+      "options": [
+        "cowardly",
+        "melancholic",
+        "bitterly",
+        "niggardly"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 11,
+      "question": "Choose the correct antonym of the word from the given options:-\nCRYPTIC",
+      "options": [
+        "Humility",
+        "Apparent",
+        "Hidden",
+        "Deserted"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 12,
+      "question": "Select the correctly spelled word/words from the given options.\nA. attendance\nB. occurance\nC. benefiecient\nD. adjacent",
+      "options": [
+        "A and B only",
+        "B and C only",
+        "A and D only",
+        "C and D only"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 13,
+      "question": "Select the correct figure of speech used in the following sentence from the options given below:-\nShe accepted it as a kind cruelty of the surgical knife.",
+      "options": [
+        "assonance",
+        "oxymoron",
+        "onomatopoeia",
+        "metonymy"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 14,
+      "question": "From the given options, select a word similar in meaning to the underlined word:-\nWinsome",
+      "options": [
+        "Artistic",
+        "Creative",
+        "Insightful",
+        "Captivating"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 15,
+      "question": "Fill in the blanks in the given sentences in List-I with the appropriate words given in List-II\nLIST-I (Sentences) | LIST-II (Words)\nA. I was ________ to bunk the class | I. dissuaded\nB. We ________ him from going to the picnic. | II. acquiesced\nC. The court ________ the accused as he was found innocent. | III. coerced\nD. I, habitually, ________ to the dictates of my parents. | IV. acquitted",
+      "options": [
+        "A-I, B-III, C-II, D-IV",
+        "A-II, B-I, C-III, D-IV",
+        "A-III, B-I, C-IV, D-II",
+        "A-IV, B-III, C-I, D-II"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 16,
+      "question": "Choose the correct reported construction of the following sentence:\nHe said to the interviewer, \"Please repeat the question, sir.\"",
+      "options": [
+        "He told the Sir if he could please repeat the question.",
+        "He requested the interviewer if he could repeat the question.",
+        "He asked the interviewer can you repeat the question.",
+        "He requested the interviewer to repeat the question."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 17,
+      "question": "Choose the correct meaning of the underlined idiom from the options given below.\nHe has too many irons in the fire.",
+      "options": [
+        "Is engaged in too many enterprises at the same time",
+        "Has many problems.",
+        "Has many ideas in his mind",
+        "Has a fire burning continuously in his house"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 18,
+      "question": "Choose the correct word that can substitute the given phrase:\nThe art or method of teaching.",
+      "options": [
+        "pedagogy",
+        "philately",
+        "philology",
+        "paleography"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 19,
+      "question": "Match the idioms in List-I with their meanings given in List-II\nLIST-I (Idioms) | LIST-II (Meanings)\nA. Earth shattering | I. Meet complete failure\nB. Hornet's nest | II. Extremely traumatic\nC. Meet one's Waterloo | III. Under all conditions\nD. Through thick and thin | IV. A disputable situation",
+      "options": [
+        "A - I, B - III, C - II, D - IV",
+        "A - II, B - I, C - III, D - IV",
+        "A - III, B - II, C - IV, D - I",
+        "A - II, B - IV, C - I, D - III"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 20,
+      "question": "Fill in the blank with the correct word from the given options:-\nThe wedding was performed in accordance with traditional Hindu __________,",
+      "options": [
+        "wrights",
+        "writes",
+        "rites",
+        "rights"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 21,
+      "question": "Rearrange the given phrases to form a meaningful sentence:\nA. for misinterpretation, the senior politician\nB. his role in the past elections\nC. offered clarification about\nD. leaving aside little room",
+      "options": [
+        "D, A, C, B",
+        "A, D, C, B",
+        "C, A, D, B",
+        "B, C, D, A"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 22,
+      "question": "Fill in the blank with the correct word, choosing from the options given below :-\nThe ______________ pupils were berated by the teacher for disturbing the other classes.",
+      "options": [
+        "ruminative",
+        "rambunctious",
+        "docile",
+        "absconding"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 23,
+      "question": "Choose the correct option that can replace the given phrase:-\nTo obtain from different sources.",
+      "options": [
+        "culled",
+        "skulled",
+        "hulled",
+        "mulled"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 24,
+      "question": "Match the words in List-I with their synonyms given in List-II\nLIST-I | LIST-II\nA. relinquished | I. apparent\nB. conspicuous | II. incisive\nC. refurbished | III. renounce\nD. trenchant | IV. renovated",
+      "options": [
+        "A-I, B-II, C-III, D-IV",
+        "A-II, B-III, C-IV, D-I",
+        "A - III, B - I, C - IV, D - II",
+        "A-IV, B-III, C-II, D-I"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 25,
+      "question": "Fill in the blanks given in List-I with the correct words given in List-II :-\nLIST-I | LIST-II\nA. At ____________ the President gave a vote of thanks. | I. later\nB. This is the ____________ technology in the field of computer science. | II. latter\nC. The __________ half of the century saw many revolutions. | III. last\nD. Between Anne and Mary, the__________ is better at sports. | IV. latest",
+      "options": [
+        "A-III, B-IV, C-I, D-II",
+        "A-II, B-I, C-III, D-IV",
+        "A-IV, B-II, C-I, D-III",
+        "A-II, B-IV, C-I, D-III"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 26,
+      "question": "Fill in the blank in the given sentences in List-I with the correct options given in List-II\nLIST-I (Sentences) | LIST-II (options)\nA. Come November, the sun _________ so feebly in the country. | I. shone\nB. The sun __________ with such brilliance yesterday. | II. was shining\nC. The sun _________ when they left home. | III. has been shining.\nD. The sun _________________ since this morning. | IV. shines",
+      "options": [
+        "A-II, B-I, C-III, D-IV",
+        "A-IV, B-I, C-II, D-III",
+        "A-III, B-II, C-IV, D-I",
+        "A-I, B-IV, C-III, D-II"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 27,
+      "question": "Fill in the blank in the following sentence with the correct word from the options given below. :-\nI think his long silence is tantamount _________ a refusal.",
+      "options": [
+        "with",
+        "about",
+        "by",
+        "to"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 28,
+      "question": "Choose sentences where the underlined word has been used correctly:\nA. As the temperatures soared, the water level reseeded drastically creating a shortage of potable water.\nB. The contingent receded on receiving the orders from the commanding officer.\nC. She is confidant of topping the exam.\nD. The coach's motivational words made the players feel confident.",
+      "options": [
+        "A and D only",
+        "B and D only",
+        "A, B and D",
+        "B and C only"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 29,
+      "question": "Choose the correct opposite word/words of munificent:\nA. penurious\nB. benevolent\nC. generous\nD. frugal",
+      "options": [
+        "A and D only",
+        "B and D only",
+        "A only",
+        "B, C and D only"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 30,
+      "question": "Select the opposite of the underlined word from the options given below :-\nThe relics were objects of veneration.",
+      "options": [
+        "happiness",
+        "praise",
+        "delight",
+        "abuse"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 31,
+      "question": "Rearrange the given phrases to form a meaningful sentence:\nA. his behavior towards others\nB. we must admit that\nC. despite all the complaints against him\nD. has always been exemplary",
+      "options": [
+        "C, B, D, A",
+        "A, D, C, B",
+        "C, A, D, B",
+        "B, C, A, D"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 32,
+      "question": "Choose the correct words to fill in the blank.\nTo enforce discipline, the principal asked the teachers to _______ the strict vigilance to deter the habitual latecomers.",
+      "options": [
+        "keep in",
+        "keep on",
+        "keep up",
+        "keep off"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 33,
+      "question": "Select the correct word to substitute the following phrase from the options given below:-\nA vote by the people of a country or region on an issue of great importance.",
+      "options": [
+        "Plutocracy",
+        "Plebiscite",
+        "Democracy",
+        "Autocracy"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 34,
+      "question": "Choose the correctly spelled word from the given options:-",
+      "options": [
+        "Dissemination",
+        "Dissimination",
+        "Dessemination",
+        "Dissemenition"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 35,
+      "question": "Select the correct word to complete the following sentence.\nWhen fire raged through the hamlet, loud cries _________ the air.",
+      "options": [
+        "rend",
+        "rent",
+        "render",
+        "rented"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 36,
+      "question": "Fill in the blanks in the given sentences in List-I with the correct words given in List-II :-\nLIST-I | LIST-II\nA. He narrated the incident to me _________. | I. regularly\nB. Ravi ______ visits his parents, although they look forward to meeting him. | II. briefly\nC. I _____ go for a walk after dinner as it is good for health. | III. fortunately\nD. _________, we escaped unhurt from the accident. | IV. seldom",
+      "options": [
+        "A-III, B-I, C-IV, D-II",
+        "A-I, B-II, C-IV, D-III",
+        "A-II, B-IV, C-I, D-III",
+        "A-II, B-III, C-I, D-IV"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 37,
+      "question": "Fill in the blanks with the appropriate word.\nTo save her skin, she confessed many details______ the record.",
+      "options": [
+        "at",
+        "of",
+        "off",
+        "in"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 38,
+      "question": "Choose the correct passive construction of the given sentence :-\nHe gave back my spectacles to me.",
+      "options": [
+        "My spectacles are given to me by him.",
+        "The spectacles were given to me.",
+        "He gave the spectacles to me.",
+        "My spectacles were given back to me by him."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 39,
+      "question": "Rearrange the following phrases to form a meaningful sentence:\nA. you out between low cliffs to the loneliest\nB. this one leads through a dark\nC. little bay on our coast\nD. plantation of fir trees and brings",
+      "options": [
+        "A, D, C, B",
+        "D, B, C, A",
+        "C, A, D, B",
+        "B, D, A, C"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 40,
+      "question": "Match the phrasal verbs given in List-I with their meanings given in List-II\nLIST-I | LIST-II\nA. fall through | I. quarrel\nB. fall in with | II. depend\nC. fall out | III. agree\nD. fall back on | IV. fail",
+      "options": [
+        "A - I, B - II, C - IV, D - III",
+        "A - II, B - I, C - III, D - IV",
+        "A - III, B - II, C - IV, D - I",
+        "A - IV, B - III, C - I, D - II"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 41,
+      "passage": "Roving has always been, and still is, my ruling passion, the joy of my heart, the very sunshine of my existence. In childhood, in boyhood, and in adulthood, I have been a rover; not a mere rambler among the woody glens and upon the hill-tops of my own native land, but an enthusiastic rover throughout the length and breadth of the wide, wide world.\nIt was a wild, black night of howling storm, the night on which I was born on the foaming bosom of the broad Atlantic Ocean. My father was a sea captain; my grandfather was a marine. Nobody could tell positively what occupation his father had followed; but my dear mother used to assert that he had been a midshipman, whose grandfather, on mother's side, had been an admiral in the Royal Navy. At any rate, we knew that, as far back as our family could be traced, it had been intimately connected with the great watery waste. Indeed, this was the case on both sides of the house; for my mother always went to sea with my father on his long voyages, and so spent the greater part of her life upon the water.\nThus, it was, I suppose, that I came to inherit a roving disposition. Soon after I was born, my father, being old, retired from a seafaring life, purchased a small cottage in a fishing village on the west coast of England, and settled down to spend the evening of his life on the shores of the sea which had for so many years been his home. It was not long after this that I began to show the roving spirit that dwelt within me.",
+      "question": "The antonym of howling is:",
+      "options": [
+        "bellowing",
+        "baying",
+        "murmuring",
+        "shrieking"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 42,
+      "passage": "Roving has always been, and still is, my ruling passion, the joy of my heart, the very sunshine of my existence. In childhood, in boyhood, and in adulthood, I have been a rover; not a mere rambler among the woody glens and upon the hill-tops of my own native land, but an enthusiastic rover throughout the length and breadth of the wide, wide world.\nIt was a wild, black night of howling storm, the night on which I was born on the foaming bosom of the broad Atlantic Ocean. My father was a sea captain; my grandfather was a marine. Nobody could tell positively what occupation his father had followed; but my dear mother used to assert that he had been a midshipman, whose grandfather, on mother's side, had been an admiral in the Royal Navy. At any rate, we knew that, as far back as our family could be traced, it had been intimately connected with the great watery waste. Indeed, this was the case on both sides of the house; for my mother always went to sea with my father on his long voyages, and so spent the greater part of her life upon the water.\nThus, it was, I suppose, that I came to inherit a roving disposition. Soon after I was born, my father, being old, retired from a seafaring life, purchased a small cottage in a fishing village on the west coast of England, and settled down to spend the evening of his life on the shores of the sea which had for so many years been his home. It was not long after this that I began to show the roving spirit that dwelt within me.",
+      "question": "All the following factors, BUT this, contributed to the narrator becoming an ardent rover.",
+      "options": [
+        "lived in a fishing village",
+        "was frequently rewarded for his roving skill",
+        "has inherited a roving disposition",
+        "was born in the bosom of the ocean"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "qNo": 43,
+      "passage": "Roving has always been, and still is, my ruling passion, the joy of my heart, the very sunshine of my existence. In childhood, in boyhood, and in adulthood, I have been a rover; not a mere rambler among the woody glens and upon the hill-tops of my own native land, but an enthusiastic rover throughout the length and breadth of the wide, wide world.\nIt was a wild, black night of howling storm, the night on which I was born on the foaming bosom of the broad Atlantic Ocean. My father was a sea captain; my grandfather was a marine. Nobody could tell positively what occupation his father had followed; but my dear mother used to assert that he had been a midshipman, whose grandfather, on mother's side, had been an admiral in the Royal Navy. At any rate, we knew that, as far back as our family could be traced, it had been intimately connected with the great watery waste. Indeed, this was the case on both sides of the house; for my mother always went to sea with my father on his long voyages, and so spent the greater part of her life upon the water.\nThus, it was, I suppose, that I came to inherit a roving disposition. Soon after I was born, my father, being old, retired from a seafaring life, purchased a small cottage in a fishing village on the west coast of England, and settled down to spend the evening of his life on the shores of the sea which had for so many years been his home. It was not long after this that I began to show the roving spirit that dwelt within me.",
+      "question": "The writer's family tree is not inclusive of reference to his_________.",
+      "options": [
+        "father",
+        "mother",
+        "grandfather",
+        "brother"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 44,
+      "passage": "Roving has always been, and still is, my ruling passion, the joy of my heart, the very sunshine of my existence. In childhood, in boyhood, and in adulthood, I have been a rover; not a mere rambler among the woody glens and upon the hill-tops of my own native land, but an enthusiastic rover throughout the length and breadth of the wide, wide world.\nIt was a wild, black night of howling storm, the night on which I was born on the foaming bosom of the broad Atlantic Ocean. My father was a sea captain; my grandfather was a marine. Nobody could tell positively what occupation his father had followed; but my dear mother used to assert that he had been a midshipman, whose grandfather, on mother's side, had been an admiral in the Royal Navy. At any rate, we knew that, as far back as our family could be traced, it had been intimately connected with the great watery waste. Indeed, this was the case on both sides of the house; for my mother always went to sea with my father on his long voyages, and so spent the greater part of her life upon the water.\nThus, it was, I suppose, that I came to inherit a roving disposition. Soon after I was born, my father, being old, retired from a seafaring life, purchased a small cottage in a fishing village on the west coast of England, and settled down to spend the evening of his life on the shores of the sea which had for so many years been his home. It was not long after this that I began to show the roving spirit that dwelt within me.",
+      "question": "The writer's predominant mood in the opening paragraph is marked by_________.",
+      "options": [
+        "exuberance",
+        "apathy",
+        "pessimism",
+        "sarcasm"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 45,
+      "passage": "Roving has always been, and still is, my ruling passion, the joy of my heart, the very sunshine of my existence. In childhood, in boyhood, and in adulthood, I have been a rover; not a mere rambler among the woody glens and upon the hill-tops of my own native land, but an enthusiastic rover throughout the length and breadth of the wide, wide world.\nIt was a wild, black night of howling storm, the night on which I was born on the foaming bosom of the broad Atlantic Ocean. My father was a sea captain; my grandfather was a marine. Nobody could tell positively what occupation his father had followed; but my dear mother used to assert that he had been a midshipman, whose grandfather, on mother's side, had been an admiral in the Royal Navy. At any rate, we knew that, as far back as our family could be traced, it had been intimately connected with the great watery waste. Indeed, this was the case on both sides of the house; for my mother always went to sea with my father on his long voyages, and so spent the greater part of her life upon the water.\nThus, it was, I suppose, that I came to inherit a roving disposition. Soon after I was born, my father, being old, retired from a seafaring life, purchased a small cottage in a fishing village on the west coast of England, and settled down to spend the evening of his life on the shores of the sea which had for so many years been his home. It was not long after this that I began to show the roving spirit that dwelt within me.",
+      "question": "Select the phrase from the passage that means consuming.",
+      "options": [
+        "seafaring life",
+        "howling storm",
+        "foaming bosom",
+        "ruling passion"
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 46,
+      "passage": "Who among us has not enjoyed the transient pleasures of a little sugar? A bite of biscuit, a slice of cake, even the simple act of stirring sugar into a cup of something warm—all these constitute a deeply individual moment, a tiny space of solitude in the hectic race of humanity. Worldwide, people enjoy a sugar rush, which they hope ,will pass. The global consumption of sugar crossed 178 million metric tons in 2024—but, in fact, the impact of sugar and its sibling, chocolate, stays with us forever.\nSugar's planetary history is remarkable. From being a locally grown product, it has expanded to 65 million acres worldwide; a dozen countries use more than 25% of their arable land to grow it. Alongside cattle ranching, 80% of the Amazon rainforest has been cut down for growing sugarcane. Once planted, it takes 25 gallons of water to produce one pound of cane sugar—that's a mind-boggling 34 liters per teaspoon. Meanwhile, the global chocolate market has caused the deforestation of vast stretches worldwide; cocoa decimated 2.3 million hectares just between 2001 and 2015. These industries further emit greenhouse gases, warming air and releasing chemicals into land and water, harming ecology and species.\nAlongside, sugar and chocolate have bitter social histories. Both stem from pasts of enslavement; their global boom shows colonialism gleaming in shiny wrappers of business. These transplanted entire families—in a bitter-sweet twist, the ancestors of V.S. Naipaul, the Indian-origin writer, were taken as indentured labour from Uttar Pradesh to Trinidad to grow sugar. Helpless child labourers still work in cocoa farms, spraying pesticides and carrying sacks of goodies. Ironically, commodities which harm earth and vulnerable communities ultimately catch up with everybody—many of the world's deadliest diseases, diabetes to cardiovascular illness, come from these.",
+      "question": "The 'global boom' in the sugar and chocolate market is evident as:---",
+      "options": [
+        "the land under sugarcane production is increasing at a rapid rate.",
+        "it provides bits of solitude in an otherwise hectic life.",
+        "it has a bitter social history.",
+        "the goodies come packed in shiny wrappers."
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 47,
+      "passage": "Who among us has not enjoyed the transient pleasures of a little sugar? A bite of biscuit, a slice of cake, even the simple act of stirring sugar into a cup of something warm—all these constitute a deeply individual moment, a tiny space of solitude in the hectic race of humanity. Worldwide, people enjoy a sugar rush, which they hope ,will pass. The global consumption of sugar crossed 178 million metric tons in 2024—but, in fact, the impact of sugar and its sibling, chocolate, stays with us forever.\nSugar's planetary history is remarkable. From being a locally grown product, it has expanded to 65 million acres worldwide; a dozen countries use more than 25% of their arable land to grow it. Alongside cattle ranching, 80% of the Amazon rainforest has been cut down for growing sugarcane. Once planted, it takes 25 gallons of water to produce one pound of cane sugar—that's a mind-boggling 34 liters per teaspoon. Meanwhile, the global chocolate market has caused the deforestation of vast stretches worldwide; cocoa decimated 2.3 million hectares just between 2001 and 2015. These industries further emit greenhouse gases, warming air and releasing chemicals into land and water, harming ecology and species.\nAlongside, sugar and chocolate have bitter social histories. Both stem from pasts of enslavement; their global boom shows colonialism gleaming in shiny wrappers of business. These transplanted entire families—in a bitter-sweet twist, the ancestors of V.S. Naipaul, the Indian-origin writer, were taken as indentured labour from Uttar Pradesh to Trinidad to grow sugar. Helpless child labourers still work in cocoa farms, spraying pesticides and carrying sacks of goodies. Ironically, commodities which harm earth and vulnerable communities ultimately catch up with everybody—many of the world's deadliest diseases, diabetes to cardiovascular illness, come from these.",
+      "question": "In spite of all the advice most people are still fond of sweets as-",
+      "options": [
+        "they are very enjoyable",
+        "they warm your being with their lingering taste",
+        "they make you healthy",
+        "they improve one's lifestyle"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "qNo": 48,
+      "passage": "Who among us has not enjoyed the transient pleasures of a little sugar? A bite of biscuit, a slice of cake, even the simple act of stirring sugar into a cup of something warm—all these constitute a deeply individual moment, a tiny space of solitude in the hectic race of humanity. Worldwide, people enjoy a sugar rush, which they hope ,will pass. The global consumption of sugar crossed 178 million metric tons in 2024—but, in fact, the impact of sugar and its sibling, chocolate, stays with us forever.\nSugar's planetary history is remarkable. From being a locally grown product, it has expanded to 65 million acres worldwide; a dozen countries use more than 25% of their arable land to grow it. Alongside cattle ranching, 80% of the Amazon rainforest has been cut down for growing sugarcane. Once planted, it takes 25 gallons of water to produce one pound of cane sugar—that's a mind-boggling 34 liters per teaspoon. Meanwhile, the global chocolate market has caused the deforestation of vast stretches worldwide; cocoa decimated 2.3 million hectares just between 2001 and 2015. These industries further emit greenhouse gases, warming air and releasing chemicals into land and water, harming ecology and species.\nAlongside, sugar and chocolate have bitter social histories. Both stem from pasts of enslavement; their global boom shows colonialism gleaming in shiny wrappers of business. These transplanted entire families—in a bitter-sweet twist, the ancestors of V.S. Naipaul, the Indian-origin writer, were taken as indentured labour from Uttar Pradesh to Trinidad to grow sugar. Helpless child labourers still work in cocoa farms, spraying pesticides and carrying sacks of goodies. Ironically, commodities which harm earth and vulnerable communities ultimately catch up with everybody—many of the world's deadliest diseases, diabetes to cardiovascular illness, come from these.",
+      "question": "By giving glaring facts in the second paragraph the author is trying to-",
+      "options": [
+        "persuade us to grow sugar.",
+        "highlight the ecological responsibility of the big industries.",
+        "show how much effort goes into growing sugar.",
+        "highlight the ecological fall out ."
+      ],
+      "answer": [
+        4
+      ]
+    },
+    {
+      "qNo": 49,
+      "passage": "Who among us has not enjoyed the transient pleasures of a little sugar? A bite of biscuit, a slice of cake, even the simple act of stirring sugar into a cup of something warm—all these constitute a deeply individual moment, a tiny space of solitude in the hectic race of humanity. Worldwide, people enjoy a sugar rush, which they hope ,will pass. The global consumption of sugar crossed 178 million metric tons in 2024—but, in fact, the impact of sugar and its sibling, chocolate, stays with us forever.\nSugar's planetary history is remarkable. From being a locally grown product, it has expanded to 65 million acres worldwide; a dozen countries use more than 25% of their arable land to grow it. Alongside cattle ranching, 80% of the Amazon rainforest has been cut down for growing sugarcane. Once planted, it takes 25 gallons of water to produce one pound of cane sugar—that's a mind-boggling 34 liters per teaspoon. Meanwhile, the global chocolate market has caused the deforestation of vast stretches worldwide; cocoa decimated 2.3 million hectares just between 2001 and 2015. These industries further emit greenhouse gases, warming air and releasing chemicals into land and water, harming ecology and species.\nAlongside, sugar and chocolate have bitter social histories. Both stem from pasts of enslavement; their global boom shows colonialism gleaming in shiny wrappers of business. These transplanted entire families—in a bitter-sweet twist, the ancestors of V.S. Naipaul, the Indian-origin writer, were taken as indentured labour from Uttar Pradesh to Trinidad to grow sugar. Helpless child labourers still work in cocoa farms, spraying pesticides and carrying sacks of goodies. Ironically, commodities which harm earth and vulnerable communities ultimately catch up with everybody—many of the world's deadliest diseases, diabetes to cardiovascular illness, come from these.",
+      "question": "'Sugar and chocolate are more bitter than sweet.'\nWhich of the following reason does not subscribe to the above statement?",
+      "options": [
+        "They lead to child labour.",
+        "They lead to enslavement.",
+        "They give pleasure.",
+        "They result in dangerous diseases."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "qNo": 50,
+      "passage": "Who among us has not enjoyed the transient pleasures of a little sugar? A bite of biscuit, a slice of cake, even the simple act of stirring sugar into a cup of something warm—all these constitute a deeply individual moment, a tiny space of solitude in the hectic race of humanity. Worldwide, people enjoy a sugar rush, which they hope ,will pass. The global consumption of sugar crossed 178 million metric tons in 2024—but, in fact, the impact of sugar and its sibling, chocolate, stays with us forever.\nSugar's planetary history is remarkable. From being a locally grown product, it has expanded to 65 million acres worldwide; a dozen countries use more than 25% of their arable land to grow it. Alongside cattle ranching, 80% of the Amazon rainforest has been cut down for growing sugarcane. Once planted, it takes 25 gallons of water to produce one pound of cane sugar—that's a mind-boggling 34 liters per teaspoon. Meanwhile, the global chocolate market has caused the deforestation of vast stretches worldwide; cocoa decimated 2.3 million hectares just between 2001 and 2015. These industries further emit greenhouse gases, warming air and releasing chemicals into land and water, harming ecology and species.\nAlongside, sugar and chocolate have bitter social histories. Both stem from pasts of enslavement; their global boom shows colonialism gleaming in shiny wrappers of business. These transplanted entire families—in a bitter-sweet twist, the ancestors of V.S. Naipaul, the Indian-origin writer, were taken as indentured labour from Uttar Pradesh to Trinidad to grow sugar. Helpless child labourers still work in cocoa farms, spraying pesticides and carrying sacks of goodies. Ironically, commodities which harm earth and vulnerable communities ultimately catch up with everybody—many of the world's deadliest diseases, diabetes to cardiovascular illness, come from these.",
+      "question": "As per the passage the sugar rush 'passes' but the effects of sugar stay with us 'forever'. The writer means that:",
+      "options": [
+        "Even transient pleasures must be partaken.",
+        "Sugar rises and falls in the blood stream.",
+        "Love for sugar is universal.",
+        "Sugar consumption is a bitter pill with veiled but serious side effects."
+      ],
+      "answer": [
+        4
+      ]
+    }
+  ]
+}
