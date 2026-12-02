@@ -9,6 +9,7 @@ interface RcPassageSummary {
   id: string;
   title: string;
   passageText: string;
+  isTruncatedPreview?: boolean;
   passageType: string;
   lengthCategory: string;
   wordCount: number;
@@ -54,6 +55,21 @@ export function ReadingComprehensionPage() {
   const toggleBookmark = async (id: string) => {
     await apiRequest(`/rc/${id}/bookmark`, { method: 'POST' });
     loadPassages();
+  };
+
+  const openPreview = async (p: RcPassageSummary) => {
+    setPreviewPassage(p);
+    if (!p.isTruncatedPreview) return;
+    try {
+      const res = await apiRequest<{ passage: { passageText: string } }>(`/rc/${p.id}`);
+      setPreviewPassage((curr) =>
+        curr && curr.id === p.id
+          ? { ...curr, passageText: res.passage.passageText, isTruncatedPreview: false }
+          : curr
+      );
+    } catch {
+      // keep preview snippet if fetch fails
+    }
   };
 
   const launchPassageTest = async (p: RcPassageSummary) => {
@@ -230,7 +246,7 @@ export function ReadingComprehensionPage() {
                 <div className="flex gap-2">
                   <button
                     type="button"
-                    onClick={() => setPreviewPassage(p)}
+                    onClick={() => void openPreview(p)}
                     className="rounded-lg border border-slate-300 px-3 py-1.5 font-semibold hover:bg-slate-100 dark:border-slate-700"
                   >
                     Read

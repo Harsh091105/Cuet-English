@@ -141,6 +141,10 @@ model Question {
   @@index([chapterId, examYear])
   @@index([pyqSourceId, qNo])
   @@index([examYear, sourceType, isVerified])
+  @@index([isVerified, sourceType, examYear])
+  @@index([questionType])
+  @@index([difficulty])
+  @@index([rcPassageId])
   @@index([ntaQuestionId])
   @@index([conceptKey])
 }
@@ -273,6 +277,7 @@ model TestAttemptItem {
 
   @@unique([attemptId, orderIndex])
   @@index([attemptId])
+  @@index([questionId])
 }
 
 model MistakeEntry {

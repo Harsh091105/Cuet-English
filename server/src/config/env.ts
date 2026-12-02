@@ -15,8 +15,14 @@ for (const rel of ['../../.env', '../../../.env', '../../../../.env']) {
 }
 
 function resolveProjectDir(folderName: string): string {
-  for (const rel of [`../../${folderName}`, `../../../${folderName}`, `../../../../${folderName}`]) {
-    const candidate = path.resolve(__dirname, rel);
+  const candidates = [
+    path.resolve(process.cwd(), folderName),
+    path.resolve(process.cwd(), '..', folderName),
+    path.resolve(__dirname, `../../${folderName}`),
+    path.resolve(__dirname, `../../../${folderName}`),
+    path.resolve(__dirname, `../../../../${folderName}`),
+  ];
+  for (const candidate of candidates) {
     if (fs.existsSync(candidate)) return candidate;
   }
   return path.resolve(__dirname, `../../../${folderName}`);

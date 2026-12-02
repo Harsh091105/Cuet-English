@@ -18,10 +18,11 @@ router.get('/', requireAuth, async (req, res) => {
       orderBy: { orderIndex: 'asc' },
     });
 
-    const [questions, attemptItems, activeMistakes] = await Promise.all([
-      prisma.question.findMany({
+    const [questionGroups, attemptItems, activeMistakes] = await Promise.all([
+      prisma.question.groupBy({
+        by: ['chapterId', 'examYear'],
         where: { isVerified: true, sourceType: { in: ['OFFICIAL_PYQ', 'VERIFIED_RECONSTRUCTED'] } },
-        select: { id: true, chapterId: true, examYear: true },
+        _count: { id: true },
       }),
       prisma.testAttemptItem.findMany({
         where: { attempt: { userId, status: 'SUBMITTED' }, selectedOption: { not: null } },
@@ -36,10 +37,10 @@ router.get('/', requireAuth, async (req, res) => {
 
     const yearsByChapter = new Map<string, Set<number>>();
     const countByChapter = new Map<string, number>();
-    for (const q of questions) {
-      countByChapter.set(q.chapterId, (countByChapter.get(q.chapterId) || 0) + 1);
-      if (!yearsByChapter.has(q.chapterId)) yearsByChapter.set(q.chapterId, new Set());
-      yearsByChapter.get(q.chapterId)!.add(q.examYear);
+    for (const grp of questionGroups) {
+      countByChapter.set(grp.chapterId, (countByChapter.get(grp.chapterId) || 0) + grp._count.id);
+      if (!yearsByChapter.has(grp.chapterId)) yearsByChapter.set(grp.chapterId, new Set());
+      yearsByChapter.get(grp.chapterId)!.add(grp.examYear);
     }
 
     const statsByChapter = new Map<string, { attempted: number; correct: number; unique: Set<string> }>();

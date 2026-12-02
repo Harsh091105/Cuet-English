@@ -1,24 +1,41 @@
-import React from 'react';
+import React, { Suspense, lazy, type ComponentType } from 'react';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import { ThemeProvider } from './context/ThemeContext';
 import { Layout } from './components/Layout';
 import { LoginPage } from './pages/LoginPage';
-import { DashboardPage } from './pages/DashboardPage';
-import { ChaptersPage } from './pages/ChaptersPage';
-import { ChapterDetailPage } from './pages/ChapterDetailPage';
-import { VocabularyPage } from './pages/VocabularyPage';
-import { ReadingComprehensionPage } from './pages/ReadingComprehensionPage';
-import { PyqRepositoryPage } from './pages/PyqRepositoryPage';
-import { MockHubPage } from './pages/MockHubPage';
-import { ExamSimulatorPage } from './pages/ExamSimulatorPage';
-import { TestResultPage } from './pages/TestResultPage';
-import { MistakeNotebookPage } from './pages/MistakeNotebookPage';
-import { AnalyticsPage } from './pages/AnalyticsPage';
-import { StudyPlanPage } from './pages/StudyPlanPage';
-import { SrccTrackerPage } from './pages/SrccTrackerPage';
-import { AiTutorPage } from './pages/AiTutorPage';
-import { AdminPage } from './pages/AdminPage';
+
+function lazyPage<T extends Record<string, unknown>, K extends keyof T>(
+  loader: () => Promise<T>,
+  exportName: K
+) {
+  return lazy(async () => {
+    const mod = await loader();
+    return { default: mod[exportName] as ComponentType };
+  });
+}
+
+const DashboardPage = lazyPage(() => import('./pages/DashboardPage'), 'DashboardPage');
+const ChaptersPage = lazyPage(() => import('./pages/ChaptersPage'), 'ChaptersPage');
+const ChapterDetailPage = lazyPage(() => import('./pages/ChapterDetailPage'), 'ChapterDetailPage');
+const VocabularyPage = lazyPage(() => import('./pages/VocabularyPage'), 'VocabularyPage');
+const ReadingComprehensionPage = lazyPage(
+  () => import('./pages/ReadingComprehensionPage'),
+  'ReadingComprehensionPage'
+);
+const PyqRepositoryPage = lazyPage(() => import('./pages/PyqRepositoryPage'), 'PyqRepositoryPage');
+const MockHubPage = lazyPage(() => import('./pages/MockHubPage'), 'MockHubPage');
+const ExamSimulatorPage = lazyPage(() => import('./pages/ExamSimulatorPage'), 'ExamSimulatorPage');
+const TestResultPage = lazyPage(() => import('./pages/TestResultPage'), 'TestResultPage');
+const MistakeNotebookPage = lazyPage(
+  () => import('./pages/MistakeNotebookPage'),
+  'MistakeNotebookPage'
+);
+const AnalyticsPage = lazyPage(() => import('./pages/AnalyticsPage'), 'AnalyticsPage');
+const StudyPlanPage = lazyPage(() => import('./pages/StudyPlanPage'), 'StudyPlanPage');
+const SrccTrackerPage = lazyPage(() => import('./pages/SrccTrackerPage'), 'SrccTrackerPage');
+const AiTutorPage = lazyPage(() => import('./pages/AiTutorPage'), 'AiTutorPage');
+const AdminPage = lazyPage(() => import('./pages/AdminPage'), 'AdminPage');
 
 function ProtectedRoute({
   children,
@@ -45,7 +62,14 @@ export function App() {
     <ThemeProvider>
       <AuthProvider>
         <BrowserRouter>
-          <Routes>
+          <Suspense
+            fallback={
+              <div className="flex min-h-screen items-center justify-center text-sm text-slate-500">
+                Loading CUET English Portal...
+              </div>
+            }
+          >
+            <Routes>
             <Route path="/login" element={<LoginPage />} />
 
             {/* Full-screen distraction-free CBT Simulator matching screenshot */}
@@ -200,7 +224,8 @@ export function App() {
             />
 
             <Route path="*" element={<Navigate to="/" replace />} />
-          </Routes>
+            </Routes>
+          </Suspense>
         </BrowserRouter>
       </AuthProvider>
     </ThemeProvider>

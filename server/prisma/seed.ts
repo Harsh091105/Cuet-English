@@ -5,6 +5,19 @@ import { ENGLISH_CHAPTERS } from './chaptersData.js';
 const prisma = new PrismaClient();
 
 async function main() {
+  const forceSeed = process.argv.includes('--force');
+  if (!forceSeed) {
+    const [chapterCount, userCount, configCount] = await Promise.all([
+      prisma.englishChapter.count(),
+      prisma.user.count(),
+      prisma.mockTestConfig.count(),
+    ]);
+    if (chapterCount >= ENGLISH_CHAPTERS.length && userCount >= 2 && configCount >= 6) {
+      console.log('Database foundation already seeded — skipping redundant upserts.');
+      return;
+    }
+  }
+
   console.log('Seeding CUET UG English platform foundation...');
 
   // 1. Upsert all 55 English chapters (44 Grammar + 10 Vocabulary + Reading Comprehension)

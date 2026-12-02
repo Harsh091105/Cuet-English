@@ -61,8 +61,11 @@ router.get('/', requireAuth, async (req, res) => {
 
     let mapped = passages.map((p) => {
       const stats = statsMap.get(p.id);
+      const preview = p.passageText.length > 260 ? `${p.passageText.slice(0, 260)}...` : p.passageText;
       return {
         ...p,
+        passageText: preview,
+        isTruncatedPreview: p.passageText.length > 260,
         questionCount: p.questions.length,
         isBookmarked: bookmarkedIds.has(p.id),
         attemptedCount: stats?.attempted || 0,

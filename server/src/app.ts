@@ -1,6 +1,7 @@
 import express from 'express';
 import cors from 'cors';
 import cookieParser from 'cookie-parser';
+import compression from 'compression';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -32,6 +33,7 @@ export function createApp() {
       credentials: true,
     })
   );
+  app.use(compression({ threshold: 1024 }));
   app.use(express.json({ limit: '15mb' }));
   app.use(cookieParser());
 
@@ -63,7 +65,16 @@ export function createApp() {
     path.resolve(__dirname, '../../../client/dist'),
   ].find((p) => fs.existsSync(p));
   if (clientDistPath) {
-    app.use(express.static(clientDistPath));
+    app.use(
+      express.static(clientDistPath, {
+        maxAge: '7d',
+        setHeaders: (res, filePath) => {
+          if (filePath.endsWith('index.html')) {
+            res.setHeader('Cache-Control', 'no-cache');
+          }
+        },
+      })
+    );
     app.get(/^\/(?!api).*/, (_req, res) => {
       res.sendFile(path.join(clientDistPath, 'index.html'));
     });

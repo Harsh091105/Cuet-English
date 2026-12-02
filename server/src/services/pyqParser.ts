@@ -6,7 +6,8 @@ import { parse as parseCsv } from 'csv-parse/sync';
 import { z } from 'zod';
 import { prisma } from '../lib/prisma.js';
 import { env } from '../config/env.js';
-import { generateSmartExplanation } from '../utils/explanationGenerator.js';
+import { invalidateCache } from '../lib/cache.js';
+import { generateDeterministicExplanation, generateSmartExplanation } from '../utils/explanationGenerator.js';
 
 const require = createRequire(import.meta.url);
 const pdfParse = require('pdf-parse') as (buffer: Buffer) => Promise<{ text: string; numpages: number }>;
@@ -802,8 +803,13 @@ export async function commitImportedQuestions(
   let insertedCount = 0;
   let skippedDuplicates = 0;
   const unknownChapters = new Set<string>();
-  const passageCache = new Map<string, string>();
   const touchedVocabIds = new Set<string>();
+
+  const validCandidates: Array<{
+    q: ImportedQuestionInput;
+    chapter: (typeof chapters)[number];
+    normalizedHash: string;
+  }> = [];
 
   for (const q of questions) {
     const chapter = chapterMap.get(q.chapterSlug);
@@ -811,64 +817,129 @@ export async function commitImportedQuestions(
       unknownChapters.add(q.chapterSlug);
       continue;
     }
+    validCandidates.push({ q, chapter, normalizedHash: computeQuestionHash(q) });
+  }
 
-    const normalizedHash = computeQuestionHash(q);
-    const existing = await prisma.question.findFirst({
+  if (validCandidates.length === 0) {
+    if (createdNewSource) {
+      await prisma.pyqSource.delete({ where: { id: pyqSource.id } });
+    }
+    return {
+      insertedCount: 0,
+      skippedDuplicates: 0,
+      unknownChapters: Array.from(unknownChapters),
+      pyqSourceId: pyqSource.id,
+    };
+  }
+
+  const candidateHashes = Array.from(new Set(validCandidates.map((c) => c.normalizedHash)));
+  const candidateNtaIds = Array.from(
+    new Set(validCandidates.map((c) => c.q.ntaQuestionId).filter((v): v is string => Boolean(v)))
+  );
+  const candidateYears = Array.from(new Set(validCandidates.map((c) => c.q.examYear)));
+
+  const [existingQuestions, existingPassages] = await Promise.all([
+    prisma.question.findMany({
       where: {
         OR: [
-          { normalizedHash },
-          ...(q.ntaQuestionId ? [{ ntaQuestionId: q.ntaQuestionId }] : []),
+          { normalizedHash: { in: candidateHashes } },
+          ...(candidateNtaIds.length > 0 ? [{ ntaQuestionId: { in: candidateNtaIds } }] : []),
         ],
       },
-      select: { id: true },
-    });
+      select: { normalizedHash: true, ntaQuestionId: true },
+    }),
+    prisma.rcPassage.findMany({
+      where: { examYear: { in: candidateYears } },
+      select: { id: true, examYear: true, passageText: true },
+    }),
+  ]);
 
-    if (existing) {
+  const seenHashes = new Set(existingQuestions.map((row) => row.normalizedHash));
+  const seenNtaIds = new Set(
+    existingQuestions.map((row) => row.ntaQuestionId).filter((v): v is string => Boolean(v))
+  );
+
+  const passageCache = new Map<string, string>();
+  const hashPassage = (year: number, text: string) =>
+    crypto.createHash('sha256').update(`${year}::${text.toLowerCase()}`).digest('hex');
+
+  for (const p of existingPassages) {
+    passageCache.set(hashPassage(p.examYear, p.passageText.trim()), p.id);
+  }
+
+  const newPassages: Array<{
+    id: string;
+    title: string;
+    passageText: string;
+    passageType: string;
+    lengthCategory: string;
+    wordCount: number;
+    difficulty: string;
+    examYear: number;
+    shiftName: string | null;
+    sourceType: string;
+    sourceReference: string;
+    isVerified: boolean;
+  }> = [];
+
+  const pendingQuestions: Array<{
+    id: string;
+    q: ImportedQuestionInput;
+    chapter: (typeof chapters)[number];
+    normalizedHash: string;
+    rcPassageId: string | null;
+    finalExplanation: string;
+    finalRule: string | null;
+    finalHindi: string | null;
+    acceptedList: string[];
+    vocabItems: Array<{
+      word: string;
+      category?: string;
+      meaningSimple?: string;
+      hindiMeaning?: string;
+      synonyms?: string[];
+      antonyms?: string[];
+      exampleSentence?: string;
+      memoryTrick?: string;
+      testedAs?: string;
+    }>;
+  }> = [];
+
+  const allVocabWords = new Set<string>();
+
+  for (const { q, chapter, normalizedHash } of validCandidates) {
+    if (seenHashes.has(normalizedHash) || (q.ntaQuestionId && seenNtaIds.has(q.ntaQuestionId))) {
       skippedDuplicates += 1;
       continue;
     }
+    seenHashes.add(normalizedHash);
+    if (q.ntaQuestionId) seenNtaIds.add(q.ntaQuestionId);
 
     let rcPassageId: string | null = null;
     if (q.passageText && q.passageText.trim().length > 20) {
       const cleanPassage = q.passageText.trim();
-      const passageKey = crypto
-        .createHash('sha256')
-        .update(`${q.examYear}::${cleanPassage.toLowerCase()}`)
-        .digest('hex');
-
-      if (passageCache.has(passageKey)) {
-        rcPassageId = passageCache.get(passageKey)!;
+      const passageKey = hashPassage(q.examYear, cleanPassage);
+      const cachedPassageId = passageCache.get(passageKey);
+      if (cachedPassageId) {
+        rcPassageId = cachedPassageId;
       } else {
+        rcPassageId = crypto.randomUUID();
         const wordCount = cleanPassage.split(/\s+/).length;
         const lengthCategory = wordCount < 180 ? 'SHORT' : wordCount <= 340 ? 'MEDIUM' : 'LONG';
-        const existingPassage = await prisma.rcPassage.findFirst({
-          where: {
-            passageText: cleanPassage,
-            examYear: q.examYear,
-          },
-          select: { id: true },
+        newPassages.push({
+          id: rcPassageId,
+          title: q.passageTitle || `CUET ${q.examYear} English Passage`,
+          passageText: cleanPassage,
+          passageType: q.passageType || 'FACTUAL',
+          lengthCategory,
+          wordCount,
+          difficulty: q.difficulty,
+          examYear: q.examYear,
+          shiftName: q.shiftName || meta.shiftName || null,
+          sourceType: q.sourceType,
+          sourceReference: q.sourceReference,
+          isVerified: true,
         });
-
-        if (existingPassage) {
-          rcPassageId = existingPassage.id;
-        } else {
-          const createdPassage = await prisma.rcPassage.create({
-            data: {
-              title: q.passageTitle || `CUET ${q.examYear} English Passage`,
-              passageText: cleanPassage,
-              passageType: q.passageType || 'FACTUAL',
-              lengthCategory,
-              wordCount,
-              difficulty: q.difficulty,
-              examYear: q.examYear,
-              shiftName: q.shiftName || meta.shiftName || null,
-              sourceType: q.sourceType,
-              sourceReference: q.sourceReference,
-              isVerified: true,
-            },
-          });
-          rcPassageId = createdPassage.id;
-        }
         passageCache.set(passageKey, rcPassageId);
       }
     }
@@ -878,46 +949,28 @@ export async function commitImportedQuestions(
     let finalHindi = q.hindiHint || null;
 
     if (!finalExplanation && meta.autoGenerateExplanations !== false) {
-      if (meta.useLlmForExplanations !== false) {
-        const generated = await generateSmartExplanation({
-          questionText: q.questionText,
-          optionA: q.optionA,
-          optionB: q.optionB,
-          optionC: q.optionC,
-          optionD: q.optionD,
-          correctOption: q.correctOption,
-          acceptedOptions: q.acceptedOptions,
-          isDropped: q.isDropped,
-          chapterTitle: chapter.title,
-          chapterSlug: chapter.slug,
-          questionType: q.questionType,
-          grammarRuleTested: finalRule,
-          passageText: q.passageText,
-        });
-        finalExplanation = generated.explanation;
-        finalRule = finalRule || generated.grammarRuleTested;
-        finalHindi = finalHindi || generated.hindiHint;
-      } else {
-        const { generateDeterministicExplanation } = await import('../utils/explanationGenerator.js');
-        const generated = generateDeterministicExplanation({
-          questionText: q.questionText,
-          optionA: q.optionA,
-          optionB: q.optionB,
-          optionC: q.optionC,
-          optionD: q.optionD,
-          correctOption: q.correctOption,
-          acceptedOptions: q.acceptedOptions,
-          isDropped: q.isDropped,
-          chapterTitle: chapter.title,
-          chapterSlug: chapter.slug,
-          questionType: q.questionType,
-          grammarRuleTested: finalRule,
-          passageText: q.passageText,
-        });
-        finalExplanation = generated.explanation;
-        finalRule = finalRule || generated.grammarRuleTested;
-        finalHindi = finalHindi || generated.hindiHint;
-      }
+      const genInput = {
+        questionText: q.questionText,
+        optionA: q.optionA,
+        optionB: q.optionB,
+        optionC: q.optionC,
+        optionD: q.optionD,
+        correctOption: q.correctOption,
+        acceptedOptions: q.acceptedOptions,
+        isDropped: q.isDropped,
+        chapterTitle: chapter.title,
+        chapterSlug: chapter.slug,
+        questionType: q.questionType,
+        grammarRuleTested: finalRule,
+        passageText: q.passageText,
+      };
+      const generated =
+        meta.useLlmForExplanations !== false
+          ? await generateSmartExplanation(genInput)
+          : generateDeterministicExplanation(genInput);
+      finalExplanation = generated.explanation;
+      finalRule = finalRule || generated.grammarRuleTested;
+      finalHindi = finalHindi || generated.hindiHint;
     }
 
     const acceptedList =
@@ -926,37 +979,6 @@ export async function commitImportedQuestions(
         : q.isDropped || q.correctOption === 'DROPPED'
           ? []
           : [q.correctOption];
-
-    const createdQuestion = await prisma.question.create({
-      data: {
-        ntaQuestionId: q.ntaQuestionId || null,
-        qNo: q.qNo ?? null,
-        normalizedHash,
-        chapterId: chapter.id,
-        rcPassageId,
-        pyqSourceId: pyqSource.id,
-        questionType: q.questionType,
-        difficulty: q.difficulty,
-        questionText: q.questionText,
-        subStatementsJson: q.subStatements ? JSON.stringify(q.subStatements) : null,
-        optionA: q.optionA,
-        optionB: q.optionB,
-        optionC: q.optionC,
-        optionD: q.optionD,
-        correctOption: q.correctOption,
-        acceptedOptionsJson: JSON.stringify(acceptedList),
-        isDropped: Boolean(q.isDropped || q.correctOption === 'DROPPED'),
-        explanation: finalExplanation || `Official NTA Answer Key: Option ${q.correctOption}.`,
-        grammarRuleTested: finalRule,
-        hindiHint: finalHindi,
-        examYear: q.examYear,
-        shiftName: q.shiftName || meta.shiftName || null,
-        sourceType: q.sourceType,
-        sourceReference: q.sourceReference,
-        isVerified: true,
-        conceptKey: q.conceptKey || `${chapter.slug}:${q.questionType.toLowerCase()}`,
-      },
-    });
 
     const vocabItems =
       q.vocabularyWords && q.vocabularyWords.length > 0
@@ -971,63 +993,216 @@ export async function commitImportedQuestions(
             correctOption: q.correctOption,
           });
 
-    for (const vocab of vocabItems) {
-      const cleanWord = vocab.word.trim().toLowerCase();
-      if (!cleanWord) continue;
-      const entry = await prisma.vocabularyEntry.upsert({
-        where: { word: cleanWord },
-        update: {
-          isVerifiedPyq: true,
-          ...(vocab.meaningSimple ? { meaningSimple: vocab.meaningSimple } : {}),
-          ...(vocab.hindiMeaning ? { hindiMeaning: vocab.hindiMeaning } : {}),
-          ...(vocab.synonyms && vocab.synonyms.length > 0
-            ? { synonymsJson: JSON.stringify(vocab.synonyms) }
-            : {}),
-          ...(vocab.antonyms && vocab.antonyms.length > 0
-            ? { antonymsJson: JSON.stringify(vocab.antonyms) }
-            : {}),
-          ...(vocab.exampleSentence ? { exampleSentence: vocab.exampleSentence } : {}),
-          ...(vocab.memoryTrick ? { memoryTrick: vocab.memoryTrick } : {}),
-        },
-        create: {
-          word: cleanWord,
-          category: vocab.category || 'FREQUENTLY_ASKED',
-          meaningSimple: vocab.meaningSimple || `Tested in CUET ${q.examYear} (${q.questionType})`,
-          hindiMeaning: vocab.hindiMeaning || null,
-          synonymsJson: JSON.stringify(vocab.synonyms || []),
-          antonymsJson: JSON.stringify(vocab.antonyms || []),
-          exampleSentence: vocab.exampleSentence || q.questionText,
-          contextualUsage: q.questionText,
-          difficulty: q.difficulty,
-          relatedWordsJson: '[]',
-          memoryTrick: vocab.memoryTrick || null,
-          isVerifiedPyq: true,
-        },
-      });
-
-      await prisma.vocabularyPyqAppearance.create({
-        data: {
-          vocabularyId: entry.id,
-          questionId: createdQuestion.id,
-          examYear: q.examYear,
-          shiftName: q.shiftName || meta.shiftName || null,
-          testedAs: vocab.testedAs || 'SYNONYM',
-          sourceReference: q.sourceReference,
-        },
-      });
-
-      touchedVocabIds.add(entry.id);
+    for (const v of vocabItems) {
+      const w = v.word.trim().toLowerCase();
+      if (w) allVocabWords.add(w);
     }
 
-    insertedCount += 1;
+    pendingQuestions.push({
+      id: crypto.randomUUID(),
+      q,
+      chapter,
+      normalizedHash,
+      rcPassageId,
+      finalExplanation: finalExplanation || `Official NTA Answer Key: Option ${q.correctOption}.`,
+      finalRule,
+      finalHindi,
+      acceptedList,
+      vocabItems,
+    });
   }
 
-  for (const vocabId of touchedVocabIds) {
-    await recalculateVocabularyFrequency(vocabId);
+  if (newPassages.length > 0) {
+    await prisma.rcPassage.createMany({ data: newPassages });
+  }
+
+  if (pendingQuestions.length > 0) {
+    await prisma.question.createMany({
+      data: pendingQuestions.map((item) => ({
+        id: item.id,
+        ntaQuestionId: item.q.ntaQuestionId || null,
+        qNo: item.q.qNo ?? null,
+        normalizedHash: item.normalizedHash,
+        chapterId: item.chapter.id,
+        rcPassageId: item.rcPassageId,
+        pyqSourceId: pyqSource.id,
+        questionType: item.q.questionType,
+        difficulty: item.q.difficulty,
+        questionText: item.q.questionText,
+        subStatementsJson: item.q.subStatements ? JSON.stringify(item.q.subStatements) : null,
+        optionA: item.q.optionA,
+        optionB: item.q.optionB,
+        optionC: item.q.optionC,
+        optionD: item.q.optionD,
+        correctOption: item.q.correctOption,
+        acceptedOptionsJson: JSON.stringify(item.acceptedList),
+        isDropped: Boolean(item.q.isDropped || item.q.correctOption === 'DROPPED'),
+        explanation: item.finalExplanation,
+        grammarRuleTested: item.finalRule,
+        hindiHint: item.finalHindi,
+        examYear: item.q.examYear,
+        shiftName: item.q.shiftName || meta.shiftName || null,
+        sourceType: item.q.sourceType,
+        sourceReference: item.q.sourceReference,
+        isVerified: true,
+        conceptKey:
+          item.q.conceptKey || `${item.chapter.slug}:${item.q.questionType.toLowerCase()}`,
+      })),
+    });
+    insertedCount = pendingQuestions.length;
+  }
+
+  if (allVocabWords.size > 0) {
+    const existingVocabs = await prisma.vocabularyEntry.findMany({
+      where: { word: { in: Array.from(allVocabWords) } },
+      select: { id: true, word: true },
+    });
+    const vocabIdByWord = new Map(existingVocabs.map((v) => [v.word, v.id]));
+    const newVocabsToCreate = new Map<
+      string,
+      {
+        id: string;
+        word: string;
+        category: string;
+        meaningSimple: string;
+        hindiMeaning: string | null;
+        synonymsJson: string;
+        antonymsJson: string;
+        exampleSentence: string;
+        contextualUsage: string;
+        difficulty: string;
+        relatedWordsJson: string;
+        memoryTrick: string | null;
+        isVerifiedPyq: boolean;
+      }
+    >();
+    const vocabUpdates: Array<Promise<unknown>> = [];
+    const seenAppearancePairs = new Set<string>();
+    const appearancesToCreate: Array<{
+      vocabularyId: string;
+      questionId: string;
+      examYear: number;
+      shiftName: string | null;
+      testedAs: string;
+      sourceReference: string;
+    }> = [];
+
+    for (const item of pendingQuestions) {
+      for (const vocab of item.vocabItems) {
+        const cleanWord = vocab.word.trim().toLowerCase();
+        if (!cleanWord) continue;
+
+        let vocabId = vocabIdByWord.get(cleanWord);
+        if (!vocabId) {
+          vocabId = crypto.randomUUID();
+          vocabIdByWord.set(cleanWord, vocabId);
+          newVocabsToCreate.set(cleanWord, {
+            id: vocabId,
+            word: cleanWord,
+            category: vocab.category || 'FREQUENTLY_ASKED',
+            meaningSimple:
+              vocab.meaningSimple || `Tested in CUET ${item.q.examYear} (${item.q.questionType})`,
+            hindiMeaning: vocab.hindiMeaning || null,
+            synonymsJson: JSON.stringify(vocab.synonyms || []),
+            antonymsJson: JSON.stringify(vocab.antonyms || []),
+            exampleSentence: vocab.exampleSentence || item.q.questionText,
+            contextualUsage: item.q.questionText,
+            difficulty: item.q.difficulty,
+            relatedWordsJson: '[]',
+            memoryTrick: vocab.memoryTrick || null,
+            isVerifiedPyq: true,
+          });
+        } else if (
+          vocab.meaningSimple ||
+          vocab.hindiMeaning ||
+          (vocab.synonyms && vocab.synonyms.length > 0) ||
+          (vocab.antonyms && vocab.antonyms.length > 0) ||
+          vocab.exampleSentence ||
+          vocab.memoryTrick
+        ) {
+          vocabUpdates.push(
+            prisma.vocabularyEntry.update({
+              where: { id: vocabId },
+              data: {
+                isVerifiedPyq: true,
+                ...(vocab.meaningSimple ? { meaningSimple: vocab.meaningSimple } : {}),
+                ...(vocab.hindiMeaning ? { hindiMeaning: vocab.hindiMeaning } : {}),
+                ...(vocab.synonyms && vocab.synonyms.length > 0
+                  ? { synonymsJson: JSON.stringify(vocab.synonyms) }
+                  : {}),
+                ...(vocab.antonyms && vocab.antonyms.length > 0
+                  ? { antonymsJson: JSON.stringify(vocab.antonyms) }
+                  : {}),
+                ...(vocab.exampleSentence ? { exampleSentence: vocab.exampleSentence } : {}),
+                ...(vocab.memoryTrick ? { memoryTrick: vocab.memoryTrick } : {}),
+              },
+            })
+          );
+        }
+
+        const pairKey = `${vocabId}::${item.id}`;
+        if (!seenAppearancePairs.has(pairKey)) {
+          seenAppearancePairs.add(pairKey);
+          appearancesToCreate.push({
+            vocabularyId: vocabId,
+            questionId: item.id,
+            examYear: item.q.examYear,
+            shiftName: item.q.shiftName || meta.shiftName || null,
+            testedAs: vocab.testedAs || 'SYNONYM',
+            sourceReference: item.q.sourceReference,
+          });
+        }
+        touchedVocabIds.add(vocabId);
+      }
+    }
+
+    if (newVocabsToCreate.size > 0) {
+      await prisma.vocabularyEntry.createMany({ data: Array.from(newVocabsToCreate.values()) });
+    }
+    if (vocabUpdates.length > 0) {
+      await Promise.all(vocabUpdates);
+    }
+    if (appearancesToCreate.length > 0) {
+      await prisma.vocabularyPyqAppearance.createMany({ data: appearancesToCreate });
+    }
+  }
+
+  if (touchedVocabIds.size > 0) {
+    const vocabIdList = Array.from(touchedVocabIds);
+    const allAppearances = await prisma.vocabularyPyqAppearance.findMany({
+      where: { vocabularyId: { in: vocabIdList } },
+      select: { vocabularyId: true, examYear: true },
+    });
+    const byVocab = new Map<string, number[]>();
+    for (const a of allAppearances) {
+      const list = byVocab.get(a.vocabularyId) || [];
+      list.push(a.examYear);
+      byVocab.set(a.vocabularyId, list);
+    }
+    for (let i = 0; i < vocabIdList.length; i += 15) {
+      const batch = vocabIdList.slice(i, i + 15);
+      await Promise.all(
+        batch.map((vId) => {
+          const years = byVocab.get(vId) || [];
+          const uniqueYears = Array.from(new Set(years)).sort((a, b) => a - b);
+          return prisma.vocabularyEntry.update({
+            where: { id: vId },
+            data: {
+              isVerifiedPyq: years.length > 0,
+              verifiedAppearancesCount: years.length,
+              appearedYearsJson: JSON.stringify(uniqueYears),
+            },
+          });
+        })
+      );
+    }
   }
 
   if (createdNewSource && insertedCount === 0) {
     await prisma.pyqSource.delete({ where: { id: pyqSource.id } });
+  }
+  if (insertedCount > 0) {
+    invalidateCache('pyq_');
   }
 
   return {

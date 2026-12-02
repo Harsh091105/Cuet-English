@@ -291,6 +291,17 @@ async function gradeAndSubmitAttempt(attemptId: string, userId: string) {
   let scoreObtained = 0;
   let totalTimeSeconds = 0;
 
+  const existingMistakes = await prisma.mistakeEntry.findMany({
+    where: {
+      userId,
+      questionId: { in: attempt.items.map((item) => item.questionId) },
+    },
+  });
+  const mistakeMap = new Map(existingMistakes.map((m) => [m.questionId, m]));
+  const itemUpdates: Array<ReturnType<typeof prisma.testAttemptItem.update>> = [];
+  const mistakeOps: Array<Promise<unknown>> = [];
+  const now = new Date();
+
   for (const item of attempt.items) {
     totalTimeSeconds += item.timeSpentSeconds;
     const acceptedOptions: string[] = item.question.acceptedOptionsJson
@@ -305,22 +316,26 @@ async function gradeAndSubmitAttempt(attemptId: string, userId: string) {
         correctCount += 1;
         scoreObtained += attempt.marksCorrect;
       }
-      await prisma.testAttemptItem.update({
-        where: { id: item.id },
-        data: {
-          isCorrect: item.selectedOption ? true : null,
-          marksAwarded: item.selectedOption ? attempt.marksCorrect : 0,
-        },
-      });
+      itemUpdates.push(
+        prisma.testAttemptItem.update({
+          where: { id: item.id },
+          data: {
+            isCorrect: item.selectedOption ? true : null,
+            marksAwarded: item.selectedOption ? attempt.marksCorrect : 0,
+          },
+        })
+      );
       continue;
     }
 
     if (!item.selectedOption) {
       unattemptedCount += 1;
-      await prisma.testAttemptItem.update({
-        where: { id: item.id },
-        data: { isCorrect: null, marksAwarded: 0 },
-      });
+      itemUpdates.push(
+        prisma.testAttemptItem.update({
+          where: { id: item.id },
+          data: { isCorrect: null, marksAwarded: 0 },
+        })
+      );
       continue;
     }
 
@@ -330,48 +345,59 @@ async function gradeAndSubmitAttempt(attemptId: string, userId: string) {
     if (isCorrect) correctCount += 1;
     else incorrectCount += 1;
 
-    await prisma.testAttemptItem.update({
-      where: { id: item.id },
-      data: { isCorrect, marksAwarded },
-    });
+    itemUpdates.push(
+      prisma.testAttemptItem.update({
+        where: { id: item.id },
+        data: { isCorrect, marksAwarded },
+      })
+    );
 
     // Update Mistake Notebook authoritatively (3 consecutive correct attempts required for mastery)
     if (!isCorrect) {
-      await prisma.mistakeEntry.upsert({
-        where: { userId_questionId: { userId, questionId: item.questionId } },
-        update: {
-          lastWrongOption: item.selectedOption,
-          mistakeCount: { increment: 1 },
-          consecutiveCorrectSinceMistake: 0,
-          isMastered: false,
-          lastMistakeAt: new Date(),
-        },
-        create: {
-          userId,
-          questionId: item.questionId,
-          chapterId: item.question.chapterId,
-          lastWrongOption: item.selectedOption,
-          mistakeCount: 1,
-          consecutiveCorrectSinceMistake: 0,
-          isMastered: false,
-        },
-      });
+      mistakeOps.push(
+        prisma.mistakeEntry.upsert({
+          where: { userId_questionId: { userId, questionId: item.questionId } },
+          update: {
+            lastWrongOption: item.selectedOption,
+            mistakeCount: { increment: 1 },
+            consecutiveCorrectSinceMistake: 0,
+            isMastered: false,
+            lastMistakeAt: now,
+          },
+          create: {
+            userId,
+            questionId: item.questionId,
+            chapterId: item.question.chapterId,
+            lastWrongOption: item.selectedOption,
+            mistakeCount: 1,
+            consecutiveCorrectSinceMistake: 0,
+            isMastered: false,
+          },
+        })
+      );
     } else {
-      const existingMistake = await prisma.mistakeEntry.findUnique({
-        where: { userId_questionId: { userId, questionId: item.questionId } },
-      });
+      const existingMistake = mistakeMap.get(item.questionId);
       if (existingMistake && !existingMistake.isMastered) {
         const nextStreak = existingMistake.consecutiveCorrectSinceMistake + 1;
-        await prisma.mistakeEntry.update({
-          where: { id: existingMistake.id },
-          data: {
-            consecutiveCorrectSinceMistake: nextStreak,
-            isMastered: nextStreak >= 3,
-            lastReviewedAt: new Date(),
-          },
-        });
+        mistakeOps.push(
+          prisma.mistakeEntry.update({
+            where: { id: existingMistake.id },
+            data: {
+              consecutiveCorrectSinceMistake: nextStreak,
+              isMastered: nextStreak >= 3,
+              lastReviewedAt: now,
+            },
+          })
+        );
       }
     }
+  }
+
+  if (itemUpdates.length > 0) {
+    await prisma.$transaction(itemUpdates);
+  }
+  if (mistakeOps.length > 0) {
+    await Promise.all(mistakeOps);
   }
 
   const attempted = correctCount + incorrectCount;

@@ -54,28 +54,37 @@ export function PyqRepositoryPage() {
       if (bookmarked) params.set('bookmarked', 'true');
       if (search.trim()) params.set('search', search.trim());
 
-      const [pyqRes, chRes, analysisRes] = await Promise.all([
-        apiRequest<{
-          questions: PyqQuestion[];
-          totalCount: number;
-          page: number;
-          totalPages: number;
-          availableShifts: ShiftOption[];
-        }>(`/pyqs?${params.toString()}`),
-        apiRequest<{ chapters: ChapterSummary[] }>('/chapters'),
-        apiRequest<PyqAnalysis>('/pyqs/analysis'),
-      ]);
+      const pyqRes = await apiRequest<{
+        questions: PyqQuestion[];
+        totalCount: number;
+        page: number;
+        totalPages: number;
+        availableShifts: ShiftOption[];
+      }>(`/pyqs?${params.toString()}`);
+
       setQuestions(pyqRes.questions);
       setTotalCount(pyqRes.totalCount);
       setPage(pyqRes.page);
       setTotalPages(pyqRes.totalPages);
       setShifts(pyqRes.availableShifts || []);
-      setChapters(chRes.chapters);
-      setAnalysis(analysisRes);
     } finally {
       setLoading(false);
     }
   };
+
+  useEffect(() => {
+    apiRequest<{ chapters: ChapterSummary[] }>('/chapters')
+      .then((res) => setChapters(res.chapters))
+      .catch(() => {});
+  }, []);
+
+  useEffect(() => {
+    if (tab === 'analysis' && !analysis) {
+      apiRequest<PyqAnalysis>('/pyqs/analysis')
+        .then(setAnalysis)
+        .catch(() => {});
+    }
+  }, [tab, analysis]);
 
   useEffect(() => {
     setPage(1);

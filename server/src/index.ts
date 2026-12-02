@@ -7,17 +7,33 @@ import { commitImportedQuestions, parseJsonQuestions } from './services/pyqParse
 
 async function bootstrapPapersIfEmpty() {
   try {
-    const existingCount = await prisma.question.count();
-    if (existingCount > 0) return;
-
     const papersDir = path.join(env.PYQ_IMPORTS_DIR, 'papers');
     const dirExists = await fs
       .stat(papersDir)
       .then((s) => s.isDirectory())
       .catch(() => false);
-    if (!dirExists) return;
 
-    console.log('Empty question bank detected — importing official CUET papers from pyq-imports/papers/...');
+    if (!dirExists) {
+      console.warn(`Bootstrap skipped: papers folder not found at ${papersDir}`);
+      return;
+    }
+
+    const existingSources = await prisma.pyqSource.findMany({
+      include: { _count: { select: { questions: true } } },
+    });
+    const completedShiftSet = new Set(
+      existingSources
+        .filter((s) => s._count.questions >= 45)
+        .map((s) => `${s.examYear}::${s.shiftName || ''}`)
+    );
+
+    if (completedShiftSet.size >= 81) {
+      return;
+    }
+
+    console.log(
+      `Bootstrap sync starting from ${papersDir} (${completedShiftSet.size}/81 shifts already loaded)...`
+    );
     const admin = await prisma.user.findFirst({ where: { role: 'ADMIN' } });
     const yearDirs = (await fs.readdir(papersDir, { withFileTypes: true }))
       .filter((d) => d.isDirectory())
@@ -36,8 +52,11 @@ async function bootstrapPapersIfEmpty() {
           sourceReference: `Official CUET UG ${yearDir} Paper (${fileName})`,
         });
         if (parsed.parsed.length === 0) continue;
+
         const examYear = parsed.meta?.examYear || Number(yearDir);
         const shiftName = parsed.meta?.shiftName || fileName.replace(/\.json$/i, '');
+        if (completedShiftSet.has(`${examYear}::${shiftName}`)) continue;
+
         const res = await commitImportedQuestions(parsed.parsed, {
           importedById: admin?.id,
           examName: 'CUET (UG) English (101)',
@@ -50,8 +69,10 @@ async function bootstrapPapersIfEmpty() {
         });
         totalInserted += res.insertedCount;
       }
+      console.log(`Bootstrap synced year ${yearDir} (total new questions inserted: ${totalInserted})`);
     }
-    console.log(`Cloud bootstrap import finished: ${totalInserted} official PYQs loaded.`);
+    const finalCount = await prisma.question.count();
+    console.log(`Cloud bootstrap import finished: ${finalCount} official PYQs now in database.`);
   } catch (err) {
     console.error('Background PYQ bootstrap error:', err);
   }
